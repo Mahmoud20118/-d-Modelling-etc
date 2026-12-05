@@ -1,0 +1,11 @@
+{
+  "name": "Skull Gorilla S2",
+  "reference": "../../refs/sheet.png",
+  "glb": "model.glb",
+  "front": "+z",
+  "views": {
+    "front": {"box": [8, 70, 396, 520]},
+    "side":  {"box": [412, 85, 772, 520], "cam": "side"},
+    "back":  {"box": [776, 90, 1162, 520], "cam": "back"}
+  }
+}

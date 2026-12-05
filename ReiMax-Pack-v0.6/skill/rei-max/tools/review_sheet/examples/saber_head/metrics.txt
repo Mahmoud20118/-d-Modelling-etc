@@ -1,0 +1,16 @@
+Saber-tooth lion head (Forma)  mean IoU 0.51
+
+[front] IoU 0.55 | model outside ref 7.9% | ref not covered 41.2% | width ratio 0.994 | height ratio 0.88 | width-matched, x=right
+  - model is 29% too wide in the upper part (0-30% down from the top)
+  - model is 11% too narrow at mid height (30-40% down from the top)
+  - model is 12% too wide at mid height (40-50% down from the top)
+  - model is 58% too narrow in the lower part (50-100% down from the top)
+  - reference not covered by the model: blob of 37.2% of the reference at centre, bottom
+  - model sticks out of the reference: blob of 2.4% of the reference at right, top
+  - model sticks out of the reference: blob of 1.5% of the reference at left, top
+
+[side] IoU 0.47 | model outside ref 1.2% | ref not covered 52.7% | width ratio None | height ratio 0.94 | shared with front-matched, x=right
+  - model is 56% too narrow at mid height (0-100% down from the top)
+  - reference not covered by the model: blob of 26.6% of the reference at left, middle
+  - reference not covered by the model: blob of 17.8% of the reference at right, bottom
+  - reference not covered by the model: blob of 3.6% of the reference at right, top

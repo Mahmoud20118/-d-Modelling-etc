@@ -1,0 +1,86 @@
+{
+ "name": "Saber-tooth lion head (Forma)",
+ "glb": "model.glb",
+ "reference": "../../../../models/saber_head/reference.webp",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.507,
+ "scale_note": null,
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    272,
+    6,
+    622,
+    355
+   ],
+   "flip_model": false,
+   "x_align": "right",
+   "match": "width",
+   "cut_edges": [
+    "bottom"
+   ],
+   "iou": 0.545,
+   "model_outside_ref_pct": 7.9,
+   "ref_not_covered_pct": 41.2,
+   "bbox_w_ratio": 0.994,
+   "bbox_h_ratio": 0.88,
+   "px_per_model_unit": 42.88,
+   "ref_bbox_px": [
+    350,
+    349
+   ],
+   "summary": [
+    "model is 29% too wide in the upper part (0-30% down from the top)",
+    "model is 11% too narrow at mid height (30-40% down from the top)",
+    "model is 12% too wide at mid height (40-50% down from the top)",
+    "model is 58% too narrow in the lower part (50-100% down from the top)",
+    "reference not covered by the model: blob of 37.2% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 2.4% of the reference at right, top",
+    "model sticks out of the reference: blob of 1.5% of the reference at left, top"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    0,
+    6,
+    270,
+    355
+   ],
+   "flip_model": false,
+   "x_align": "right",
+   "match": "shared with front",
+   "cut_edges": [
+    "bottom",
+    "right"
+   ],
+   "iou": 0.468,
+   "model_outside_ref_pct": 1.2,
+   "ref_not_covered_pct": 52.7,
+   "bbox_w_ratio": null,
+   "bbox_h_ratio": 0.936,
+   "px_per_model_unit": 42.88,
+   "ref_bbox_px": [
+    252,
+    330
+   ],
+   "summary": [
+    "model is 56% too narrow at mid height (0-100% down from the top)",
+    "reference not covered by the model: blob of 26.6% of the reference at left, middle",
+    "reference not covered by the model: blob of 17.8% of the reference at right, bottom",
+    "reference not covered by the model: blob of 3.6% of the reference at right, top"
+   ]
+  }
+ ]
+}

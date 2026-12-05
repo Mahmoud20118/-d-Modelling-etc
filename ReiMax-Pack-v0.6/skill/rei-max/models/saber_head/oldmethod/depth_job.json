@@ -1,0 +1,16 @@
+{"pieces": "pieces.json", "front": "front", "side": "side", "side_faces": "left",
+ "front_anchor": "nose", "back_anchor": "mane",
+ "features": {
+  "nose": {"side": ["side-muzzle_white-01"], "front": ["front-nose-01"]},
+  "mane": {"side": ["side-mane_dark_c-01"], "front": ["front-mane_black_wide_L-01"]},
+  "eye": {"side": ["side-eye-01"], "front": ["front-eye_pocket_L-01"]},
+  "brow": {"side": ["side-brow-01"], "front": ["front-brow_L-01"]},
+  "gem": {"side": ["side-gem-01"], "front": ["front-gem_frame-01"]},
+  "crown": {"side": ["side-crown_band-01"], "front": ["front-crown_band_L-01"]},
+  "fang": {"side": ["side-fang-01"], "front": ["front-fang_L-01"]},
+  "jaw": {"side": ["side-lower_jaw-01"], "front": ["front-chin-01"]},
+  "cheek": {"side": ["side-cheek_white-01"], "front": ["front-cheek_tuft_L-01"]},
+  "ruff": {"side": ["side-ruff_orange_b-01"], "front": ["front-ruff_orange_mid_L-01"]},
+  "forehead": {"side": ["side-skull_black-01"], "front": ["front-forehead-01"]}},
+ "in_front_of": [["brow", "eye"], ["nose", "mane"]],
+ "front_picture": "ref_full.png", "front_box": [270, 4, 620, 354]}

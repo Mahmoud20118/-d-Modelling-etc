@@ -1,0 +1,5 @@
+row shift from ears: -12.0 px; approved parts found: 19
+ear            approved box (606.0, 183.3, 738.0, 210.1)  measured box (616.9, 190.6, 731.3, 206.5)  diff left -10.9 top -7.3 right +6.7 bottom +3.6
+forehead plate approved box (650.0, 178.6, 694.0, 195.3)  measured box (665.1, 196.7, 679.0, 211.8)  diff left -15.1 top -18.1 right +15.0 bottom -16.5
+nose bridge    approved box (662.0, 190.7, 682.0, 217.5)  measured box (663.1, 228.6, 680.1, 248.5)  diff left -1.1 top -37.9 right +1.9 bottom -31.0
+mean absolute edge difference: 13.8 sheet px over 12 box edges

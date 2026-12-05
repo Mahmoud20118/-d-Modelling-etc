@@ -1,0 +1,34 @@
+{
+    "reference":  "../../refs/sheet.png",
+    "front":  "+z",
+    "name":  "Ash Phoenix v2 S2",
+    "views":  {
+                  "front":  {
+                                "box":  [
+                                            26,
+                                            30,
+                                            381,
+                                            668
+                                        ]
+                            },
+                  "side":  {
+                               "box":  [
+                                           392,
+                                           32,
+                                           917,
+                                           668
+                                       ],
+                               "cam":  "side"
+                           },
+                  "back":  {
+                               "box":  [
+                                           919,
+                                           28,
+                                           1263,
+                                           668
+                                       ],
+                               "cam":  "back"
+                           }
+              },
+    "glb":  "model.glb"
+}

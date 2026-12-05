@@ -1,0 +1,122 @@
+{
+ "name": "Hydra (Forma port)",
+ "glb": "../../../../models/hydra/out/Hydra.glb",
+ "reference": "~/Documents/Hydra Dragon Model/refs/1_front.jpg",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.687,
+ "scale_note": "views imply different sheet scales (103% spread): per-view height matching used, so cross-view size cannot be judged",
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    30,
+    10,
+    1350,
+    740
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.787,
+   "model_outside_ref_pct": 14.6,
+   "ref_not_covered_pct": 9.8,
+   "bbox_w_ratio": 1.034,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 101.75,
+   "ref_bbox_px": [
+    1291,
+    693
+   ],
+   "summary": [
+    "model is 22% too wide at the very top (0-10% down from the top)",
+    "model is 30% too wide at mid height (40-70% down from the top)",
+    "model is 23% too narrow at the bottom / feet (80-100% down from the top)",
+    "reference not covered by the model: blob of 3.2% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 5.5% of the reference at centre, middle",
+    "model sticks out of the reference: blob of 1.6% of the reference at right, middle"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    80,
+    395,
+    655,
+    762
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.706,
+   "model_outside_ref_pct": 10.0,
+   "ref_not_covered_pct": 22.3,
+   "bbox_w_ratio": 0.878,
+   "bbox_h_ratio": 0.997,
+   "px_per_model_unit": 51.24,
+   "ref_bbox_px": [
+    556,
+    349
+   ],
+   "summary": [
+    "model is 12% narrower than the reference overall (after matching scale)",
+    "model is 39% too narrow in the upper part (0-30% down from the top)",
+    "model is 27% too wide at mid height (40-50% down from the top)",
+    "model is 42% too narrow at the bottom / feet (80-100% down from the top)",
+    "reference not covered by the model: blob of 7.1% of the reference at centre, top",
+    "reference not covered by the model: blob of 5.4% of the reference at right, bottom",
+    "reference not covered by the model: blob of 1.7% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 4.0% of the reference at right, middle"
+   ]
+  },
+  {
+   "view": "back",
+   "camera": "back",
+   "az_el": [
+    180,
+    0
+   ],
+   "box": [
+    654,
+    25,
+    1088,
+    378
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.568,
+   "model_outside_ref_pct": 48.6,
+   "ref_not_covered_pct": 15.6,
+   "bbox_w_ratio": 1.306,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 50.22,
+   "ref_bbox_px": [
+    432,
+    342
+   ],
+   "summary": [
+    "model is 31% wider than the reference overall (after matching scale)",
+    "model is 36% too wide at mid height (0-90% down from the top)",
+    "reference not covered by the model: blob of 3.3% of the reference at centre, bottom",
+    "reference not covered by the model: blob of 2.0% of the reference at left, top",
+    "reference not covered by the model: blob of 1.8% of the reference at right, top",
+    "model sticks out of the reference: blob of 15.7% of the reference at right, top",
+    "model sticks out of the reference: blob of 14.5% of the reference at left, top",
+    "model sticks out of the reference: blob of 8.7% of the reference at left, bottom"
+   ]
+  }
+ ]
+}

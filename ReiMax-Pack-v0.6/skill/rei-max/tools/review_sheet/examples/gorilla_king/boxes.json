@@ -1,0 +1,13 @@
+{
+  "_note": "Crop boxes are ESTIMATES read by eye from the anchor sheet (3140x860), padded so the border is background. Sheet views left to right: front, side (faces left), back, 3q (faces left), high front 3q (not used).",
+  "name": "Gorilla King (Forma port)",
+  "reference": "~/Documents/ChatGPT_100_Creatures_Pack/style_anchors/04_anchor_Gorilla_King.png",
+  "glb": "model.glb",
+  "front": "+z",
+  "views": {
+    "front": {"box": [45, 225, 595, 713]},
+    "side":  {"box": [630, 140, 1195, 713], "cam": "side"},
+    "back":  {"box": [1250, 232, 1785, 713]},
+    "q":     {"box": [1850, 195, 2385, 713], "cam": "q", "az": 40, "el": 8}
+  }
+}

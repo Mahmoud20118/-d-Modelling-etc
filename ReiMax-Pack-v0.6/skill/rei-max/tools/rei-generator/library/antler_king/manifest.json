@@ -1,0 +1,61 @@
+{
+  "source": "media_1795813678463_0c80359f.glb",
+  "total_mesh_parts": 2,
+  "total_triangles": 4060,
+  "armatures": [
+    {
+      "name": "AntlerKingRig",
+      "bones": [
+        "HumanoidRootPart",
+        "LowerTorso",
+        "UpperTorso",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "Neck",
+        "Head",
+        "Jaw",
+        "LeftEar",
+        "RightEar",
+        "LeftEar2",
+        "RightEar2",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "name": "AntlerKing",
+      "verts": 11706,
+      "triangles": 3980,
+      "dimensions": [
+        1.754,
+        2.509,
+        2.924
+      ],
+      "materials": [
+        "hp",
+        "hpeye.001"
+      ]
+    },
+    {
+      "name": "Icosphere",
+      "verts": 42,
+      "triangles": 80,
+      "dimensions": [
+        1.902,
+        2.0,
+        2.0
+      ],
+      "materials": []
+    }
+  ]
+}

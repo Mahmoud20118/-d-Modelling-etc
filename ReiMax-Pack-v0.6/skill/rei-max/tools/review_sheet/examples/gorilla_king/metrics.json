@@ -1,0 +1,136 @@
+{
+ "name": "Gorilla King (Forma port)",
+ "glb": "model.glb",
+ "reference": "~/Documents/ChatGPT_100_Creatures_Pack/style_anchors/04_anchor_Gorilla_King.png",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.952,
+ "scale_note": "views imply different sheet scales (19% spread): per-view height matching used, so cross-view size cannot be judged",
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    45,
+    225,
+    595,
+    713
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.976,
+   "model_outside_ref_pct": 0.9,
+   "ref_not_covered_pct": 1.5,
+   "bbox_w_ratio": 1.0,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 57.02,
+   "ref_bbox_px": [
+    536,
+    471
+   ],
+   "summary": [
+    "silhouette matches within the 10% band tolerance"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    630,
+    140,
+    1195,
+    713
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.977,
+   "model_outside_ref_pct": 1.6,
+   "ref_not_covered_pct": 0.7,
+   "bbox_w_ratio": 0.998,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 67.8,
+   "ref_bbox_px": [
+    534,
+    560
+   ],
+   "summary": [
+    "silhouette matches within the 10% band tolerance"
+   ]
+  },
+  {
+   "view": "back",
+   "camera": "back",
+   "az_el": [
+    180,
+    0
+   ],
+   "box": [
+    1250,
+    232,
+    1785,
+    713
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.975,
+   "model_outside_ref_pct": 1.0,
+   "ref_not_covered_pct": 1.5,
+   "bbox_w_ratio": 1.006,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 57.02,
+   "ref_bbox_px": [
+    533,
+    471
+   ],
+   "summary": [
+    "silhouette matches within the 10% band tolerance"
+   ]
+  },
+  {
+   "view": "q",
+   "camera": "q",
+   "az_el": [
+    40,
+    8
+   ],
+   "box": [
+    1850,
+    195,
+    2385,
+    713
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.881,
+   "model_outside_ref_pct": 4.7,
+   "ref_not_covered_pct": 7.7,
+   "bbox_w_ratio": 0.981,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 57.04,
+   "ref_bbox_px": [
+    533,
+    501
+   ],
+   "summary": [
+    "model is 19% too narrow at the very top (0-20% down from the top)",
+    "model is 25% too wide at the bottom / feet (90-100% down from the top)",
+    "reference not covered by the model: blob of 1.6% of the reference at left, top"
+   ]
+  }
+ ]
+}

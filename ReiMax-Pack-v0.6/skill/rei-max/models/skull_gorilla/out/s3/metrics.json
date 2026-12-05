@@ -1,0 +1,116 @@
+{
+ "name": "Skull Gorilla S3 (compared below the elbows; forearms and fists removed)",
+ "glb": "model.glb",
+ "reference": "../../refs/sheet.png",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.89,
+ "scale_note": null,
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    8,
+    214,
+    396,
+    520
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "width",
+   "cut_edges": [
+    "top"
+   ],
+   "iou": 0.927,
+   "model_outside_ref_pct": 3.5,
+   "ref_not_covered_pct": 4.0,
+   "bbox_w_ratio": 1.0,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 48.7,
+   "ref_bbox_px": [
+    374,
+    303
+   ],
+   "summary": [
+    "model is 13% too wide in the lower part (70-80% down from the top)",
+    "model sticks out of the reference: blob of 2.2% of the reference at centre, bottom"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    412,
+    214,
+    772,
+    520
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "width",
+   "cut_edges": [
+    "top"
+   ],
+   "iou": 0.822,
+   "model_outside_ref_pct": 7.4,
+   "ref_not_covered_pct": 11.7,
+   "bbox_w_ratio": 1.0,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 49.04,
+   "ref_bbox_px": [
+    353,
+    303
+   ],
+   "summary": [
+    "model is 18% too narrow at the very top (0-20% down from the top)",
+    "model is 16% too wide in the lower part (60-80% down from the top)",
+    "model is 24% too narrow at the bottom / feet (90-100% down from the top)",
+    "reference not covered by the model: blob of 6.1% of the reference at right, top",
+    "model sticks out of the reference: blob of 2.8% of the reference at right, bottom",
+    "model sticks out of the reference: blob of 2.7% of the reference at left, middle"
+   ]
+  },
+  {
+   "view": "back",
+   "camera": "back",
+   "az_el": [
+    180,
+    0
+   ],
+   "box": [
+    776,
+    214,
+    1162,
+    520
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "width",
+   "cut_edges": [
+    "top"
+   ],
+   "iou": 0.922,
+   "model_outside_ref_pct": 4.7,
+   "ref_not_covered_pct": 3.4,
+   "bbox_w_ratio": 1.0,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 48.57,
+   "ref_bbox_px": [
+    373,
+    303
+   ],
+   "summary": [
+    "model is 11% too wide in the upper part (10-20% down from the top)",
+    "model sticks out of the reference: blob of 1.9% of the reference at centre, bottom"
+   ]
+  }
+ ]
+}

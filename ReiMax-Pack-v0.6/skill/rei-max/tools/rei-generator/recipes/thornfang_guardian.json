@@ -1,0 +1,48 @@
+{
+  "name": "thornfang_guardian",
+  "archetype": "jungle_spirit",
+  "triangle_budget": 7000,
+  "proportions": {
+    "torso_scale": {"sx": 1.06, "su": 1.02, "sv": 1.04},
+    "chest_depth": 1.20,
+    "belly_tuck": 1.24,
+    "leg_length": 1.05,
+    "leg_thickness": 1.10,
+    "neck_rise": 1.32,
+    "head_scale": 0.94,
+    "snout_length": 0.88,
+    "snout_width": 0.80,
+    "jaw_reach": 0.86
+  },
+  "features": {
+    "head_style": "regal",
+    "chin_tuft": true,
+    "forehead_gem": true,
+    "ears": {"type": "temple_swept", "height": 34, "width": 22, "spread": 44},
+    "antlers": {"enabled": true, "span": 1.04, "crystals": true, "vines": true},
+    "tail": {"type": "leaf_plume", "length": 1.08, "thickness": 1.05},
+    "fur": {"style": "leaf_mane", "rows": 4},
+    "armour": {"chest_gem": true, "pauldrons": true, "thigh_plates": true, "leg_vines": true},
+    "fangs": false,
+    "claws": true
+  },
+  "palette": {
+    "primary": "#6e4628",
+    "primary_dark": "#432917",
+    "primary_light": "#9c6b3e",
+    "secondary": "#b58654",
+    "belly": "#4e3420",
+    "antler": "#5a3820",
+    "fur_a": "#2c5e21",
+    "fur_b": "#4f9a28",
+    "fur_c": "#92d82e",
+    "eye": "#68ff38",
+    "nose": "#1a1412",
+    "mouth": "#2b1612",
+    "claw": "#272220",
+    "accent": "#9c6b3e"
+  },
+  "glowing": {
+    "eye": 0.95
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "frost_wolf",
+  "archetype": "canine",
+  "triangle_budget": 7000,
+  "proportions": {
+    "torso_scale": {"sx": 0.94, "su": 1.06, "sv": 1.0},
+    "chest_depth": 1.08,
+    "belly_tuck": 1.18,
+    "leg_length": 1.05,
+    "leg_thickness": 0.95,
+    "neck_rise": 1.12,
+    "head_scale": 1.0,
+    "snout_length": 1.35,
+    "snout_width": 0.85,
+    "jaw_reach": 1.12
+  },
+  "features": {
+    "ears": {"type": "pointed", "height": 70, "width": 34, "spread": 24},
+    "tail": {"type": "fluffy_brush", "length": 1.15, "thickness": 1.3},
+    "fur": {"style": "ruff", "rows": 3},
+    "fangs": true,
+    "claws": true,
+    "collar": false
+  },
+  "palette": {
+    "primary": "#4a5d73",
+    "secondary": "#dbe6f2",
+    "belly": "#eff5fb",
+    "eye": "#16cdbd",
+    "nose": "#120d10",
+    "mouth": "#4b0e18",
+    "ivory": "#f7eedb",
+    "claw": "#252b34"
+  },
+  "glowing": {
+    "eye": 0.65
+  }
+}

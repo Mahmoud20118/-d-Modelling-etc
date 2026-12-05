@@ -1,0 +1,12 @@
+Forma - modified fork used by Rei Max
+=====================================
+Upstream: https://github.com/wrong-nebula/forma  (base commit eb7d3ac)
+Licence: GNU GPL (see source/LICENSE). This fork is shared under the same licence; full source is in source/.
+
+What the fork adds (creature tools): hull, skin, leaf, studs, inspect('tris'), flat-colour multi-view PNG preview,
+triangle budget report. New files: crates/forma-core/src/{budget,preview,solids}.rs, docs/CREATURE_TOOLS.md.
+rei-max-changes.patch = changes to existing upstream files (the new files listed above are only in source/).
+
+bin/forma-mcp.exe = prebuilt Windows x64 build of this source (what the MCP server runs).
+Rebuild yourself:  cd source ; cargo build --release -p forma-mcp
+Check it works: in Claude Code, forma.inspect('creature') must list hull, skin, leaf and studs.

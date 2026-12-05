@@ -1,0 +1,2 @@
+{"name": "Skull Gorilla SDF body (compared below the elbows; forearms and fists removed)", "reference": "../../refs/sheet.png", "glb": "combined.glb", "front": "+z",
+ "views": {"front": {"box": [8, 214, 396, 520], "cut": ["top"]}, "side": {"box": [412, 214, 772, 520], "cam": "side", "cut": ["top"]}, "back": {"box": [776, 214, 1162, 520], "cam": "back", "cut": ["top"]}}}

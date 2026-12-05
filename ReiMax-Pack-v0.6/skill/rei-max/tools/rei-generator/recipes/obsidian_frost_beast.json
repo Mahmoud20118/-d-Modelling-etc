@@ -1,0 +1,33 @@
+{
+  "name": "obsidian_frost_beast",
+  "builder": "hero_traced",
+  "archetype": "jungle_spirit",
+  "triangle_budget": 7000,
+  "proportions": {
+    "torso_scale": {"sx": 1.08, "su": 0.96, "sv": 1.02}
+  },
+  "features": {
+    "forehead_gem": true,
+    "antlers": {"enabled": false},
+    "fur": {"style": "leaf_mane"},
+    "tail": {"type": "leaf_plume"},
+    "armour": {"chest_gem": true, "leg_vines": false}
+  },
+  "palette": {
+    "primary": "#2d3444",
+    "primary_dark": "#1b202b",
+    "primary_light": "#465269",
+    "secondary": "#a8bbd4",
+    "belly": "#222836",
+    "fur_a": "#3c6e91",
+    "fur_b": "#69b4d8",
+    "fur_c": "#d4f1ff",
+    "eye": "#22f0ff",
+    "nose": "#0e1117",
+    "claw": "#12161f",
+    "accent": "#69b4d8"
+  },
+  "glowing": {
+    "eye": 0.95
+  }
+}

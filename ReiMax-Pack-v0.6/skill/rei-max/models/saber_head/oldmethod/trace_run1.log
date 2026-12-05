@@ -1,0 +1,28 @@
+05:22:40
+NOTE side: the marked crown_horn_tall also touched 1 separate face(s); they are traced on their own
+NOTE side: the marked crown_band also touched 1 separate face(s); they are traced on their own
+NOTE side: the marked brow also touched 1 separate face(s); they are traced on their own
+NOTE side: the marked chin_tufts also touched 1 separate face(s); they are traced on their own
+NOTE side: the marked ruff_orange_back also touched 1 separate face(s); they are traced on their own
+side: 74 pieces, overlay_side.png (picture | tracing)
+NOTE front: the gem marked at [800, 505] took no face (a neighbouring mark owns them)
+NOTE front: the brow_R marked at [1025, 805] took no face (a neighbouring mark owns them)
+NOTE front: the eye_L marked at [575, 795] took no face (a neighbouring mark owns them)
+NOTE front: the eye_R marked at [1008, 858] took no face (a neighbouring mark owns them)
+NOTE front: the marked nose also touched 1 separate face(s); they are traced on their own
+NOTE front: the marked eye_pocket_R also touched 1 separate face(s); they are traced on their own
+NOTE front: the marked crest_blade_L also touched 1 separate face(s); they are traced on their own
+NOTE front: the marked ruff_orange_up_R also touched 1 separate face(s); they are traced on their own
+NOTE front: the marked ruff_orange_mid_R also touched 1 separate face(s); they are traced on their own
+NOTE front: the marked ruff_orange_low_L also touched 1 separate face(s); they are traced on their own
+NOTE front: the marked ruff_orange_low_R also touched 2 separate face(s); they are traced on their own
+NOTE front: the marked muzzle_white_R also touched 1 separate face(s); they are traced on their own
+front: 249 pieces, overlay_front.png (picture | tracing)
+CHECK side-ruff_orange_back-01: a covered area (ruff_orange_back) is traced as one piece over 7% of the body; mark its feathers, scales or plates one by one
+CHECK side-mane_dark-01: a covered area (mane_dark) is traced as one piece over 50% of the body; mark its feathers, scales or plates one by one
+323 pieces saved to pieces.json. Open every overlay and fix wrong outlines.
+
+real	4m59.575s
+user	0m0.031s
+sys	0m0.015s
+05:27:40

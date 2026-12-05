@@ -1,0 +1,130 @@
+{
+ "name": "Ash Phoenix v2 S4",
+ "glb": "model.glb",
+ "reference": "../../refs/sheet.png",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.72,
+ "scale_note": null,
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    26,
+    30,
+    381,
+    668
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.71,
+   "model_outside_ref_pct": 21.1,
+   "ref_not_covered_pct": 14.0,
+   "bbox_w_ratio": 1.086,
+   "bbox_h_ratio": 0.998,
+   "px_per_model_unit": 50.37,
+   "ref_bbox_px": [
+    344,
+    631
+   ],
+   "summary": [
+    "model is 9% wider than the reference overall (after matching scale)",
+    "model is 41% too narrow at the very top (0-20% down from the top)",
+    "model is 70% too wide in the upper part (20-40% down from the top)",
+    "model is 26% too narrow at the bottom / feet (80-100% down from the top)",
+    "reference not covered by the model: blob of 2.8% of the reference at right, bottom",
+    "reference not covered by the model: blob of 2.6% of the reference at left, bottom",
+    "reference not covered by the model: blob of 1.9% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 5.8% of the reference at right, top",
+    "model sticks out of the reference: blob of 5.6% of the reference at left, top",
+    "model sticks out of the reference: blob of 2.1% of the reference at centre, bottom"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    392,
+    32,
+    917,
+    668
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.74,
+   "model_outside_ref_pct": 17.8,
+   "ref_not_covered_pct": 12.9,
+   "bbox_w_ratio": 1.01,
+   "bbox_h_ratio": 0.998,
+   "px_per_model_unit": 49.7,
+   "ref_bbox_px": [
+    514,
+    623
+   ],
+   "summary": [
+    "model is 20% too narrow at the very top (0-20% down from the top)",
+    "model is 13% too wide in the upper part (20-40% down from the top)",
+    "model is 20% too wide in the lower part (60-70% down from the top)",
+    "model is 19% too narrow at the bottom / feet (80-100% down from the top)",
+    "reference not covered by the model: blob of 2.5% of the reference at right, bottom",
+    "reference not covered by the model: blob of 1.6% of the reference at right, bottom",
+    "model sticks out of the reference: blob of 6.5% of the reference at left, middle",
+    "model sticks out of the reference: blob of 2.8% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 2.5% of the reference at right, top"
+   ]
+  },
+  {
+   "view": "back",
+   "camera": "back",
+   "az_el": [
+    180,
+    0
+   ],
+   "box": [
+    919,
+    28,
+    1263,
+    668
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.709,
+   "model_outside_ref_pct": 21.2,
+   "ref_not_covered_pct": 14.1,
+   "bbox_w_ratio": 1.125,
+   "bbox_h_ratio": 0.998,
+   "px_per_model_unit": 50.36,
+   "ref_bbox_px": [
+    331,
+    631
+   ],
+   "summary": [
+    "model is 13% wider than the reference overall (after matching scale)",
+    "model is 37% too narrow at the very top (0-20% down from the top)",
+    "model is 71% too wide in the upper part (20-40% down from the top)",
+    "model is 12% too wide in the lower part (60-70% down from the top)",
+    "model is 33% too narrow at the bottom / feet (80-100% down from the top)",
+    "reference not covered by the model: blob of 3.0% of the reference at right, bottom",
+    "reference not covered by the model: blob of 2.6% of the reference at centre, bottom",
+    "reference not covered by the model: blob of 2.2% of the reference at left, bottom",
+    "model sticks out of the reference: blob of 9.1% of the reference at left, middle",
+    "model sticks out of the reference: blob of 5.5% of the reference at right, top",
+    "model sticks out of the reference: blob of 2.7% of the reference at right, middle"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "jungle_spirit",
+  "archetype": "jungle_spirit",
+  "triangle_budget": 7000,
+  "palette": {
+    "primary": "#6e4628",
+    "primary_dark": "#432917",
+    "primary_light": "#9c6b3e",
+    "secondary": "#b58654",
+    "belly": "#4e3420",
+    "antler": "#5a3820",
+    "fur_a": "#2c5e21",
+    "fur_b": "#4f9a28",
+    "fur_c": "#92d82e",
+    "eye": "#68ff38",
+    "nose": "#1a1412",
+    "mouth": "#2b1612",
+    "claw": "#272220",
+    "accent": "#9c6b3e"
+  },
+  "glowing": {
+    "eye": 0.95
+  }
+}

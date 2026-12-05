@@ -1,0 +1,111 @@
+"""Skull Gorilla S3 mane, built the Gorilla King way (learned from models/gorilla_king/build.js, lines 60-77, not copied):
+ * a dark hump core under the fur, so no body shows through;
+ * each TIER is ONE lofted skin across the back: every column is a 5-point cross-section [top, mid, hem, mid under, top under],
+   and the hem rows alternate long (a tip) and short (a valley), so one continuous sheet has a zigzag pointed hem;
+ * 5 tiers overlap down the back, alternating a light and a mid tone, ending in a V over the hips;
+ * the head gets the same sheets as three arcs around the skull, tiers set further back one after another.
+Sheets are seated on the real body (ray cast, build/seat_mane.py -> mane_seats.json); all numbers are named constants."""
+import json
+import math
+import os
+
+from common import at, kit
+
+G = '04 mane'
+kit.COLOURS.update({'mane_deep': '3b566b'})
+SEATS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mane_seats.json')))
+GRID, DXS, ROWS_G = SEATS['grid'], SEATS['dx'], SEATS['rows']
+SINK, VALLEY, TOP_LIFT = 12.0, .68, 6.0                            # how far the sheet sinks into the body; valley depth as a share of a tip
+TIP_LIFT, VALLEY_LIFT = 38.0, 20.0                 # how far the hem flares off the body at a tip / in a valley
+# --- back tiers: (top row, tip length, tone)
+BACK_TIERS = [(192, 62, 'mane_light'), (218, 66, 'mane_mid'), (242, 70, 'mane_light'), (272, 74, 'mane_mid'),
+              (302, 78, 'mane_light'), (334, 82, 'mane_mid'), (366, 86, 'mane_light'), (396, 84, 'mane_mid')]
+BACK_HALF = [(188, 60), (215, 94), (250, 106), (300, 104), (340, 98), (380, 74), (420, 40)]
+SHOULDER_EXTRA, TIP_SPACING = 48, 54
+HUMP = [(580, 196, 402, 104), (640, 206, 396, 100), (690, 262, 392, 84), (530, 216, 394, 96)]   # trunk slices under the fur
+# --- head arcs: (root radius, tip length, tips, plane s, tone)
+HEAD_C = (0.0, 262.0)
+HEAD_TIERS = [(50, 40, 3, 462, 'mane_light'), (62, 50, 4, 474, 'mane_mid'), (76, 58, 3, 486, 'mane_light'), (90, 64, 4, 498, 'mane_mid')]
+ARC_DEG, ASPECT_X, ASPECT_Y, TOP_BOOST = 160, 1.3, .95, 1.9
+HEAD_SWEEP = 28.0                                   # the hem sweeps back over the shoulders like the sheet's mane (cap, not a wall)
+
+
+def interp(table, x):
+    if x <= table[0][0]:
+        return table[0][1]
+    for (x0, y0), (x1, y1) in zip(table, table[1:]):
+        if x <= x1:
+            return y0 + (y1 - y0) * (x - x0) / (x1 - x0)
+    return table[-1][1]
+
+
+def seat(dx, row):
+    ix = round((dx - DXS[0]) / (DXS[1] - DXS[0])); ir = round((row - ROWS_G[0]) / (ROWS_G[1] - ROWS_G[0]))
+    for rr in (0, 1, -1, 2, -2):
+        for cc in (0, 1, -1):
+            hit = GRID.get(f'{DXS[min(max(ix + cc, 0), len(DXS) - 1)]},{ROWS_G[min(max(ir + rr, 0), len(ROWS_G) - 1)]}')
+            if hit:
+                return hit[0], hit[1]
+    return None
+
+
+def surf(dx, row, lift):
+    """point on (lift > 0: above) the real back surface behind (dx, row)"""
+    hit = seat(dx, row)
+    if not hit:
+        return None
+    s, n = hit
+    return (dx + n[0] * lift, s + n[1] * lift, row + n[2] * lift)
+
+
+def sheet(name, columns, colour):
+    rings = [[at(*p) for p in col] for col in columns if col and all(col)]
+    if len(rings) >= 2:
+        kit.skin(name, rings, lambda band, k: colour, G, split=False)
+
+
+def back_tier(k, top, length, tone):
+    half = interp(BACK_HALF, top) + (SHOULDER_EXTRA if top < 262 else 0)
+    n = max(2, round(2 * half / TIP_SPACING))
+    cols = []
+    for j in range(2 * n + 1):
+        x = -half + j * (2 * half / (2 * n))
+        tip = j % 2 == 1
+        ln = length * (1.0 if tip else VALLEY)
+        if top > 380 and tip and abs(x) < half / n * .6:
+            ln = min(ln * 1.1, 470 - top)                             # the centre tuft leads the V, but stays above the ground
+        lift = TIP_LIFT if tip else VALLEY_LIFT
+        end = top + ln
+        cols.append([surf(x, top, TOP_LIFT), surf(x, (top + end) / 2, lift * .8), surf(x, end, lift),
+                     surf(x, (top + end) / 2, -SINK), surf(x, top, -SINK)])
+    sheet(f'back{k}', cols, tone)
+
+
+def head_tier(t, r0, length, n, s_t, tone):
+    cols = []
+    m = 2 * n + 1
+    for j in range(m):
+        a = math.radians(-ARC_DEG + j * 2 * ARC_DEG / (m - 1))
+        tip = j % 2 == 1
+        boost = TOP_BOOST if tip and abs(math.degrees(a)) < 2 * ARC_DEG / (m - 1) * .6 else 1.0
+        ln = length * (1.0 if tip else VALLEY) * boost
+        d = (math.sin(a) * ASPECT_X, -math.cos(a) * ASPECT_Y)
+
+        def p(r, s):
+            return (HEAD_C[0] + d[0] * r, s, HEAD_C[1] + d[1] * r)
+        cols.append([p(r0, s_t), p(r0 + ln * .5, s_t + HEAD_SWEEP * .35), p(r0 + ln, s_t + HEAD_SWEEP), p(r0 + ln * .5, s_t + HEAD_SWEEP * .35 + 10), p(r0, s_t + 12)])
+    sheet(f'head{t}', cols, tone)
+
+
+def hump_core() -> None:
+    from common import skin_rings, trunk_ring
+    rings = [trunk_ring(s + 3, top - 3, top + .62 * (bottom - top), half + 3) for s, top, bottom, half in sorted(HUMP)]
+    skin_rings('hump', rings, 'mane_deep', G)
+
+
+def build() -> None:
+    hump_core()
+    for k, (top, length, tone) in enumerate(BACK_TIERS):
+        back_tier(k, top, length, tone)
+    for t, (r0, length, n, s_t, tone) in enumerate(HEAD_TIERS):
+        head_tier(t, r0, length, n, s_t, tone)

@@ -1,0 +1,12 @@
+{
+  "name": "Thunder Wolf S2 v3 slim",
+  "reference": "../../refs/sheet.png",
+  "glb": "model.glb",
+  "front": "+z",
+  "_note": "S2 is the bare core without fur, ruff or lightning, so the sheet silhouette (with fur) is larger by design",
+  "views": {
+    "front": {"box": [50, 50, 330, 392]},
+    "side":  {"box": [375, 50, 915, 392], "cam": "side"},
+    "back":  {"box": [945, 50, 1225, 392], "cam": "back"}
+  }
+}

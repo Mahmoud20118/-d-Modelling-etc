@@ -1,0 +1,117 @@
+{
+ "name": "Thunder Wolf S2 v3 slim",
+ "glb": "model.glb",
+ "reference": "../../refs/sheet.png",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.705,
+ "scale_note": null,
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    50,
+    50,
+    330,
+    392
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.672,
+   "model_outside_ref_pct": 2.1,
+   "ref_not_covered_pct": 31.4,
+   "bbox_w_ratio": 0.689,
+   "bbox_h_ratio": 0.997,
+   "px_per_model_unit": 50.91,
+   "ref_bbox_px": [
+    270,
+    334
+   ],
+   "summary": [
+    "model is 31% narrower than the reference overall (after matching scale)",
+    "model is 30% too narrow at mid height (0-100% down from the top)",
+    "reference not covered by the model: blob of 12.2% of the reference at left, middle",
+    "reference not covered by the model: blob of 8.7% of the reference at right, middle",
+    "reference not covered by the model: blob of 4.3% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 1.5% of the reference at centre, middle"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    375,
+    50,
+    915,
+    392
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.751,
+   "model_outside_ref_pct": 4.2,
+   "ref_not_covered_pct": 21.8,
+   "bbox_w_ratio": 0.992,
+   "bbox_h_ratio": 1.003,
+   "px_per_model_unit": 50.91,
+   "ref_bbox_px": [
+    529,
+    334
+   ],
+   "summary": [
+    "model is 33% too narrow in the upper part (0-40% down from the top)",
+    "model is 25% too narrow in the lower part (60-80% down from the top)",
+    "model is 37% too narrow at the bottom / feet (90-100% down from the top)",
+    "reference not covered by the model: blob of 5.0% of the reference at right, middle",
+    "reference not covered by the model: blob of 4.7% of the reference at left, bottom",
+    "reference not covered by the model: blob of 2.3% of the reference at centre, bottom"
+   ]
+  },
+  {
+   "view": "back",
+   "camera": "back",
+   "az_el": [
+    180,
+    0
+   ],
+   "box": [
+    945,
+    50,
+    1225,
+    392
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.693,
+   "model_outside_ref_pct": 0.7,
+   "ref_not_covered_pct": 30.2,
+   "bbox_w_ratio": 0.694,
+   "bbox_h_ratio": 0.997,
+   "px_per_model_unit": 50.91,
+   "ref_bbox_px": [
+    268,
+    334
+   ],
+   "summary": [
+    "model is 31% narrower than the reference overall (after matching scale)",
+    "model is 30% too narrow at mid height (0-100% down from the top)",
+    "reference not covered by the model: blob of 9.6% of the reference at left, middle",
+    "reference not covered by the model: blob of 8.0% of the reference at right, middle",
+    "reference not covered by the model: blob of 4.5% of the reference at centre, bottom"
+   ]
+  }
+ ]
+}

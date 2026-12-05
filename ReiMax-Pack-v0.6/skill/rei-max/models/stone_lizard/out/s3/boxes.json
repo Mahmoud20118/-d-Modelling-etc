@@ -1,0 +1,11 @@
+{
+  "name": "Stone Lizard S3",
+  "reference": "../../refs/sheet.png",
+  "glb": "model.glb",
+  "front": "+z",
+  "views": {
+    "front": {"box": [20, 150, 303, 487]},
+    "side":  {"box": [310, 178, 856, 487], "cam": "side"},
+    "back":  {"box": [868, 150, 1152, 487], "cam": "back"}
+  }
+}

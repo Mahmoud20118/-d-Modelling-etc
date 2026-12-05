@@ -1,0 +1,761 @@
+diff --git a/crates/forma-core/src/export.rs b/crates/forma-core/src/export.rs
+index 70b6932..b115d07 100644
+--- a/crates/forma-core/src/export.rs
++++ b/crates/forma-core/src/export.rs
+@@ -379,6 +379,7 @@ pub fn write_scene_glb_bytes_with_unit(
+     let mut gltf_meshes: Vec<serde_json::Value> = Vec::new();
+     let mut mesh_ptr_map: HashMap<usize, usize> = HashMap::new();
+     let mut gltf_nodes: Vec<serde_json::Value> = Vec::new();
++    let mut any_studs = false;
+ 
+     for &(node_name, arc_mesh, trans) in nodes {
+         let ptr = std::sync::Arc::as_ptr(arc_mesh) as usize;
+@@ -438,17 +439,19 @@ pub fn write_scene_glb_bytes_with_unit(
+                 });
+                 if has_mats {
+                     let mat = &mesh.materials[p.gid];
+-                    let key = format!("{}:{:?}:{}:{}", mat.name, mat.color, mat.metallic, mat.roughness);
++                    let key = format!("{}:{:?}:{}:{}:{}", mat.name, mat.color, mat.metallic, mat.roughness, mat.studs);
++                    any_studs |= mat.studs;
+                     let mslot = *mat_dedup.entry(key).or_insert_with(|| {
+                         let idx = gltf_materials.len();
+-                        gltf_materials.push(serde_json::json!({
+-                            "name": mat.name,
+-                            "pbrMetallicRoughness": {
+-                                "baseColorFactor": mat.color,
+-                                "metallicFactor": mat.metallic,
+-                                "roughnessFactor": mat.roughness
+-                            }
+-                        }));
++                        let mut pbr = serde_json::json!({
++                            "baseColorFactor": mat.color,
++                            "metallicFactor": mat.metallic,
++                            "roughnessFactor": mat.roughness
++                        });
++                        if mat.studs {
++                            pbr["baseColorTexture"] = serde_json::json!({"index": 0});
++                        }
++                        gltf_materials.push(serde_json::json!({"name": mat.name, "pbrMetallicRoughness": pbr}));
+                         idx
+                     });
+                     prim["material"] = serde_json::json!(mslot);
+@@ -473,6 +476,13 @@ pub fn write_scene_glb_bytes_with_unit(
+         return Err("scene had no non-empty meshes to export".into());
+     }
+     while bin.len() % 4 != 0 { bin.push(0); }
++    let stud_png = if any_studs { Some(crate::solids::stud_texture_png()) } else { None };
++    if let Some(png) = &stud_png {
++        let off = bin.len();
++        bin.extend_from_slice(png);
++        bviews.push(serde_json::json!({"buffer":0,"byteOffset":off,"byteLength":png.len()}));
++        while bin.len() % 4 != 0 { bin.push(0); }
++    }
+ 
+     let node_indices: Vec<usize> = (0..gltf_nodes.len()).collect();
+     let mut root = serde_json::json!({
+@@ -488,6 +498,11 @@ pub fn write_scene_glb_bytes_with_unit(
+     if !gltf_materials.is_empty() {
+         root["materials"] = serde_json::json!(gltf_materials);
+     }
++    if stud_png.is_some() {
++        root["images"] = serde_json::json!([{"bufferView": bviews.len() - 1, "mimeType": "image/png"}]);
++        root["samplers"] = serde_json::json!([{"magFilter": 9728, "minFilter": 9728, "wrapS": 10497, "wrapT": 10497}]);
++        root["textures"] = serde_json::json!([{"sampler": 0, "source": 0}]);
++    }
+ 
+     let mut json_bytes = root.to_string().into_bytes();
+     while json_bytes.len() % 4 != 0 { json_bytes.push(b' '); }
+diff --git a/crates/forma-core/src/import.rs b/crates/forma-core/src/import.rs
+index d17a4a8..8b42bc2 100644
+--- a/crates/forma-core/src/import.rs
++++ b/crates/forma-core/src/import.rs
+@@ -464,7 +464,7 @@ pub fn read_glb_bytes_with_opts(bytes: &[u8], yup_override: Option<bool>) -> Res
+                     let roughness = pbr.and_then(|p| p.get("roughnessFactor")).and_then(|v| v.as_f64()).unwrap_or(0.5) as f32;
+                     let name = mval.get("name").and_then(|v| v.as_str()).unwrap_or("imported_mat").to_string();
+                     let slot = out.materials.len() as u16;
+-                    out.materials.push(Material { name, color: col, metallic, roughness });
++                    out.materials.push(Material { name, color: col, metallic, roughness, studs: false });
+                     mat_map.insert(mi, slot);
+                     Some(slot)
+                 });
+diff --git a/crates/forma-core/src/lib.rs b/crates/forma-core/src/lib.rs
+index 1384d38..680772e 100644
+--- a/crates/forma-core/src/lib.rs
++++ b/crates/forma-core/src/lib.rs
+@@ -11,6 +11,7 @@
+ //! - A scene-level model length unit (default metre) that unit-aware exporters (3MF, STEP, GLB) honour
+ 
+ pub mod boolean;
++pub mod budget;
+ pub mod curves;
+ pub mod deform;
+ pub mod export;
+@@ -19,11 +20,13 @@ pub mod invariants;
+ pub mod math;
+ pub mod mesh;
+ pub mod ops;
++pub mod preview;
+ pub mod primitives;
+ pub mod remesh;
+ pub mod render;
+ pub mod scene;
+ pub mod selector;
++pub mod solids;
+ pub mod spatial;
+ pub mod units;
+ pub mod uv;
+diff --git a/crates/forma-core/src/mesh.rs b/crates/forma-core/src/mesh.rs
+index 5e82818..053490e 100644
+--- a/crates/forma-core/src/mesh.rs
++++ b/crates/forma-core/src/mesh.rs
+@@ -14,6 +14,9 @@ pub struct Material {
+     pub color: [f32; 4],
+     pub metallic: f32,
+     pub roughness: f32,
++    /// Flat stud texture (tiled, no relief) multiplied into the colour on GLB scene export.
++    #[serde(default)]
++    pub studs: bool,
+ }
+ 
+ impl Default for Material {
+@@ -23,6 +26,7 @@ impl Default for Material {
+             color: [0.78, 0.80, 0.84, 1.0],
+             metallic: 0.1,
+             roughness: 0.55,
++            studs: false,
+         }
+     }
+ }
+diff --git a/crates/forma-core/src/render.rs b/crates/forma-core/src/render.rs
+index 4391d23..bac45d2 100644
+--- a/crates/forma-core/src/render.rs
++++ b/crates/forma-core/src/render.rs
+@@ -169,7 +169,7 @@ impl Framebuffer {
+ 
+     fn draw_label(&mut self, mut x: i32, y: i32, text: &str) {
+         for ch in text.bytes() {
+-            let glyph: [u8; 5] = match ch {
++            let glyph: [u8; 5] = match ch.to_ascii_uppercase() {
+                 b'A' => [0b010, 0b101, 0b111, 0b101, 0b101],
+                 b'B' => [0b110, 0b101, 0b110, 0b101, 0b110],
+                 b'C' => [0b011, 0b100, 0b100, 0b100, 0b011],
+@@ -186,6 +186,31 @@ impl Framebuffer {
+                 b'R' => [0b110, 0b101, 0b110, 0b101, 0b101],
+                 b'S' => [0b011, 0b100, 0b010, 0b001, 0b110],
+                 b'T' => [0b111, 0b010, 0b010, 0b010, 0b010],
++                b'D' => [0b110, 0b101, 0b101, 0b101, 0b110],
++                b'J' => [0b001, 0b001, 0b001, 0b101, 0b010],
++                b'M' => [0b101, 0b111, 0b111, 0b101, 0b101],
++                b'Q' => [0b010, 0b101, 0b101, 0b110, 0b011],
++                b'U' => [0b101, 0b101, 0b101, 0b101, 0b111],
++                b'V' => [0b101, 0b101, 0b101, 0b101, 0b010],
++                b'W' => [0b101, 0b101, 0b111, 0b111, 0b101],
++                b'X' => [0b101, 0b101, 0b010, 0b101, 0b101],
++                b'Y' => [0b101, 0b101, 0b010, 0b010, 0b010],
++                b'Z' => [0b111, 0b001, 0b010, 0b100, 0b111],
++                b'0' => [0b111, 0b101, 0b101, 0b101, 0b111],
++                b'1' => [0b010, 0b110, 0b010, 0b010, 0b111],
++                b'2' => [0b110, 0b001, 0b010, 0b100, 0b111],
++                b'3' => [0b110, 0b001, 0b010, 0b001, 0b110],
++                b'4' => [0b101, 0b101, 0b111, 0b001, 0b001],
++                b'5' => [0b111, 0b100, 0b110, 0b001, 0b110],
++                b'6' => [0b011, 0b100, 0b111, 0b101, 0b111],
++                b'7' => [0b111, 0b001, 0b010, 0b010, 0b010],
++                b'8' => [0b111, 0b101, 0b111, 0b101, 0b111],
++                b'9' => [0b111, 0b101, 0b111, 0b001, 0b110],
++                b'/' => [0b001, 0b001, 0b010, 0b100, 0b100],
++                b'-' => [0b000, 0b000, 0b111, 0b000, 0b000],
++                b'_' => [0b000, 0b000, 0b000, 0b000, 0b111],
++                b'*' => [0b000, 0b101, 0b010, 0b101, 0b000],
++                b'.' => [0b000, 0b000, 0b000, 0b000, 0b010],
+                 _ => [0; 5],
+             };
+             for (row, &bits) in glyph.iter().enumerate() {
+@@ -244,13 +269,29 @@ fn render_views_to_png(
+     size: usize,
+     views: &[ViewSpec<'_>],
+     draw_crosshairs: bool,
++) -> Result<Vec<u8>, String> {
++    let size = size.clamp(128, 2048);
++    let rgb = render_views_rgb(mesh, size, size, views, draw_crosshairs, None)?;
++    Ok(encode_png_rgb(size as u32, size as u32, &rgb))
++}
++
++/// Core rasteriser: draws `views` of `mesh` into a fresh `w`x`h` RGB buffer.
++/// `frame` (optional) replaces the mesh vertices when fitting each view, so a close-up can frame a
++/// region or part group instead of everything that is drawn.
++fn render_views_rgb(
++    mesh: &PolyMesh,
++    w: usize,
++    h: usize,
++    views: &[ViewSpec<'_>],
++    draw_crosshairs: bool,
++    frame: Option<&[Vec3]>,
+ ) -> Result<Vec<u8>, String> {
+     if mesh.faces.is_empty() || mesh.verts.is_empty() {
+         return Err("cannot render empty mesh".into());
+     }
+-    let size = size.clamp(128, 2048);
++    let size = w;
+     let half = size / 2;
+-    let mut fb = Framebuffer::new(size, size);
++    let mut fb = Framebuffer::new(w, h);
+ 
+     // Pre-extract triangles with normals & base colors
+     let mut tris: Vec<([Vec3; 3], Vec3, [f32; 3])> = Vec::with_capacity(mesh.faces.len() * 2);
+@@ -301,7 +342,7 @@ fn render_views_to_png(
+     for (label, cam, vp) in views {
+         let vpw = (vp.2 - vp.0) as f64;
+         let vph = (vp.3 - vp.1) as f64;
+-        let (u_min, u_max, v_min, v_max, d_min, d_max) = project_view_bounds(&mesh.verts, cam);
++        let (u_min, u_max, v_min, v_max, d_min, d_max) = project_view_bounds(frame.unwrap_or(&mesh.verts), cam);
+         let u_mid = 0.5 * (u_min + u_max);
+         let v_mid = 0.5 * (v_min + v_max);
+         let u_span = (u_max - u_min).max(1e-4);
+@@ -363,7 +404,7 @@ fn render_views_to_png(
+         }
+     }
+ 
+-    Ok(encode_png_rgb(size as u32, size as u32, &fb.rgb))
++    Ok(fb.rgb)
+ }
+ 
+ /// Render a 2x2 multi-view orthographic + isometric contact sheet of `mesh` into a PNG file.
+@@ -394,6 +435,66 @@ pub fn render_quad_png_bytes(mesh: &PolyMesh, size: usize) -> Result<Vec<u8>, St
+     render_views_to_png(mesh, size, &views, true)
+ }
+ 
++fn named_cam(view: &str) -> Option<(&'static str, OrthoCam)> {
++    let z = Vec3::Z;
++    Some(match view.to_ascii_lowercase().as_str() {
++        // Camera looks along +Y for FRONT, so a model "facing -Y" shows its face here.
++        "front" | "f" => ("FRONT", OrthoCam::from_dir(Vec3::new(0.0, 1.0, 0.0), z)),
++        "back" | "b" => ("BACK", OrthoCam::from_dir(Vec3::new(0.0, -1.0, 0.0), z)),
++        "side" | "right" | "r" => ("SIDE", OrthoCam::from_dir(Vec3::new(-1.0, 0.0, 0.0), z)),
++        "left" | "l" => ("LEFT", OrthoCam::from_dir(Vec3::new(1.0, 0.0, 0.0), z)),
++        "top" | "t" => ("TOP", OrthoCam::from_dir(Vec3::new(0.0, 0.0, -1.0), Vec3::Y)),
++        "3q" | "iso" | "hero" | "three_quarter" => ("3Q", OrthoCam::from_dir(Vec3::new(-1.0, 1.0, -0.78), z)),
++        "3q_back" | "back3q" => ("3Q BACK", OrthoCam::from_dir(Vec3::new(1.0, -1.0, -0.78), z)),
++        _ => return None,
++    })
++}
++
++/// Render several named views (`front`, `side`, `back`, `left`, `top`, `3q`, `3q_back`) of `mesh`
++/// into one grid image. Returns `(width, height, rgb)`. Tiles are `size/cols` square; `frame`
++/// (optional points) is what each tile is fitted to, so a region/part close-up fills the tile.
++pub fn render_sheet_rgb(
++    mesh: &PolyMesh,
++    size: usize,
++    views: &[&str],
++    frame: Option<&[Vec3]>,
++) -> Result<(usize, usize, Vec<u8>), String> {
++    if views.is_empty() {
++        return Err("no views requested".into());
++    }
++    let size = size.clamp(128, 4096);
++    let cols = (views.len() as f64).sqrt().ceil() as usize;
++    let rows = views.len().div_ceil(cols);
++    let tile = (size / cols).max(64);
++    let mut specs: Vec<ViewSpec<'static>> = Vec::new();
++    for (i, v) in views.iter().enumerate() {
++        let (label, cam) = named_cam(v).ok_or_else(|| {
++            format!("unknown view '{v}' (expected front|side|back|left|top|3q|3q_back)")
++        })?;
++        let (cx, cy) = ((i % cols) * tile, (i / cols) * tile);
++        specs.push((label, cam, (cx as i32, cy as i32, (cx + tile) as i32, (cy + tile) as i32)));
++    }
++    let (w, h) = (cols * tile, rows * tile);
++    let rgb = render_views_rgb(mesh, w, h, &specs, false, frame)?;
++    Ok((w, h, rgb))
++}
++
++/// [`render_sheet_rgb`] encoded as PNG bytes.
++pub fn render_sheet_png_bytes(
++    mesh: &PolyMesh,
++    size: usize,
++    views: &[&str],
++    frame: Option<&[Vec3]>,
++) -> Result<Vec<u8>, String> {
++    let (w, h, rgb) = render_sheet_rgb(mesh, size, views, frame)?;
++    Ok(encode_png_rgb(w as u32, h as u32, &rgb))
++}
++
++/// PNG-encode a raw RGB buffer.
++pub fn encode_png(w: u32, h: u32, rgb: &[u8]) -> Vec<u8> {
++    encode_png_rgb(w, h, rgb)
++}
++
+ /// Render a named view (`quad`, `front`, `back`, `right`, `left`, `top`, `iso`) directly to PNG bytes.
+ pub fn render_view_png_bytes(mesh: &PolyMesh, size: usize, view: &str) -> Result<Vec<u8>, String> {
+     let size = size.clamp(128, 2048);
+diff --git a/crates/forma-core/tests/kernel_tests.rs b/crates/forma-core/tests/kernel_tests.rs
+index 8e32ccd..a529f92 100644
+--- a/crates/forma-core/tests/kernel_tests.rs
++++ b/crates/forma-core/tests/kernel_tests.rs
+@@ -293,6 +293,7 @@ fn test_pbr_materials_spatial_queries_and_headless_png_renderer() {
+             color: [0.72, 0.76, 0.82, 1.0],
+             metallic: 0.9,
+             roughness: 0.25,
++            studs: false,
+         },
+         None,
+     );
+@@ -1059,6 +1060,7 @@ fn test_snapshot_restores_last_modified_and_mesh_materials() {
+             color: [1.0, 0.0, 0.0, 1.0],
+             metallic: 0.0,
+             roughness: 0.5,
++            studs: false,
+         },
+         None,
+     );
+diff --git a/crates/forma-core/tests/regression_fixes.rs b/crates/forma-core/tests/regression_fixes.rs
+index 6e0a989..0477208 100644
+--- a/crates/forma-core/tests/regression_fixes.rs
++++ b/crates/forma-core/tests/regression_fixes.rs
+@@ -80,6 +80,7 @@ fn test_glb_unconditional_welding_per_prim_compaction_and_u16_indices() {
+             color: [0.92, 0.28, 0.08, 1.0],
+             metallic: 0.2,
+             roughness: 0.3,
++            studs: false,
+         },
+         None,
+     );
+@@ -91,6 +92,7 @@ fn test_glb_unconditional_welding_per_prim_compaction_and_u16_indices() {
+             color: [0.58, 0.62, 0.67, 1.0],
+             metallic: 0.85,
+             roughness: 0.35,
++            studs: false,
+         },
+         None,
+     );
+diff --git a/crates/forma-lang/src/lib.rs b/crates/forma-lang/src/lib.rs
+index 4259c36..107f26a 100644
+--- a/crates/forma-lang/src/lib.rs
++++ b/crates/forma-lang/src/lib.rs
+@@ -83,11 +83,38 @@ Ops (`|` or `op(m,...)`; `add`/`cut` take `at=(x,y,z)` or `[...]`):
+ - `move(x,y,z)` | `rot(rx,ry,rz)` | `scale(sx,sy,sz)` | `align(x|y|z, min|center|max, val)` | `on(base)` | `align_z0(z)`
+ - `mat(name, color=(r,g,b), metallic=0.1, roughness=0.5)` | `color(r,g,b)` | `clearance(a,b)` | `section(p,z)`
+ - `units("mm")` (m|cm|mm|um|in|ft): declare the unit your numbers are in; .3mf/.step carry it, .glb is scaled to metres
+-More: `inspect(topic="deform|curves|uv|remesh|scene")`"#;
++More: `inspect(topic="creature|preview|signatures|tris|deform|curves|uv|remesh|scene")`"#;
+ 
+ /// Progressive on-demand Tier-1 domain specs (paid 0 tokens unless requested!).
+ pub fn spec_topic(topic: &str) -> Result<&'static str, String> {
+     match topic.trim().to_lowercase().as_str() {
++        "creature" => Ok(
++            "Forma-Pipe // Creature solids (flat-shaded, flat colour, watertight):
++             - `hull([(x,y,z),...])` — convex solid of 4+ points (dupes/interior/coplanar extras dropped; all-coplanar = error)
++             - `skin([[ring0 pts],[ring1 pts],...], caps=true)` — closed solid through rings of the SAME N points (6/8-pt limb rings keep every ridge; unlike loft it never resamples). A 1-point ring at either end is a tip. Ring winding auto-detected.
++             - `leaf(length, width, thick=width*0.15, belly=0.45, notch=0)` — flat blade/leaf: base z=0, tip z=length, width on X, thickness on Y; notch>0 cuts a V into the tip
++             - `color(r,g,b)` — 0..1 or 0..255 (any channel >1 means 0..255); one flat colour per part. `flat()` is the default shading.
++             - `half | mirror(x)` — welds half + mirror into ONE part (works when the half touches the plane). `mirror(x, about=c)` mirrors across x=c; `mirror(x, weld=false)` keeps two closed shells in one part (ONLY if they do not touch); `mirror(x, union=false)` returns the mirrored copy alone.
++             - `studs(pitch=0.25)` — planar UVs (1 stud = 1 UV unit) + flat stud texture, embedded in `scene:true` GLB exports (texture is NOT shown in PNG previews, and single-part GLB keeps UVs only)
++             - `inspect(\"tris\")` or `inspect(\"tris:7000\")` — triangles per part + total, and an ESTIMATE after hidden-face removal (faces whose centroid+vertices lie inside another part; touching/coplanar faces are not counted)"
++        ),
++        "preview" => Ok(
++            "Forma-Pipe // Scene preview (PNG): `forma.export(\"m.png\", {size:900})` draws ALL parts, each with its own flat colour.
++             - Default sheet = FRONT, SIDE, BACK, 3Q (2x2). Front looks along +Y, so build creatures FACING -Y; +X is the model's left in FRONT; SIDE looks along -X.
++             - `views:[\"front\",\"side\",\"back\",\"left\",\"top\",\"3q\",\"3q_back\"]` picks views (1 view = one big image)
++             - Close-up of a part group: `parts:[\"head*\"]` (exact name, `prefix*`, `*suffix`, `*infix*`) — draws only those parts, framed to them
++             - Close-up of a region: `region:[x0,y0,z0,x1,y1,z1]` — draws parts whose bounding box touches it, camera framed on the region
++             - `part:\"name\"` alone = that single part (legacy 4-view sheet). Result text reports parts drawn and triangle count.
++             - `scene:true` with a .glb path = multi-node GLB with part names + colours"
++        ),
++        "signatures" => Ok(
++            "Forma-Pipe // Exact signatures that are easy to get wrong:
++             - `cyl(r, h, segs=32, axis=z)` / `prism(r, h, sides)` — same op; segs/sides MUST be a whole number (6.5 is an error)
++             - `cone(r0, r1, h, segs=32)` — r0 = BOTTOM radius, r1 = TOP radius (0 for a point), h = height, centred on z=0
++             - `loft([(z, [(x,y),...]), ...], segs=24)` — each section is (z, list of 2D points); sections are RESAMPLED to `segs` points (min 8). Need exact N-point rings? use `skin`
++             - `box(sx,sy,sz)` is centred; use `at=(x,y,z)` or `z0=` to place; `rot=(rx,ry,rz)` degrees
++             - `extrude2d([(x,y),...], z0, z1)` — 2D outline, z range"
++        ),
+         "deform" => Ok(
+             "Forma-Pipe // Deform & Solidify:\n\
+              - `solidify(t, offset=-1.0, open_top=false)` — true vertex-normal offset shell (safe on concave/curved shapes)\n\
+@@ -118,7 +145,7 @@ pub fn spec_topic(topic: &str) -> Result<&'static str, String> {
+             "Forma-Pipe // Multi-Object glTF Scene Graph:\n\
+              - Pass `scene: true` to MCP `export` or `--scene` to `forma eval --out scene.glb` to export all named parts as separate glTF 2.0 nodes with shared Arc<PolyMesh> instancing."
+         ),
+-        other => Err(format!("unknown spec topic '{other}' (valid: deform, curves, uv, remesh, scene)")),
++        other => Err(format!("unknown spec topic '{other}' (valid: creature, preview, signatures, tris, deform, curves, uv, remesh, scene)")),
+     }
+ }
+ 
+@@ -237,3 +264,75 @@ mod tests {
+         assert!(bb.max.y > 0.35, "expected X-axis curve warp to displace in Y, got bbox={bb:?}");
+     }
+ }
++
++#[cfg(test)]
++mod creature_tests {
++    use super::*;
++
++    fn run(src: &str) -> Result<Scene, String> {
++        let mut s = Scene::new();
++        s.strict_manifold = true;
++        eval_script(&mut s, Dialect::Pipe, src).map(|_| s)
++    }
++
++    #[test]
++    fn hull_skin_leaf_callable_from_pipe() {
++        let s = run("h = hull([(0,0,0),(1,0,0),(1,1,0),(0,1,0),(0,0,1),(1,0,1),(1,1,1),(0,1,1),(0.5,0.5,0.5)]) | color(200,40,40)\n\
++                     k = skin([[(-1,-1,0),(1,-1,0),(1,1,0),(-1,1,0)],[(-0.5,-0.5,2),(0.5,-0.5,2),(0.5,0.5,2),(-0.5,0.5,2)]])\n\
++                     l = leaf(3, 1, 0.2, notch=0.4) | move(5,0,0)\n\
++                     p = hull(points=[(0,0,0),(2,0,0),(0,2,0),(0,0,2)], at=(9,0,0))").unwrap();
++        for n in ["h", "k", "l", "p"] {
++            let inv = forma_core::MeshInvariants::compute(s.get_part(n).unwrap());
++            assert!(inv.watertight && inv.non_manifold_edges == 0, "{n}");
++        }
++        assert_eq!(s.get_part("h").unwrap().verts.len(), 8);
++    }
++
++    #[test]
++    fn hull_errors_are_reported_and_roll_back() {
++        let e = run("a = hull([(0,0,0),(1,0,0),(1,1,0),(0,1,0)])").unwrap_err();
++        assert!(e.contains("coplanar"), "{e}");
++        assert!(run("a = skin([[(0,0,0),(1,0,0),(0,1,0)],[(0,0,1),(1,0,1)]])").is_err());
++    }
++
++    #[test]
++    fn color_accepts_unit_and_byte_ranges() {
++        let s = run("a = box(1,1,1) | color(0.5,0.25,1)\nb = box(1,1,1) | color(255,128,0)").unwrap();
++        let ca = s.get_part("a").unwrap().materials[0].color;
++        let cb = s.get_part("b").unwrap().materials[0].color;
++        assert!((ca[0] - 0.5).abs() < 1e-6 && (ca[2] - 1.0).abs() < 1e-6);
++        assert!((cb[0] - 1.0).abs() < 1e-6 && (cb[1] - 128.0 / 255.0).abs() < 1e-6 && cb[2] == 0.0);
++    }
++
++    #[test]
++    fn mirror_about_weld_and_union_modes_keep_one_part() {
++        let s = run("a = box(1,1,1) | move(3,0,0) | mirror(x, about=1, weld=false)\n\
++                     b = hull([(0,0,0),(1,0,0),(1,1,0),(0,1,0),(0,0,1),(1,0,1),(1,1,1),(0,1,1)]) | mirror(x)\n\
++                     c = box(1,1,1) | move(3,0,0) | mirror(x, about=1, union=false)").unwrap();
++        let a = s.get_part("a").unwrap().aabb();
++        assert!((a.min.x + 1.5).abs() < 1e-9 && (a.max.x - 3.5).abs() < 1e-9);
++        let b = s.get_part("b").unwrap();
++        assert!((b.aabb().size().x - 2.0).abs() < 1e-9 && (b.signed_volume() - 2.0).abs() < 1e-6);
++        let c = s.get_part("c").unwrap().aabb();
++        assert!((c.min.x + 1.5).abs() < 1e-9 && (c.max.x + 0.5).abs() < 1e-9);
++    }
++
++    #[test]
++    fn studs_op_flags_materials() {
++        let s = run("a = box(1,1,1) | color(0.2,0.4,0.9) | studs(0.5)").unwrap();
++        let m = s.get_part("a").unwrap();
++        assert!(m.materials.iter().all(|x| x.studs) && m.faces.iter().all(|f| !f.uvs.is_empty()));
++    }
++
++    #[test]
++    fn creature_docs_topics_exist_and_error_lists_them() {
++        for t in ["creature", "preview", "signatures"] {
++            assert!(spec_topic(t).unwrap().len() > 100, "{t}");
++        }
++        assert!(spec_topic("signatures").unwrap().contains("cone(r0, r1, h"));
++        assert!(spec_topic("signatures").unwrap().contains("(z, [(x,y)"));
++        assert!(spec_topic("preview").unwrap().contains("parts:"));
++        let e = spec_topic("zzz").unwrap_err();
++        assert!(e.contains("creature") && e.contains("preview") && e.contains("signatures"));
++    }
++}
+diff --git a/crates/forma-lang/src/pipeline.rs b/crates/forma-lang/src/pipeline.rs
+index 29a1402..e3c2be3 100644
+--- a/crates/forma-lang/src/pipeline.rs
++++ b/crates/forma-lang/src/pipeline.rs
+@@ -317,6 +317,9 @@ fn max_call_positional(name: &str) -> Option<usize> {
+         "extrude2d" => 3,
+         "pipe" | "hollow_cyl" => 5,
+         "loft" => 2,
++        "hull" => 1,
++        "skin" => 2,
++        "leaf" => 5,
+         "thread" | "helix" => 5,
+         "sweep" => 2,
+         "text3d" | "text" => 3,
+@@ -341,6 +344,7 @@ fn max_pipe_positional(op_name: &str) -> Option<usize> {
+         "pattern_linear" | "array" | "pattern_radial" | "radial" => 3,
+         "decimate" | "lod" | "remesh" => 1,
+         "flat" => 0,
++        "studs" => 1,
+         "smooth" | "unwrap" | "uv" => 2,
+         "solidify" | "deform" | "bisect" => 3,
+         _ => return None,
+@@ -361,7 +365,7 @@ fn check_positional_count(n: usize, max: Option<usize>, allowed_kw: Option<&[&st
+ 
+ const CALL_NAMES: &[&str] = &[
+     "box", "cyl", "cylinder", "prism", "cone", "frustum", "sphere", "torus", "revolve", "arc_tube", "tube", "extrude2d",
+-    "pipe", "hollow_cyl", "loft", "thread", "helix", "sweep", "text3d", "text", "load", "import", "bezier", "nurbs",
++    "pipe", "hollow_cyl", "loft", "hull", "skin", "leaf", "thread", "helix", "sweep", "text3d", "text", "load", "import", "bezier", "nurbs",
+     "bspline", "clearance", "section", "checkpoint", "rollback", "undo", "units", "del", "remove", "sqrt", "sin",
+     "cos", "asin", "acos", "abs", "deg", "rad",
+ ];
+@@ -369,7 +373,7 @@ const CALL_NAMES: &[&str] = &[
+ const PIPE_OP_NAMES: &[&str] = &[
+     "add", "union", "cut", "sub", "diff", "intersect", "bevel", "shell", "extrude", "inset", "subsurf",
+     "subdiv", "move", "translate", "rot", "rotate", "scale", "align_z0", "align", "on", "place_on", "mat", "material",
+-    "color", "mirror", "pattern_linear", "array", "pattern_radial", "radial", "decimate", "lod", "smooth", "flat",
++    "color", "studs", "mirror", "pattern_linear", "array", "pattern_radial", "radial", "decimate", "lod", "smooth", "flat",
+     "solidify", "deform", "unwrap", "uv", "remesh", "bisect",
+ ];
+ 
+@@ -405,6 +409,9 @@ fn allowed_call_kwargs(name: &str) -> Option<&'static [&'static str]> {
+         "extrude2d" => &["points", "pts", "z0", "z1", "holes", "rot", "rotate", "at", "center"],
+         "pipe" | "hollow_cyl" => &["r_out", "ro", "outer", "r", "r_in", "ri", "inner", "h", "height", "len", "length", "segs", "segments", "axis", "rot", "rotate", "at", "center", "z0"],
+         "loft" => &["sections", "profiles", "segs", "segments", "rot", "rotate", "at", "center", "z0"],
++        "hull" => &["points", "pts", "rot", "rotate", "at", "center", "z0"],
++        "skin" => &["rings", "caps", "rot", "rotate", "at", "center", "z0"],
++        "leaf" => &["length", "len", "l", "h", "width", "w", "thick", "t", "thickness", "belly", "notch", "rot", "rotate", "at", "center", "z0"],
+         "thread" | "helix" => &["r_minor", "r_min", "r_in", "r", "r_major", "r_maj", "r_out", "pitch", "p", "turns", "n", "segs", "segments", "rot", "rotate", "at", "center", "z0"],
+         "sweep" => &["profile", "path", "closed", "scale_end", "taper", "twist", "twist_deg", "rot", "rotate", "at", "center", "z0"],
+         "text3d" | "text" => &["text", "size", "h", "height", "depth", "d", "t", "rot", "rotate", "at", "center", "z0"],
+@@ -425,7 +432,8 @@ fn allowed_pipe_kwargs(op_name: &str) -> Option<&'static [&'static str]> {
+         "align" => &["axis", "mode", "val", "to"],
+         "on" | "place_on" => &["base", "gap"],
+         "mat" | "material" => &["name", "color", "metallic", "m", "roughness", "r", "faces", "tag"],
+-        "mirror" => &["axis", "union"],
++        "mirror" => &["axis", "union", "about", "weld"],
++        "studs" => &["pitch"],
+         "pattern_linear" | "array" => &["count", "n", "step", "union"],
+         "pattern_radial" | "radial" => &["count", "n", "r", "radius", "axis", "union"],
+         "decimate" | "lod" => &["ratio", "faces", "target_faces"],
+@@ -815,7 +823,7 @@ impl<'a> Parser<'a> {
+             | "rotate" | "scale" | "align_z0" | "align" | "on" | "place_on" | "mirror"
+             | "pattern_linear" | "pattern_radial" | "array" | "radial"
+             | "mat" | "material" | "color"
+-            | "decimate" | "lod" | "smooth" | "flat" | "solidify" | "deform"
++            | "decimate" | "lod" | "smooth" | "flat" | "studs" | "solidify" | "deform"
+             | "unwrap" | "uv" | "remesh" | "bisect" => {
+                 if pos.is_empty() {
+                     return Err(format!("{ctx}: requires target mesh as first argument (or use `mesh | {name}(...)`)"));
+@@ -1010,6 +1018,41 @@ impl<'a> Parser<'a> {
+                 warn_if_clamped(self.scene, "loft", "segs", segs, 8, 128);
+                 forma_core::primitives::make_loft(&sections, segs, op_id).map_err(|e| format!("{ctx}: {e}"))?
+             }
++            "hull" => {
++                let pts = kw
++                    .get("points")
++                    .or_else(|| kw.get("pts"))
++                    .or_else(|| pos.first())
++                    .ok_or(format!("{ctx}: missing points [(x,y,z), ...]"))?
++                    .as_vec3_list(&ctx)?;
++                forma_core::solids::make_hull(&pts, op_id).map_err(|e| format!("{ctx}: {e}"))?
++            }
++            "skin" => {
++                let rings_val = kw
++                    .get("rings")
++                    .or_else(|| pos.first())
++                    .ok_or(format!("{ctx}: missing rings [[(x,y,z),...], ...]"))?;
++                let Val::List(items) = rings_val else {
++                    return Err(format!("{ctx}: rings must be a list of point lists"));
++                };
++                let mut rings: Vec<Vec<Vec3>> = Vec::with_capacity(items.len());
++                for it in items {
++                    match it {
++                        Val::List(_) => rings.push(it.as_vec3_list(&ctx)?),
++                        _ => return Err(format!("{ctx}: each ring must be a list of (x,y,z) points")),
++                    }
++                }
++                let caps = kw.get("caps").or_else(|| pos.get(1)).map(|v| v.as_bool(&ctx)).transpose()?.unwrap_or(true);
++                forma_core::solids::make_skin(&rings, caps, op_id).map_err(|e| format!("{ctx}: {e}"))?
++            }
++            "leaf" => {
++                let length = get_num_any(0, &["length", "len", "l", "h"], None)?;
++                let width = get_num_any(1, &["width", "w"], None)?;
++                let thick = get_num_any(2, &["thick", "t", "thickness"], Some(width * 0.15))?;
++                let belly = get_num_any(3, &["belly"], Some(0.45))?;
++                let notch = get_num_any(4, &["notch"], Some(0.0))?;
++                forma_core::solids::make_leaf(length, width, thick, belly, notch, op_id).map_err(|e| format!("{ctx}: {e}"))?
++            }
+             "thread" | "helix" => {
+                 let r_min = get_num_any(0, &["r_minor", "r_min", "r_in", "r"], None)?;
+                 let r_maj = get_num_any(1, &["r_major", "r_maj", "r_out"], Some(r_min * 1.15))?;
+@@ -1313,6 +1356,7 @@ impl<'a> Parser<'a> {
+                     color: [col_v.x as f32, col_v.y as f32, col_v.z as f32, 1.0],
+                     metallic: metallic.clamp(0.0, 1.0),
+                     roughness: roughness.clamp(0.0, 1.0),
++                    studs: false,
+                 };
+                 mesh.assign_material(mat, tag_filter);
+                 Ok(mesh)
+@@ -1327,11 +1371,15 @@ impl<'a> Parser<'a> {
+                         pos.get(2).ok_or(format!("{ctx}: missing b"))?.as_num(&ctx)?,
+                     )
+                 };
++                // Accept 0..1 or 0..255 (any channel above 1 means the 0..255 convention).
++                let col_v = if col_v.x.max(col_v.y).max(col_v.z) > 1.0 { col_v * (1.0 / 255.0) } else { col_v };
++                let col_v = Vec3::new(col_v.x.clamp(0.0, 1.0), col_v.y.clamp(0.0, 1.0), col_v.z.clamp(0.0, 1.0));
+                 let mat = forma_core::Material {
+                     name: format!("rgb_{:.2}_{:.2}_{:.2}", col_v.x, col_v.y, col_v.z),
+                     color: [col_v.x as f32, col_v.y as f32, col_v.z as f32, 1.0],
+                     metallic: 0.1,
+                     roughness: 0.5,
++                    studs: false,
+                 };
+                 mesh.assign_material(mat, None);
+                 Ok(mesh)
+@@ -1339,7 +1387,27 @@ impl<'a> Parser<'a> {
+             "mirror" => {
+                 let ax = pos.first().or_else(|| kw.get("axis")).ok_or(format!("{ctx}: missing axis"))?.as_str(&ctx)?.chars().next().unwrap_or('x');
+                 let u = kw.get("union").or_else(|| pos.get(1)).map(|v| v.as_bool(&ctx)).transpose()?.unwrap_or(true);
+-                forma_core::ops::mirror_mesh(&mesh, ax, u, op_id).map_err(|e| format!("{ctx}: {e}"))
++                // about=c mirrors across the plane axis=c (default 0). weld=false keeps original and
++                // mirror as two closed shells of ONE part (no boolean: fast, exact, keeps facets/colours).
++                let about = kw.get("about").map(|v| v.as_num(&ctx)).transpose()?.unwrap_or(0.0);
++                let weld = kw.get("weld").map(|v| v.as_bool(&ctx)).transpose()?.unwrap_or(true);
++                let shift = match ax.to_ascii_lowercase() {
++                    'x' => Vec3::new(about, 0.0, 0.0),
++                    'y' => Vec3::new(0.0, about, 0.0),
++                    _ => Vec3::new(0.0, 0.0, about),
++                };
++                let mut base = mesh;
++                base.translate(-shift);
++                let mut out = if u && !weld {
++                    let mirrored = forma_core::ops::mirror_mesh(&base, ax, false, op_id).map_err(|e| format!("{ctx}: {e}"))?;
++                    let mut both = base;
++                    both.append_mesh(&mirrored);
++                    both
++                } else {
++                    forma_core::ops::mirror_mesh(&base, ax, u, op_id).map_err(|e| format!("{ctx}: {e}"))?
++                };
++                out.translate(shift);
++                Ok(out)
+             }
+             "pattern_linear" | "array" => {
+                 let cnt = whole_count(kw.get("count").or_else(|| kw.get("n")).or_else(|| pos.first()).ok_or(format!("{ctx}: missing count"))?.as_num(&ctx)?, &ctx)?;
+@@ -1375,6 +1443,11 @@ impl<'a> Parser<'a> {
+                 mesh.weighted_normals = weighted;
+                 Ok(mesh)
+             }
++            "studs" => {
++                let pitch = kw.get("pitch").or_else(|| pos.first()).map(|v| v.as_num(&ctx)).transpose()?.unwrap_or(0.25);
++                forma_core::solids::apply_studs(&mut mesh, pitch).map_err(|e| format!("{ctx}: {e}"))?;
++                Ok(mesh)
++            }
+             "flat" => {
+                 mesh.smooth_angle_deg = None;
+                 mesh.weighted_normals = false;
+diff --git a/crates/forma-mcp/src/main.rs b/crates/forma-mcp/src/main.rs
+index f04269a..3ed9fe8 100644
+--- a/crates/forma-mcp/src/main.rs
++++ b/crates/forma-mcp/src/main.rs
+@@ -51,14 +51,17 @@ fn tools_schema() -> Value {
+         },
+         {
+             "name": "export",
+-            "description": "Export .glb/.step/.3mf/.stl/.obj/.svg or 4-view .png.",
++            "description": "Export .glb/.step/.3mf/.stl/.obj/.svg, or .png = WHOLE scene, per-part colour, views front/side/back/3q. parts=[\"head*\"], region=[x0,y0,z0,x1,y1,z1] = close-up; views=[...]; part=name = that part only.",
+             "inputSchema": {
+                 "type": "object",
+                 "properties": {
+                     "path": { "type": "string" },
+                     "part": { "type": "string" },
+                     "scene": { "type": "boolean" },
+-                    "size": { "type": "integer" }
++                    "size": { "type": "integer" },
++                    "parts": { "type": "array", "items": { "type": "string" } },
++                    "region": { "type": "array", "items": { "type": "number" } },
++                    "views": { "type": "array", "items": { "type": "string" } }
+                 },
+                 "required": ["path"]
+             }
+@@ -79,6 +82,14 @@ fn handle_tool_call(scene: &mut Scene, name: &str, args: &Value) -> (bool, Strin
+             }
+         }
+         "inspect" => {
++            // `tris` / `budget` / `tris:5000` => per-part triangle report (hidden-face estimate).
++            if let Some(t) = args.get("topic").and_then(|v| v.as_str()).map(|s| s.trim().to_lowercase()) {
++                let (head, tail) = t.split_once(':').map_or((t.as_str(), None), |(h, r)| (h, Some(r)));
++                if head == "tris" || head == "budget" {
++                    let budget = tail.and_then(|r| r.trim().parse::<usize>().ok()).unwrap_or(forma_core::budget::DEFAULT_TRI_BUDGET);
++                    return (false, scene.triangle_report(budget, true).to_text(40));
++                }
++            }
+             if let Some(topic) = args.get("topic").and_then(|v| v.as_str()).filter(|s| !s.is_empty()) {
+                 match spec_topic(topic) {
+                     Ok(s) => (false, s.to_string()),
+@@ -126,7 +137,46 @@ fn handle_tool_call(scene: &mut Scene, name: &str, args: &Value) -> (bool, Strin
+                 .and_then(|s| s.to_str())
+                 .map_or(false, |s| s.eq_ignore_ascii_case("png"));
+             let is_scene = args.get("scene").and_then(|v| v.as_bool()).unwrap_or(false);
+-            if is_scene {
++            let str_list = |k: &str| -> Vec<String> {
++                args.get(k)
++                    .and_then(|v| v.as_array())
++                    .map(|a| a.iter().filter_map(|x| x.as_str().map(String::from)).collect())
++                    .unwrap_or_default()
++            };
++            let region: Option<[f64; 6]> = args.get("region").and_then(|v| v.as_array()).and_then(|a| {
++                let n: Vec<f64> = a.iter().filter_map(|x| x.as_f64()).collect();
++                <[f64; 6]>::try_from(n).ok()
++            });
++            let (views, mut parts_sel) = (str_list("views"), str_list("parts"));
++            if args.get("region").is_some() && region.is_none() {
++                return (true, "ERR: region must be 6 numbers [x0,y0,z0,x1,y1,z1]".into());
++            }
++            if is_png {
++                let sz = args.get("size").and_then(|v| v.as_u64()).unwrap_or(900) as usize;
++                let t0 = std::time::Instant::now();
++                if let Some(pt) = part {
++                    // Single named part (legacy quad sheet unless views/region were requested).
++                    if views.is_empty() && region.is_none() && parts_sel.is_empty() {
++                        return match scene.render_preview(&path, Some(pt), sz.min(2048)) {
++                            Ok(()) => (false, format!("OK rendered part '{pt}' quad preview '{p}' [{:.2}ms]", t0.elapsed().as_secs_f64() * 1000.0)),
++                            Err(e) => (true, format!("ERR: {e}")),
++                        };
++                    }
++                    parts_sel.push(pt.to_string());
++                }
++                let spec = forma_core::preview::PreviewSpec { parts: parts_sel, region, views };
++                match scene.render_scene_png(&path, &spec, sz) {
++                    Ok(info) => (
++                        false,
++                        format!(
++                            "OK rendered {}x{} scene preview '{p}' parts={} tris={} [{:.2}ms]",
++                            info.width, info.height, info.parts_drawn.len(), info.triangles,
++                            t0.elapsed().as_secs_f64() * 1000.0
++                        ),
++                    ),
++                    Err(e) => (true, format!("ERR: {e}")),
++                }
++            } else if is_scene {
+                 match scene.export_scene_glb_bytes(true) {
+                     Ok(bytes) => match std::fs::write(&path, &bytes) {
+                         Ok(()) => (false, format!("OK exported multi-node scene '{p}' ({} bytes, parts={})", bytes.len(), scene.part_names().len())),
+@@ -134,16 +184,6 @@ fn handle_tool_call(scene: &mut Scene, name: &str, args: &Value) -> (bool, Strin
+                     },
+                     Err(e) => (true, format!("ERR: {e}")),
+                 }
+-            } else if is_png {
+-                let sz = args.get("size").and_then(|v| v.as_u64()).unwrap_or(512) as usize;
+-                let t0 = std::time::Instant::now();
+-                match scene.render_preview(&path, part, sz) {
+-                    Ok(()) => (
+-                        false,
+-                        format!("OK rendered {sz}x{sz} quad preview '{p}' [{:.2}ms]", t0.elapsed().as_secs_f64() * 1000.0),
+-                    ),
+-                    Err(e) => (true, format!("ERR: {e}")),
+-                }
+             } else {
+                 match scene.export(&path, part) {
+                     Ok(inv) => (
+diff --git a/grammar/forma_pipe.gbnf b/grammar/forma_pipe.gbnf
+index 6aa6832..43daddd 100644
+--- a/grammar/forma_pipe.gbnf
++++ b/grammar/forma_pipe.gbnf
+@@ -28,7 +28,7 @@ list-lit       ::= "[" ws (expr (ws "," ws expr)* (ws ",")?)? ws "]"
+ 
+ func-name  ::= "box" | "cyl" | "cylinder" | "prism" | "pipe" | "hollow_cyl"
+              | "cone" | "frustum" | "sphere" | "torus" | "revolve"
+-             | "arc_tube" | "tube" | "extrude2d" | "loft" | "thread" | "helix"
++             | "arc_tube" | "tube" | "extrude2d" | "loft" | "hull" | "skin" | "leaf" | "thread" | "helix"
+              | "sweep" | "text3d" | "text" | "bezier" | "nurbs" | "bspline"
+              | "load" | "import"
+              | "clearance" | "section" | "checkpoint" | "rollback" | "undo" | "units" | "del" | "remove"
+@@ -41,7 +41,7 @@ pipe-op    ::= "add" | "union" | "cut" | "sub" | "diff" | "intersect"
+              | "align_z0" | "align" | "on" | "place_on" | "mirror"
+              | "pattern_linear" | "pattern_radial" | "array" | "radial"
+              | "mat" | "material" | "color"
+-             | "decimate" | "lod" | "smooth" | "flat" | "solidify" | "deform"
++             | "decimate" | "lod" | "smooth" | "flat" | "studs" | "solidify" | "deform"
+              | "unwrap" | "uv" | "remesh" | "bisect"
+ 
+ selector-kw ::= "vertical" | "horizontal" | "top_rim" | "bottom_rim" | "outer_rim"

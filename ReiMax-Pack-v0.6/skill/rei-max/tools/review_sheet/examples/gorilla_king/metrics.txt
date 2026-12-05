@@ -1,0 +1,17 @@
+Gorilla King (Forma port)  mean IoU 0.95
+
+[front] IoU 0.98 | model outside ref 0.9% | ref not covered 1.5% | width ratio 1.0 | height ratio 1.00 | height-matched, x=centre
+  - silhouette matches within the 10% band tolerance
+
+[side] IoU 0.98 | model outside ref 1.6% | ref not covered 0.7% | width ratio 0.998 | height ratio 1.00 | height-matched, x=centre
+  - silhouette matches within the 10% band tolerance
+
+[back] IoU 0.97 | model outside ref 1.0% | ref not covered 1.5% | width ratio 1.006 | height ratio 1.00 | height-matched, x=left
+  - silhouette matches within the 10% band tolerance
+
+[q] IoU 0.88 | model outside ref 4.7% | ref not covered 7.7% | width ratio 0.981 | height ratio 1.00 | height-matched, x=centre
+  - model is 19% too narrow at the very top (0-20% down from the top)
+  - model is 25% too wide at the bottom / feet (90-100% down from the top)
+  - reference not covered by the model: blob of 1.6% of the reference at left, top
+
+note: views imply different sheet scales (19% spread): per-view height matching used, so cross-view size cannot be judged

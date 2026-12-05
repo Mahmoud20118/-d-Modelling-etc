@@ -1,0 +1,34 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/forma-core",
+    "crates/forma-lang",
+    "crates/forma-cli",
+    "crates/forma-mcp",
+    "crates/forma-server",
+    "crates/forma-wasm",
+]
+default-members = [
+    "crates/forma-core",
+    "crates/forma-lang",
+    "crates/forma-cli",
+    "crates/forma-mcp",
+]
+
+[workspace.package]
+version = "0.4.2"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[profile.wasm-release]
+inherits = "release"
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.static-release]
+inherits = "release"
+lto = true
+codegen-units = 1
+strip = "symbols"

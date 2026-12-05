@@ -1,0 +1,88 @@
+{
+ "name": "Saber-tooth lion head, traced hybrid (Forma)",
+ "glb": "model.glb",
+ "reference": "../reference.webp",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.723,
+ "scale_note": null,
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    272,
+    6,
+    622,
+    355
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "width",
+   "cut_edges": [
+    "bottom"
+   ],
+   "iou": 0.769,
+   "model_outside_ref_pct": 11.2,
+   "ref_not_covered_pct": 14.4,
+   "bbox_w_ratio": 1.003,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 79.37,
+   "ref_bbox_px": [
+    350,
+    349
+   ],
+   "summary": [
+    "model is 45% too wide at the very top (0-10% down from the top)",
+    "model is 24% too wide in the upper part (20-30% down from the top)",
+    "model is 22% too narrow at mid height (30-40% down from the top)",
+    "model is 12% too narrow at the bottom / feet (80-100% down from the top)",
+    "reference not covered by the model: blob of 1.9% of the reference at left, bottom",
+    "reference not covered by the model: blob of 1.8% of the reference at right, bottom",
+    "model sticks out of the reference: blob of 2.8% of the reference at right, top",
+    "model sticks out of the reference: blob of 2.3% of the reference at left, top"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    0,
+    6,
+    270,
+    355
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "shared with front",
+   "cut_edges": [
+    "bottom",
+    "right"
+   ],
+   "iou": 0.677,
+   "model_outside_ref_pct": 11.9,
+   "ref_not_covered_pct": 24.3,
+   "bbox_w_ratio": null,
+   "bbox_h_ratio": 0.915,
+   "px_per_model_unit": 79.37,
+   "ref_bbox_px": [
+    252,
+    330
+   ],
+   "summary": [
+    "model is 59% too narrow in the upper part (0-50% down from the top)",
+    "model is 58% too wide at the bottom / feet (80-100% down from the top)",
+    "reference not covered by the model: blob of 14.9% of the reference at centre, top",
+    "reference not covered by the model: blob of 6.7% of the reference at right, top",
+    "model sticks out of the reference: blob of 10.6% of the reference at left, bottom"
+   ]
+  }
+ ]
+}

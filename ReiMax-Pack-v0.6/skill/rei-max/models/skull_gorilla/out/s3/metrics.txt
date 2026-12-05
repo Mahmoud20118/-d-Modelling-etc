@@ -1,0 +1,17 @@
+Skull Gorilla S3 (compared below the elbows; forearms and fists removed)  mean IoU 0.89
+
+[front] IoU 0.93 | model outside ref 3.5% | ref not covered 4.0% | width ratio 1.0 | height ratio 1.00 | width-matched, x=centre
+  - model is 13% too wide in the lower part (70-80% down from the top)
+  - model sticks out of the reference: blob of 2.2% of the reference at centre, bottom
+
+[side] IoU 0.82 | model outside ref 7.4% | ref not covered 11.7% | width ratio 1.0 | height ratio 1.00 | width-matched, x=centre
+  - model is 18% too narrow at the very top (0-20% down from the top)
+  - model is 16% too wide in the lower part (60-80% down from the top)
+  - model is 24% too narrow at the bottom / feet (90-100% down from the top)
+  - reference not covered by the model: blob of 6.1% of the reference at right, top
+  - model sticks out of the reference: blob of 2.8% of the reference at right, bottom
+  - model sticks out of the reference: blob of 2.7% of the reference at left, middle
+
+[back] IoU 0.92 | model outside ref 4.7% | ref not covered 3.4% | width ratio 1.0 | height ratio 1.00 | width-matched, x=centre
+  - model is 11% too wide in the upper part (10-20% down from the top)
+  - model sticks out of the reference: blob of 1.9% of the reference at centre, bottom

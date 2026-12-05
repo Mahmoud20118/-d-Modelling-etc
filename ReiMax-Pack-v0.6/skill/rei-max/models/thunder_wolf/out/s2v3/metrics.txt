@@ -1,0 +1,24 @@
+Thunder Wolf S2 v3 slim  mean IoU 0.70
+
+[front] IoU 0.67 | model outside ref 2.1% | ref not covered 31.4% | width ratio 0.689 | height ratio 1.00 | height-matched, x=centre
+  - model is 31% narrower than the reference overall (after matching scale)
+  - model is 30% too narrow at mid height (0-100% down from the top)
+  - reference not covered by the model: blob of 12.2% of the reference at left, middle
+  - reference not covered by the model: blob of 8.7% of the reference at right, middle
+  - reference not covered by the model: blob of 4.3% of the reference at centre, bottom
+  - model sticks out of the reference: blob of 1.5% of the reference at centre, middle
+
+[side] IoU 0.75 | model outside ref 4.2% | ref not covered 21.8% | width ratio 0.992 | height ratio 1.00 | height-matched, x=left
+  - model is 33% too narrow in the upper part (0-40% down from the top)
+  - model is 25% too narrow in the lower part (60-80% down from the top)
+  - model is 37% too narrow at the bottom / feet (90-100% down from the top)
+  - reference not covered by the model: blob of 5.0% of the reference at right, middle
+  - reference not covered by the model: blob of 4.7% of the reference at left, bottom
+  - reference not covered by the model: blob of 2.3% of the reference at centre, bottom
+
+[back] IoU 0.69 | model outside ref 0.7% | ref not covered 30.2% | width ratio 0.694 | height ratio 1.00 | height-matched, x=centre
+  - model is 31% narrower than the reference overall (after matching scale)
+  - model is 30% too narrow at mid height (0-100% down from the top)
+  - reference not covered by the model: blob of 9.6% of the reference at left, middle
+  - reference not covered by the model: blob of 8.0% of the reference at right, middle
+  - reference not covered by the model: blob of 4.5% of the reference at centre, bottom

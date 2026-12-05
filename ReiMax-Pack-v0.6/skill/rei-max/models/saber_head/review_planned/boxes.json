@@ -1,0 +1,11 @@
+{
+  "_note": "Same boxes as tools/review_sheet/examples/saber_head (by-eye head), applied to the planned head for comparison.",
+  "name": "Saber-tooth lion head, planned (Forma)",
+  "reference": "../reference.webp",
+  "glb": "model.glb",
+  "front": "+z",
+  "views": {
+    "front": {"box": [272, 6, 622, 355], "cut": ["bottom"], "match": "width"},
+    "side":  {"box": [0, 6, 270, 355], "cam": "side", "cut": ["bottom", "right"], "scale_like": "front"}
+  }
+}

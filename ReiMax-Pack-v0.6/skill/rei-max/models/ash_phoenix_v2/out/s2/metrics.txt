@@ -1,0 +1,34 @@
+Ash Phoenix v2 S2  mean IoU 0.73
+
+[front] IoU 0.72 | model outside ref 11.3% | ref not covered 19.5% | width ratio 0.969 | height ratio 0.99 | height-matched, x=centre
+  - model is 45% too narrow at the very top (0-20% down from the top)
+  - model is 48% too wide in the upper part (20-30% down from the top)
+  - model is 13% too narrow at mid height (50-60% down from the top)
+  - model is 21% too narrow in the lower part (70-100% down from the top)
+  - reference not covered by the model: blob of 4.6% of the reference at right, bottom
+  - reference not covered by the model: blob of 3.0% of the reference at left, bottom
+  - reference not covered by the model: blob of 3.0% of the reference at centre, bottom
+  - model sticks out of the reference: blob of 2.3% of the reference at right, top
+  - model sticks out of the reference: blob of 2.3% of the reference at centre, bottom
+  - model sticks out of the reference: blob of 2.1% of the reference at left, top
+
+[side] IoU 0.72 | model outside ref 16.9% | ref not covered 15.4% | width ratio 1.01 | height ratio 1.00 | height-matched, x=left
+  - model is 22% too narrow in the upper part (0-30% down from the top)
+  - model is 23% too wide at mid height (40-70% down from the top)
+  - model is 20% too narrow at the bottom / feet (80-100% down from the top)
+  - reference not covered by the model: blob of 2.5% of the reference at right, bottom
+  - reference not covered by the model: blob of 1.9% of the reference at left, top
+  - reference not covered by the model: blob of 1.6% of the reference at right, bottom
+  - model sticks out of the reference: blob of 3.8% of the reference at right, middle
+  - model sticks out of the reference: blob of 2.9% of the reference at centre, bottom
+  - model sticks out of the reference: blob of 2.4% of the reference at right, middle
+
+[back] IoU 0.75 | model outside ref 9.6% | ref not covered 17.8% | width ratio 1.01 | height ratio 0.99 | height-matched, x=centre
+  - model is 41% too narrow at the very top (0-20% down from the top)
+  - model is 49% too wide in the upper part (20-30% down from the top)
+  - model is 28% too narrow in the lower part (70-100% down from the top)
+  - reference not covered by the model: blob of 3.6% of the reference at centre, bottom
+  - reference not covered by the model: blob of 3.4% of the reference at right, bottom
+  - reference not covered by the model: blob of 3.0% of the reference at left, bottom
+  - model sticks out of the reference: blob of 2.0% of the reference at right, top
+  - model sticks out of the reference: blob of 1.6% of the reference at left, top

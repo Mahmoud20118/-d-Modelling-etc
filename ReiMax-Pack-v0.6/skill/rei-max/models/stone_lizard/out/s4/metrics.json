@@ -1,0 +1,114 @@
+{
+ "name": "Stone Lizard S4",
+ "glb": "model.glb",
+ "reference": "../../refs/sheet.png",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.848,
+ "scale_note": null,
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    20,
+    150,
+    303,
+    487
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.864,
+   "model_outside_ref_pct": 11.9,
+   "ref_not_covered_pct": 3.4,
+   "bbox_w_ratio": 1.036,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 55.02,
+   "ref_bbox_px": [
+    276,
+    334
+   ],
+   "summary": [
+    "model is 10% too wide at the very top (0-10% down from the top)",
+    "model is 12% too wide at mid height (30-50% down from the top)",
+    "model is 15% too wide at the bottom / feet (90-100% down from the top)",
+    "model sticks out of the reference: blob of 2.2% of the reference at left, bottom",
+    "model sticks out of the reference: blob of 2.2% of the reference at right, bottom",
+    "model sticks out of the reference: blob of 1.8% of the reference at right, middle"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    310,
+    178,
+    856,
+    487
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.864,
+   "model_outside_ref_pct": 11.2,
+   "ref_not_covered_pct": 3.8,
+   "bbox_w_ratio": 1.035,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 50.24,
+   "ref_bbox_px": [
+    540,
+    305
+   ],
+   "summary": [
+    "model is 21% too wide in the lower part (60-80% down from the top)",
+    "model is 14% too wide at the bottom / feet (90-100% down from the top)",
+    "model sticks out of the reference: blob of 3.5% of the reference at right, bottom"
+   ]
+  },
+  {
+   "view": "back",
+   "camera": "back",
+   "az_el": [
+    180,
+    0
+   ],
+   "box": [
+    868,
+    150,
+    1152,
+    487
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.817,
+   "model_outside_ref_pct": 12.6,
+   "ref_not_covered_pct": 8.0,
+   "bbox_w_ratio": 1.029,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 54.85,
+   "ref_bbox_px": [
+    277,
+    333
+   ],
+   "summary": [
+    "model is 12% too wide at mid height (30-50% down from the top)",
+    "model is 15% too wide in the lower part (60-70% down from the top)",
+    "model is 15% too narrow in the lower part (80-90% down from the top)",
+    "reference not covered by the model: blob of 6.3% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 6.4% of the reference at right, middle"
+   ]
+  }
+ ]
+}

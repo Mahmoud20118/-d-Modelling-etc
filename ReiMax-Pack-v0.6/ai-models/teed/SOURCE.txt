@@ -1,0 +1,3 @@
+TEED Fine-Tuned on 145 Rei Faceted Creature Traces (Colab T4 GPU, 2026-11-30)
+Base weights: https://github.com/xavysp/TEED (MIT)
+Backup of original pretrained weights: teed_pretrained_backup.onnx

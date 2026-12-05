@@ -1,0 +1,121 @@
+{
+ "name": "Skull Gorilla S2",
+ "glb": "model.glb",
+ "reference": "../../refs/sheet.png",
+ "rule": "per view: model scaled so its silhouette height (or width if match=width) equals the reference silhouette's; bottom- (or top-) aligned; x aligned by centre/left/right, whichever gives the best IoU; side/q views auto-mirrored if that fits better",
+ "mean_iou": 0.678,
+ "scale_note": null,
+ "views": [
+  {
+   "view": "front",
+   "camera": "front",
+   "az_el": [
+    0,
+    0
+   ],
+   "box": [
+    8,
+    70,
+    396,
+    520
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.676,
+   "model_outside_ref_pct": 33.3,
+   "ref_not_covered_pct": 9.9,
+   "bbox_w_ratio": 1.19,
+   "bbox_h_ratio": 1.002,
+   "px_per_model_unit": 65.59,
+   "ref_bbox_px": [
+    378,
+    418
+   ],
+   "summary": [
+    "model is 19% wider than the reference overall (after matching scale)",
+    "model is 26% too wide at mid height (0-100% down from the top)",
+    "reference not covered by the model: blob of 3.1% of the reference at centre, bottom",
+    "reference not covered by the model: blob of 1.7% of the reference at left, top",
+    "model sticks out of the reference: blob of 23.9% of the reference at right, middle",
+    "model sticks out of the reference: blob of 4.5% of the reference at centre, top",
+    "model sticks out of the reference: blob of 2.7% of the reference at centre, bottom"
+   ]
+  },
+  {
+   "view": "side",
+   "camera": "side",
+   "az_el": [
+    90,
+    0
+   ],
+   "box": [
+    412,
+    85,
+    772,
+    520
+   ],
+   "flip_model": false,
+   "x_align": "centre",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.685,
+   "model_outside_ref_pct": 34.9,
+   "ref_not_covered_pct": 7.6,
+   "bbox_w_ratio": 1.28,
+   "bbox_h_ratio": 1.0,
+   "px_per_model_unit": 67.16,
+   "ref_bbox_px": [
+    353,
+    428
+   ],
+   "summary": [
+    "model is 28% wider than the reference overall (after matching scale)",
+    "model is 71% too wide in the upper part (0-40% down from the top)",
+    "model is 25% too wide in the lower part (50-90% down from the top)",
+    "reference not covered by the model: blob of 4.6% of the reference at centre, bottom",
+    "model sticks out of the reference: blob of 10.5% of the reference at right, bottom",
+    "model sticks out of the reference: blob of 10.3% of the reference at left, top",
+    "model sticks out of the reference: blob of 7.2% of the reference at left, bottom"
+   ]
+  },
+  {
+   "view": "back",
+   "camera": "back",
+   "az_el": [
+    180,
+    0
+   ],
+   "box": [
+    776,
+    90,
+    1162,
+    520
+   ],
+   "flip_model": false,
+   "x_align": "left",
+   "match": "height",
+   "cut_edges": [],
+   "iou": 0.674,
+   "model_outside_ref_pct": 35.0,
+   "ref_not_covered_pct": 9.0,
+   "bbox_w_ratio": 1.172,
+   "bbox_h_ratio": 1.002,
+   "px_per_model_unit": 65.75,
+   "ref_bbox_px": [
+    384,
+    419
+   ],
+   "summary": [
+    "model is 17% wider than the reference overall (after matching scale)",
+    "model is 28% too wide at mid height (0-100% down from the top)",
+    "reference not covered by the model: blob of 3.2% of the reference at centre, bottom",
+    "reference not covered by the model: blob of 1.7% of the reference at left, top",
+    "model sticks out of the reference: blob of 23.6% of the reference at right, middle",
+    "model sticks out of the reference: blob of 5.1% of the reference at centre, top",
+    "model sticks out of the reference: blob of 2.5% of the reference at centre, bottom"
+   ]
+  }
+ ]
+}

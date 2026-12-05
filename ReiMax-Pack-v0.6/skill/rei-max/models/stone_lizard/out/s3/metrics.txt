@@ -1,0 +1,23 @@
+Stone Lizard S3  mean IoU 0.85
+
+[front] IoU 0.86 | model outside ref 12.7% | ref not covered 3.0% | width ratio 1.04 | height ratio 1.00 | height-matched, x=centre
+  - model is 11% too wide at the very top (0-10% down from the top)
+  - model is 13% too wide at mid height (30-50% down from the top)
+  - model is 10% too wide in the lower part (70-80% down from the top)
+  - model is 24% too wide at the bottom / feet (90-100% down from the top)
+  - model sticks out of the reference: blob of 2.6% of the reference at left, bottom
+  - model sticks out of the reference: blob of 2.2% of the reference at left, middle
+  - model sticks out of the reference: blob of 2.2% of the reference at right, bottom
+
+[side] IoU 0.86 | model outside ref 12.0% | ref not covered 3.6% | width ratio 1.041 | height ratio 1.00 | height-matched, x=left
+  - model is 22% too wide in the lower part (60-80% down from the top)
+  - model is 19% too wide at the bottom / feet (90-100% down from the top)
+  - model sticks out of the reference: blob of 3.6% of the reference at right, bottom
+  - model sticks out of the reference: blob of 1.7% of the reference at right, bottom
+
+[back] IoU 0.82 | model outside ref 13.2% | ref not covered 7.4% | width ratio 1.036 | height ratio 1.00 | height-matched, x=left
+  - model is 12% too wide at mid height (30-50% down from the top)
+  - model is 15% too wide in the lower part (60-70% down from the top)
+  - model is 16% too narrow in the lower part (80-90% down from the top)
+  - reference not covered by the model: blob of 6.1% of the reference at centre, bottom
+  - model sticks out of the reference: blob of 7.7% of the reference at right, middle

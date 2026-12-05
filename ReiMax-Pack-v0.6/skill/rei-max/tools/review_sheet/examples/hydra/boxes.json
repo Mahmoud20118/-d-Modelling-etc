@@ -1,0 +1,12 @@
+{
+  "_note": "Crop boxes are ESTIMATES read by eye. front = refs/1_front.jpg (1376x768); side and back = refs/2_turnaround.jpg (bottom-left side view faces left; top-middle back view). In the turnaround the front view's right wing tip touches the back view's left wing tip, so the back box may include a sliver of it.",
+  "name": "Hydra (Forma port)",
+  "reference": "~/Documents/Hydra Dragon Model/refs/1_front.jpg",
+  "glb": "../../../../models/hydra/out/Hydra.glb",
+  "front": "+z",
+  "views": {
+    "front": {"box": [30, 10, 1350, 740]},
+    "side": {"box": [80, 395, 655, 762], "cam": "side", "reference": "~/Documents/Hydra Dragon Model/refs/2_turnaround.jpg"},
+    "back": {"box": [654, 25, 1088, 378], "cam": "back", "reference": "~/Documents/Hydra Dragon Model/refs/2_turnaround.jpg"}
+  }
+}

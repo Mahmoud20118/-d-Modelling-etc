@@ -1,0 +1,18 @@
+Saber-tooth lion head, traced hybrid (Forma)  mean IoU 0.72
+
+[front] IoU 0.77 | model outside ref 11.2% | ref not covered 14.4% | width ratio 1.003 | height ratio 1.00 | width-matched, x=left
+  - model is 45% too wide at the very top (0-10% down from the top)
+  - model is 24% too wide in the upper part (20-30% down from the top)
+  - model is 22% too narrow at mid height (30-40% down from the top)
+  - model is 12% too narrow at the bottom / feet (80-100% down from the top)
+  - reference not covered by the model: blob of 1.9% of the reference at left, bottom
+  - reference not covered by the model: blob of 1.8% of the reference at right, bottom
+  - model sticks out of the reference: blob of 2.8% of the reference at right, top
+  - model sticks out of the reference: blob of 2.3% of the reference at left, top
+
+[side] IoU 0.68 | model outside ref 11.9% | ref not covered 24.3% | width ratio None | height ratio 0.92 | shared with front-matched, x=centre
+  - model is 59% too narrow in the upper part (0-50% down from the top)
+  - model is 58% too wide at the bottom / feet (80-100% down from the top)
+  - reference not covered by the model: blob of 14.9% of the reference at centre, top
+  - reference not covered by the model: blob of 6.7% of the reference at right, top
+  - model sticks out of the reference: blob of 10.6% of the reference at left, bottom

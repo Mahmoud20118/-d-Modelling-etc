@@ -1,0 +1,11117 @@
+{
+ "units": "sheet pixels",
+ "centre_x": 189.5,
+ "params": {
+  "name": "Thunder Wolf",
+  "front": "front",
+  "side": "side",
+  "min_area": 0.008,
+  "thin": 4.0,
+  "gap": 5.0,
+  "colour": 28.0,
+  "height_gap": 4.0,
+  "solidity": 0.5,
+  "max_part": 0.3,
+  "core_share": 0.06,
+  "skull_length": 1.1,
+  "core_inset": 0.88,
+  "body": "lion",
+  "side_faces": "left"
+ },
+ "views": {
+  "front": {
+   "box": [
+    50,
+    50,
+    330,
+    400
+   ],
+   "dropped": [
+    {
+     "id": "front-cream-02",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-04",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-05",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-06",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-07",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-other-01",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-other-02",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-other-03",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-other-05",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-other-07",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-other-08",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-charcoal-10",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-grey-12",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-grey-13",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-08",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-09",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-10",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-11",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-12",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-13",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-cream-14",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-other-15",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-charcoal-20",
+     "reason": "small after merging"
+    },
+    {
+     "id": "front-grey-27",
+     "reason": "small after merging"
+    }
+   ]
+  },
+  "side": {
+   "box": [
+    375,
+    50,
+    915,
+    400
+   ],
+   "dropped": [
+    {
+     "id": "side-gold-04",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-01",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-02",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-04",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-05",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-06",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-11",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-charcoal-06",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-charcoal-07",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-black-08",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-12",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-14",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-cream-15",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-other-06",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-black-21",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-grey-06",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-grey-07",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-gold-12",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-other-18",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-other-20",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-other-24",
+     "reason": "small after merging"
+    },
+    {
+     "id": "side-other-25",
+     "reason": "small after merging"
+    }
+   ]
+  }
+ },
+ "cores": {
+  "head": {
+   "zone": "head",
+   "inset": 0.88,
+   "synthetic": true,
+   "stations": [
+    [
+     423.5,
+     151.6,
+     247.0,
+     112.5
+    ],
+    [
+     437.5,
+     144.8,
+     265.5,
+     112.5
+    ],
+    [
+     451.5,
+     134.0,
+     281.4,
+     112.5
+    ],
+    [
+     465.5,
+     126.2,
+     298.0,
+     104.5
+    ],
+    [
+     479.5,
+     127.3,
+     277.1,
+     112.5
+    ],
+    [
+     493.5,
+     209.3,
+     320.3,
+     104.5
+    ],
+    [
+     507.5,
+     176.6,
+     328.5,
+     104.5
+    ],
+    [
+     521.5,
+     132.8,
+     314.8,
+     105.0
+    ],
+    [
+     535.5,
+     202.5,
+     303.3,
+     104.5
+    ]
+   ]
+  },
+  "mane": {
+   "zone": "mane",
+   "inset": 0.88,
+   "synthetic": true,
+   "stations": [
+    [
+     538.7,
+     148.8,
+     352.1,
+     104.5
+    ],
+    [
+     577.2,
+     148.0,
+     293.5,
+     104.5
+    ],
+    [
+     615.6,
+     162.0,
+     273.6,
+     104.5
+    ],
+    [
+     654.1,
+     177.5,
+     369.7,
+     104.5
+    ],
+    [
+     692.5,
+     198.7,
+     382.2,
+     90.0
+    ],
+    [
+     730.9,
+     205.7,
+     347.8,
+     104.5
+    ],
+    [
+     769.4,
+     227.9,
+     282.9,
+     104.5
+    ],
+    [
+     807.8,
+     202.2,
+     280.2,
+     114.0
+    ],
+    [
+     846.3,
+     190.0,
+     275.2,
+     114.0
+    ]
+   ]
+  }
+ },
+ "parts": [
+  {
+   "polygon": [
+    [
+     233.5,
+     148.0
+    ],
+    [
+     225.0,
+     149.5
+    ],
+    [
+     219.0,
+     155.0
+    ],
+    [
+     211.0,
+     158.0
+    ],
+    [
+     203.5,
+     163.5
+    ],
+    [
+     198.5,
+     163.0
+    ],
+    [
+     198.5,
+     166.0
+    ],
+    [
+     204.5,
+     170.0
+    ],
+    [
+     208.0,
+     170.0
+    ],
+    [
+     210.5,
+     166.0
+    ],
+    [
+     217.0,
+     164.0
+    ],
+    [
+     223.5,
+     169.0
+    ],
+    [
+     229.0,
+     165.0
+    ]
+   ],
+   "centroid": [
+    218.7,
+    160.1
+   ],
+   "bbox": [
+    198.5,
+    148.0,
+    233.5,
+    170.0
+   ],
+   "colour": "020c0e",
+   "height": 7,
+   "share": 0.0056,
+   "members": [
+    "front-black-01",
+    "front-black-03"
+   ],
+   "elongation": 2.36,
+   "accent": null,
+   "spine": null,
+   "id": "front:mane layer R 2",
+   "view": "front",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 2,
+   "mirror": {
+    "side": "R",
+    "partner": "front:mane layer L 3"
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer R 2",
+   "n": 18
+  },
+  {
+   "polygon": [
+    [
+     163.5,
+     156.0
+    ],
+    [
+     161.5,
+     160.5
+    ],
+    [
+     163.0,
+     165.0
+    ],
+    [
+     166.5,
+     164.5
+    ],
+    [
+     169.0,
+     161.5
+    ],
+    [
+     172.0,
+     163.5
+    ],
+    [
+     171.5,
+     166.5
+    ],
+    [
+     167.0,
+     171.0
+    ],
+    [
+     175.0,
+     170.5
+    ],
+    [
+     178.0,
+     163.5
+    ],
+    [
+     174.0,
+     163.0
+    ]
+   ],
+   "centroid": [
+    169.3,
+    163.9
+   ],
+   "bbox": [
+    161.5,
+    156.0,
+    178.0,
+    171.0
+   ],
+   "colour": "020c0e",
+   "height": 6,
+   "share": 0.0029,
+   "members": [
+    "front-black-02"
+   ],
+   "elongation": 1.44,
+   "accent": null,
+   "spine": null,
+   "id": "front:mane layer L 3",
+   "view": "front",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "L",
+    "partner": "front:mane layer R 2"
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer L 3",
+   "n": 17
+  },
+  {
+   "polygon": [
+    [
+     173.5,
+     187.0
+    ],
+    [
+     179.5,
+     189.5
+    ],
+    [
+     183.5,
+     194.5
+    ],
+    [
+     189.5,
+     197.5
+    ],
+    [
+     203.5,
+     188.5
+    ],
+    [
+     206.5,
+     183.0
+    ],
+    [
+     205.5,
+     180.5
+    ],
+    [
+     182.5,
+     180.5
+    ]
+   ],
+   "centroid": [
+    191.0,
+    187.1
+   ],
+   "bbox": [
+    173.5,
+    180.5,
+    206.5,
+    197.5
+   ],
+   "colour": "0b1319",
+   "height": 7,
+   "share": 0.0106,
+   "members": [
+    "front-black-04",
+    "front-black-05"
+   ],
+   "elongation": 1.68,
+   "accent": null,
+   "spine": null,
+   "id": "front:mane layer 4",
+   "view": "front",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer 4",
+   "n": 14
+  },
+  {
+   "polygon": [
+    [
+     141.5,
+     93.5
+    ],
+    [
+     139.0,
+     121.5
+    ],
+    [
+     150.5,
+     122.0
+    ],
+    [
+     156.0,
+     127.0
+    ],
+    [
+     160.0,
+     125.5
+    ],
+    [
+     163.5,
+     127.0
+    ],
+    [
+     171.5,
+     126.0
+    ],
+    [
+     185.0,
+     137.5
+    ],
+    [
+     192.0,
+     134.5
+    ],
+    [
+     198.5,
+     135.0
+    ],
+    [
+     199.0,
+     131.0
+    ],
+    [
+     204.5,
+     127.5
+    ],
+    [
+     216.0,
+     130.0
+    ],
+    [
+     223.0,
+     127.0
+    ],
+    [
+     226.5,
+     122.5
+    ],
+    [
+     223.0,
+     118.0
+    ],
+    [
+     216.5,
+     118.5
+    ],
+    [
+     211.5,
+     122.0
+    ],
+    [
+     204.0,
+     119.0
+    ],
+    [
+     199.5,
+     125.0
+    ],
+    [
+     193.5,
+     125.0
+    ],
+    [
+     191.0,
+     122.0
+    ],
+    [
+     191.5,
+     105.0
+    ],
+    [
+     188.5,
+     101.5
+    ],
+    [
+     191.0,
+     95.5
+    ],
+    [
+     190.0,
+     93.0
+    ],
+    [
+     183.5,
+     99.0
+    ],
+    [
+     182.5,
+     112.5
+    ],
+    [
+     177.5,
+     115.5
+    ],
+    [
+     171.5,
+     111.0
+    ],
+    [
+     165.0,
+     111.5
+    ],
+    [
+     160.0,
+     108.5
+    ],
+    [
+     156.0,
+     93.5
+    ],
+    [
+     152.5,
+     94.5
+    ],
+    [
+     147.0,
+     92.0
+    ]
+   ],
+   "centroid": [
+    174.0,
+    116.6
+   ],
+   "bbox": [
+    139.0,
+    92.0,
+    226.5,
+    137.5
+   ],
+   "colour": "abb8c8",
+   "height": 2,
+   "share": 0.0321,
+   "members": [
+    "front-cream-01",
+    "front-grey-07",
+    "front-grey-08",
+    "front-grey-05",
+    "front-grey-09",
+    "front-grey-06",
+    "front-grey-17"
+   ],
+   "elongation": 1.96,
+   "accent": null,
+   "spine": null,
+   "id": "front:muzzle 1",
+   "view": "front",
+   "other": null,
+   "role": "muzzle",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 7,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "muzzle 1",
+   "n": 19
+  },
+  {
+   "polygon": [
+    [
+     242.5,
+     156.5
+    ],
+    [
+     243.5,
+     164.5
+    ],
+    [
+     275.5,
+     158.5
+    ],
+    [
+     268.0,
+     153.0
+    ],
+    [
+     254.5,
+     150.5
+    ],
+    [
+     249.5,
+     155.0
+    ]
+   ],
+   "centroid": [
+    257.4,
+    157.5
+   ],
+   "bbox": [
+    242.5,
+    150.5,
+    275.5,
+    164.5
+   ],
+   "colour": "afbdd0",
+   "height": 1,
+   "share": 0.0083,
+   "members": [
+    "front-cream-03",
+    "front-grey-11"
+   ],
+   "elongation": 2.77,
+   "accent": null,
+   "spine": null,
+   "id": "front:cheek tuft 2",
+   "view": "front",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 2,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft 2",
+   "n": 4
+  },
+  {
+   "polygon": [
+    [
+     143.5,
+     62.0
+    ],
+    [
+     134.5,
+     79.0
+    ],
+    [
+     134.0,
+     84.5
+    ],
+    [
+     130.0,
+     90.0
+    ],
+    [
+     128.5,
+     99.5
+    ],
+    [
+     122.5,
+     109.5
+    ],
+    [
+     124.5,
+     121.5
+    ],
+    [
+     130.0,
+     133.5
+    ],
+    [
+     135.5,
+     131.0
+    ],
+    [
+     136.5,
+     127.0
+    ],
+    [
+     140.0,
+     124.0
+    ],
+    [
+     151.0,
+     125.5
+    ],
+    [
+     151.5,
+     120.0
+    ],
+    [
+     144.5,
+     122.5
+    ],
+    [
+     139.5,
+     121.5
+    ],
+    [
+     131.5,
+     114.0
+    ],
+    [
+     132.5,
+     101.0
+    ],
+    [
+     135.5,
+     97.0
+    ],
+    [
+     137.0,
+     85.0
+    ],
+    [
+     139.5,
+     80.0
+    ],
+    [
+     144.5,
+     77.0
+    ],
+    [
+     150.0,
+     80.5
+    ],
+    [
+     160.0,
+     102.0
+    ],
+    [
+     160.0,
+     114.0
+    ],
+    [
+     158.5,
+     116.5
+    ],
+    [
+     164.5,
+     118.5
+    ],
+    [
+     165.0,
+     113.0
+    ],
+    [
+     167.5,
+     110.0
+    ],
+    [
+     174.0,
+     110.0
+    ],
+    [
+     178.5,
+     120.5
+    ],
+    [
+     190.0,
+     132.5
+    ],
+    [
+     201.5,
+     120.0
+    ],
+    [
+     201.5,
+     107.5
+    ],
+    [
+     200.5,
+     115.5
+    ],
+    [
+     195.0,
+     119.0
+    ],
+    [
+     192.5,
+     123.5
+    ],
+    [
+     186.5,
+     123.5
+    ],
+    [
+     179.0,
+     115.5
+    ],
+    [
+     178.0,
+     104.0
+    ],
+    [
+     174.5,
+     101.5
+    ],
+    [
+     160.0,
+     77.0
+    ],
+    [
+     152.0,
+     70.5
+    ],
+    [
+     146.0,
+     61.5
+    ]
+   ],
+   "centroid": [
+    153.7,
+    100.7
+   ],
+   "bbox": [
+    122.5,
+    61.5,
+    201.5,
+    133.5
+   ],
+   "colour": "363d48",
+   "height": 4,
+   "share": 0.0379,
+   "members": [
+    "front-charcoal-01",
+    "front-other-12",
+    "front-charcoal-19"
+   ],
+   "elongation": 1.24,
+   "accent": null,
+   "spine": null,
+   "id": "front:mane layer 1",
+   "view": "front",
+   "other": "side:mane layer (side) 1",
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 3,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer 1",
+   "n": 13
+  },
+  {
+   "polygon": [
+    [
+     112.0,
+     263.5
+    ],
+    [
+     104.0,
+     267.5
+    ],
+    [
+     103.0,
+     270.0
+    ],
+    [
+     103.5,
+     277.5
+    ],
+    [
+     106.5,
+     280.0
+    ],
+    [
+     107.0,
+     286.0
+    ],
+    [
+     109.5,
+     289.0
+    ],
+    [
+     119.5,
+     286.0
+    ],
+    [
+     119.5,
+     277.5
+    ]
+   ],
+   "centroid": [
+    111.2,
+    276.5
+   ],
+   "bbox": [
+    103.0,
+    263.5,
+    119.5,
+    289.0
+   ],
+   "colour": "394254",
+   "height": 5,
+   "share": 0.008,
+   "members": [
+    "front-charcoal-02",
+    "front-charcoal-11"
+   ],
+   "elongation": 1.6,
+   "accent": null,
+   "spine": null,
+   "id": "front:mane layer 5",
+   "view": "front",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 2,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer 5",
+   "n": 15
+  },
+  {
+   "polygon": [
+    [
+     260.0,
+     258.0
+    ],
+    [
+     255.5,
+     253.5
+    ],
+    [
+     256.0,
+     248.5
+    ],
+    [
+     249.5,
+     242.5
+    ],
+    [
+     246.5,
+     242.5
+    ],
+    [
+     242.5,
+     256.5
+    ],
+    [
+     235.5,
+     265.5
+    ],
+    [
+     230.5,
+     266.0
+    ],
+    [
+     223.0,
+     258.0
+    ],
+    [
+     218.0,
+     257.5
+    ],
+    [
+     209.0,
+     272.0
+    ],
+    [
+     193.5,
+     286.0
+    ],
+    [
+     190.0,
+     287.0
+    ],
+    [
+     168.5,
+     269.5
+    ],
+    [
+     163.5,
+     262.0
+    ],
+    [
+     163.0,
+     256.5
+    ],
+    [
+     157.5,
+     257.0
+    ],
+    [
+     145.0,
+     270.5
+    ],
+    [
+     145.5,
+     285.5
+    ],
+    [
+     158.5,
+     306.5
+    ],
+    [
+     165.0,
+     298.5
+    ],
+    [
+     171.0,
+     298.5
+    ],
+    [
+     181.5,
+     318.0
+    ],
+    [
+     191.0,
+     324.5
+    ],
+    [
+     200.5,
+     312.5
+    ],
+    [
+     203.5,
+     311.5
+    ],
+    [
+     207.5,
+     313.5
+    ],
+    [
+     217.0,
+     305.5
+    ],
+    [
+     222.5,
+     305.5
+    ],
+    [
+     230.5,
+     292.5
+    ],
+    [
+     230.5,
+     290.5
+    ],
+    [
+     228.5,
+     290.5
+    ],
+    [
+     222.5,
+     295.0
+    ],
+    [
+     217.0,
+     291.5
+    ],
+    [
+     216.5,
+     288.0
+    ],
+    [
+     213.5,
+     285.0
+    ],
+    [
+     214.0,
+     276.0
+    ],
+    [
+     216.5,
+     273.0
+    ],
+    [
+     239.0,
+     272.5
+    ],
+    [
+     251.5,
+     285.5
+    ],
+    [
+     259.0,
+     270.5
+    ],
+    [
+     257.0,
+     263.0
+    ]
+   ],
+   "centroid": [
+    198.2,
+    282.3
+   ],
+   "bbox": [
+    145.0,
+    242.5,
+    260.0,
+    324.5
+   ],
+   "colour": "6e81a2",
+   "height": 5,
+   "share": 0.0692,
+   "members": [
+    "front-other-06",
+    "front-grey-01",
+    "front-other-26",
+    "front-other-28",
+    "front-other-27",
+    "front-other-11"
+   ],
+   "elongation": 1.63,
+   "accent": null,
+   "spine": null,
+   "id": "front:head 1",
+   "view": "front",
+   "other": "side:head (side) 4",
+   "role": "head",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 6,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "head 1",
+   "n": 10
+  },
+  {
+   "polygon": [
+    [
+     103.5,
+     288.0
+    ],
+    [
+     103.0,
+     293.0
+    ],
+    [
+     109.5,
+     305.5
+    ],
+    [
+     110.5,
+     313.5
+    ],
+    [
+     103.5,
+     315.0
+    ],
+    [
+     98.0,
+     312.5
+    ],
+    [
+     96.5,
+     328.5
+    ],
+    [
+     99.0,
+     330.0
+    ],
+    [
+     99.0,
+     338.5
+    ],
+    [
+     105.0,
+     329.0
+    ],
+    [
+     106.0,
+     323.5
+    ],
+    [
+     112.5,
+     320.0
+    ],
+    [
+     114.0,
+     326.0
+    ],
+    [
+     122.5,
+     336.5
+    ],
+    [
+     132.0,
+     341.5
+    ],
+    [
+     129.5,
+     336.5
+    ],
+    [
+     132.0,
+     326.0
+    ],
+    [
+     140.0,
+     326.0
+    ],
+    [
+     145.5,
+     329.0
+    ],
+    [
+     145.0,
+     323.5
+    ],
+    [
+     131.0,
+     303.5
+    ],
+    [
+     126.5,
+     312.5
+    ],
+    [
+     124.5,
+     323.0
+    ],
+    [
+     114.0,
+     318.5
+    ],
+    [
+     112.5,
+     316.0
+    ],
+    [
+     117.0,
+     313.5
+    ],
+    [
+     117.5,
+     305.5
+    ],
+    [
+     110.0,
+     293.0
+    ]
+   ],
+   "centroid": [
+    119.0,
+    318.7
+   ],
+   "bbox": [
+    96.5,
+    288.0,
+    145.5,
+    341.5
+   ],
+   "colour": "f5e170",
+   "height": 1,
+   "share": 0.027,
+   "members": [
+    "front-gold-01"
+   ],
+   "elongation": 1.04,
+   "accent": null,
+   "spine": null,
+   "id": "front:armour L 1",
+   "view": "front",
+   "other": null,
+   "role": "armour",
+   "confidence": "medium",
+   "zone": "armour",
+   "merged": 1,
+   "mirror": {
+    "side": "L",
+    "partner": "front:armour R 2"
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "skip",
+   "name": "armour L 1",
+   "n": 1
+  },
+  {
+   "polygon": [
+    [
+     275.0,
+     289.0
+    ],
+    [
+     263.5,
+     300.0
+    ],
+    [
+     259.0,
+     309.0
+    ],
+    [
+     253.0,
+     309.0
+    ],
+    [
+     249.5,
+     303.5
+    ],
+    [
+     243.5,
+     309.5
+    ],
+    [
+     233.0,
+     326.5
+    ],
+    [
+     234.0,
+     330.0
+    ],
+    [
+     242.5,
+     325.5
+    ],
+    [
+     248.0,
+     329.0
+    ],
+    [
+     249.0,
+     340.0
+    ],
+    [
+     247.5,
+     345.5
+    ],
+    [
+     257.5,
+     336.5
+    ],
+    [
+     266.5,
+     325.0
+    ],
+    [
+     269.5,
+     324.0
+    ],
+    [
+     275.0,
+     327.0
+    ],
+    [
+     281.0,
+     338.0
+    ],
+    [
+     283.5,
+     326.5
+    ],
+    [
+     282.0,
+     313.5
+    ],
+    [
+     274.0,
+     315.0
+    ],
+    [
+     268.5,
+     311.0
+    ],
+    [
+     268.5,
+     306.0
+    ]
+   ],
+   "centroid": [
+    259.6,
+    319.4
+   ],
+   "bbox": [
+    233.0,
+    289.0,
+    283.5,
+    345.5
+   ],
+   "colour": "f5e170",
+   "height": 2,
+   "share": 0.0276,
+   "members": [
+    "front-gold-02",
+    "front-gold-03"
+   ],
+   "elongation": 1.04,
+   "accent": null,
+   "spine": null,
+   "id": "front:armour R 2",
+   "view": "front",
+   "other": "side:armour (side) 1",
+   "role": "armour",
+   "confidence": "medium",
+   "zone": "armour",
+   "merged": 2,
+   "mirror": {
+    "side": "R",
+    "partner": "front:armour L 1"
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "skip",
+   "name": "armour R 2",
+   "n": 2
+  },
+  {
+   "polygon": [
+    [
+     233.5,
+     272.5
+    ],
+    [
+     217.0,
+     271.5
+    ],
+    [
+     214.0,
+     276.0
+    ],
+    [
+     212.0,
+     288.5
+    ],
+    [
+     216.5,
+     292.5
+    ],
+    [
+     218.5,
+     298.5
+    ],
+    [
+     224.5,
+     296.0
+    ],
+    [
+     231.5,
+     289.5
+    ],
+    [
+     234.5,
+     282.0
+    ]
+   ],
+   "centroid": [
+    223.1,
+    283.0
+   ],
+   "bbox": [
+    212.0,
+    271.5,
+    234.5,
+    298.5
+   ],
+   "colour": "9cacc2",
+   "height": 3,
+   "share": 0.0132,
+   "members": [
+    "front-grey-03",
+    "front-grey-15"
+   ],
+   "elongation": 1.22,
+   "accent": null,
+   "spine": null,
+   "id": "front:cheek tuft 4",
+   "view": "front",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 2,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft 4",
+   "n": 6
+  },
+  {
+   "polygon": [
+    [
+     172.5,
+     245.0
+    ],
+    [
+     172.0,
+     256.5
+    ],
+    [
+     167.0,
+     260.0
+    ],
+    [
+     168.0,
+     265.0
+    ],
+    [
+     190.0,
+     286.0
+    ],
+    [
+     189.5,
+     290.0
+    ],
+    [
+     186.5,
+     292.5
+    ],
+    [
+     174.0,
+     292.5
+    ],
+    [
+     172.5,
+     294.5
+    ],
+    [
+     177.5,
+     299.0
+    ],
+    [
+     178.0,
+     304.0
+    ],
+    [
+     183.0,
+     307.5
+    ],
+    [
+     184.5,
+     312.0
+    ],
+    [
+     189.5,
+     314.0
+    ],
+    [
+     196.0,
+     311.5
+    ],
+    [
+     197.0,
+     307.0
+    ],
+    [
+     205.5,
+     300.0
+    ],
+    [
+     205.5,
+     285.5
+    ],
+    [
+     199.0,
+     281.0
+    ],
+    [
+     198.5,
+     276.5
+    ],
+    [
+     208.5,
+     267.0
+    ],
+    [
+     206.0,
+     266.0
+    ],
+    [
+     194.5,
+     275.0
+    ],
+    [
+     189.0,
+     274.5
+    ],
+    [
+     182.5,
+     269.5
+    ],
+    [
+     181.5,
+     260.0
+    ],
+    [
+     176.5,
+     256.5
+    ],
+    [
+     175.5,
+     246.0
+    ]
+   ],
+   "centroid": [
+    188.3,
+    285.7
+   ],
+   "bbox": [
+    167.0,
+    245.0,
+    208.5,
+    314.0
+   ],
+   "colour": "a1b0c4",
+   "height": 4,
+   "share": 0.0287,
+   "members": [
+    "front-grey-04",
+    "front-grey-16",
+    "front-grey-35"
+   ],
+   "elongation": 1.6,
+   "accent": null,
+   "spine": null,
+   "id": "front:muzzle 4",
+   "view": "front",
+   "other": null,
+   "role": "muzzle",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 3,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "muzzle 4",
+   "n": 22
+  },
+  {
+   "polygon": [
+    [
+     268.5,
+     262.5
+    ],
+    [
+     264.5,
+     263.0
+    ],
+    [
+     257.0,
+     285.0
+    ],
+    [
+     245.0,
+     294.0
+    ],
+    [
+     241.5,
+     293.0
+    ],
+    [
+     236.5,
+     287.0
+    ],
+    [
+     234.5,
+     289.0
+    ],
+    [
+     236.5,
+     292.0
+    ],
+    [
+     236.0,
+     296.5
+    ],
+    [
+     217.0,
+     314.5
+    ],
+    [
+     217.0,
+     326.0
+    ],
+    [
+     212.5,
+     334.5
+    ],
+    [
+     212.5,
+     346.5
+    ],
+    [
+     217.5,
+     349.5
+    ],
+    [
+     219.5,
+     360.5
+    ],
+    [
+     213.0,
+     368.0
+    ],
+    [
+     213.5,
+     383.5
+    ],
+    [
+     216.5,
+     387.0
+    ],
+    [
+     222.5,
+     389.5
+    ],
+    [
+     227.0,
+     389.0
+    ],
+    [
+     231.5,
+     383.5
+    ],
+    [
+     234.5,
+     382.5
+    ],
+    [
+     242.5,
+     389.0
+    ],
+    [
+     253.0,
+     390.5
+    ],
+    [
+     259.5,
+     386.0
+    ],
+    [
+     268.5,
+     387.5
+    ],
+    [
+     276.5,
+     384.0
+    ],
+    [
+     282.5,
+     389.0
+    ],
+    [
+     288.0,
+     389.5
+    ],
+    [
+     290.0,
+     384.0
+    ],
+    [
+     295.5,
+     379.5
+    ],
+    [
+     295.0,
+     370.0
+    ],
+    [
+     290.5,
+     361.0
+    ],
+    [
+     284.0,
+     356.5
+    ],
+    [
+     281.0,
+     345.5
+    ],
+    [
+     275.5,
+     338.5
+    ],
+    [
+     272.0,
+     329.5
+    ],
+    [
+     266.0,
+     326.5
+    ],
+    [
+     261.5,
+     333.0
+    ],
+    [
+     253.5,
+     339.0
+    ],
+    [
+     248.5,
+     336.0
+    ],
+    [
+     246.5,
+     328.0
+    ],
+    [
+     239.5,
+     325.5
+    ],
+    [
+     237.0,
+     322.5
+    ],
+    [
+     237.0,
+     319.0
+    ],
+    [
+     242.0,
+     311.5
+    ],
+    [
+     247.5,
+     308.0
+    ],
+    [
+     254.5,
+     313.5
+    ],
+    [
+     254.0,
+     321.0
+    ],
+    [
+     264.0,
+     322.0
+    ],
+    [
+     268.0,
+     314.5
+    ],
+    [
+     280.0,
+     312.5
+    ],
+    [
+     279.5,
+     290.5
+    ],
+    [
+     277.5,
+     288.0
+    ],
+    [
+     278.5,
+     268.5
+    ]
+   ],
+   "centroid": [
+    251.6,
+    340.3
+   ],
+   "bbox": [
+    212.5,
+    262.5,
+    295.5,
+    390.5
+   ],
+   "colour": "2f3641",
+   "height": 3,
+   "share": 0.1454,
+   "members": [
+    "front-black-06",
+    "front-charcoal-03",
+    "front-charcoal-04",
+    "front-charcoal-07",
+    "front-charcoal-08",
+    "front-charcoal-21",
+    "front-black-11",
+    "front-black-12",
+    "front-black-14",
+    "front-black-15",
+    "front-charcoal-06",
+    "front-black-13",
+    "front-black-24",
+    "front-black-16",
+    "front-black-22",
+    "front-black-19",
+    "front-black-23",
+    "front-charcoal-14",
+    "front-charcoal-16",
+    "front-charcoal-17",
+    "front-charcoal-12"
+   ],
+   "elongation": 1.55,
+   "accent": null,
+   "spine": null,
+   "id": "front:mane core R 1",
+   "view": "front",
+   "other": "side:mane core (side) 2",
+   "role": "mane core",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 21,
+   "mirror": {
+    "side": "R",
+    "partner": "front:mane core L 2"
+   },
+   "solid": "core mass",
+   "layer": "core",
+   "detail": "plain",
+   "name": "mane core R 1",
+   "n": 12
+  },
+  {
+   "polygon": [
+    [
+     172.5,
+     314.5
+    ],
+    [
+     173.5,
+     300.5
+    ],
+    [
+     170.5,
+     284.5
+    ],
+    [
+     164.0,
+     299.5
+    ],
+    [
+     156.5,
+     305.0
+    ],
+    [
+     148.0,
+     302.0
+    ],
+    [
+     144.5,
+     297.5
+    ],
+    [
+     141.0,
+     298.5
+    ],
+    [
+     136.0,
+     297.0
+    ],
+    [
+     132.5,
+     290.5
+    ],
+    [
+     126.5,
+     289.5
+    ],
+    [
+     129.0,
+     299.0
+    ],
+    [
+     139.0,
+     303.5
+    ],
+    [
+     146.0,
+     310.0
+    ],
+    [
+     147.0,
+     316.0
+    ],
+    [
+     159.5,
+     324.0
+    ],
+    [
+     162.5,
+     323.5
+    ],
+    [
+     167.0,
+     315.0
+    ]
+   ],
+   "centroid": [
+    155.4,
+    306.4
+   ],
+   "bbox": [
+    126.5,
+    284.5,
+    173.5,
+    324.0
+   ],
+   "colour": "202738",
+   "height": 4,
+   "share": 0.0156,
+   "members": [
+    "front-black-07",
+    "front-black-10",
+    "front-other-16"
+   ],
+   "elongation": 1.2,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      162.3,
+      320.6
+     ],
+     [
+      157.4,
+      316.5
+     ],
+     [
+      153.9,
+      310.8
+     ],
+     [
+      150.2,
+      305.4
+     ],
+     [
+      145.0,
+      301.6
+     ],
+     [
+      138.4,
+      299.2
+     ],
+     [
+      133.6,
+      294.9
+     ],
+     [
+      129.0,
+      290.5
+     ]
+    ],
+    "width": [
+     10.4,
+     11.5,
+     6.5,
+     6.0,
+     6.1,
+     6.8,
+     5.6,
+     4.6
+    ]
+   },
+   "id": "front:mane layer 6",
+   "view": "front",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 3,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer 6",
+   "n": 16
+  },
+  {
+   "polygon": [
+    [
+     84.5,
+     378.5
+    ],
+    [
+     86.0,
+     383.5
+    ],
+    [
+     90.0,
+     386.0
+    ],
+    [
+     91.0,
+     389.5
+    ],
+    [
+     101.5,
+     382.0
+    ],
+    [
+     109.5,
+     388.5
+    ],
+    [
+     120.0,
+     388.0
+    ],
+    [
+     124.5,
+     390.5
+    ],
+    [
+     143.0,
+     384.5
+    ],
+    [
+     154.0,
+     389.5
+    ],
+    [
+     159.5,
+     384.0
+    ],
+    [
+     167.0,
+     382.5
+    ],
+    [
+     167.0,
+     369.0
+    ],
+    [
+     162.0,
+     360.5
+    ],
+    [
+     162.5,
+     349.5
+    ],
+    [
+     164.5,
+     346.0
+    ],
+    [
+     156.0,
+     336.5
+    ],
+    [
+     148.0,
+     337.5
+    ],
+    [
+     140.5,
+     331.5
+    ],
+    [
+     141.5,
+     339.0
+    ],
+    [
+     140.0,
+     346.5
+    ],
+    [
+     131.0,
+     352.0
+    ],
+    [
+     126.5,
+     352.0
+    ],
+    [
+     122.5,
+     348.5
+    ],
+    [
+     116.5,
+     349.0
+    ],
+    [
+     111.5,
+     346.0
+    ],
+    [
+     111.5,
+     340.0
+    ],
+    [
+     118.0,
+     337.0
+    ],
+    [
+     115.0,
+     331.5
+    ],
+    [
+     112.0,
+     331.0
+    ],
+    [
+     105.5,
+     335.0
+    ],
+    [
+     102.0,
+     345.0
+    ],
+    [
+     99.0,
+     348.0
+    ],
+    [
+     98.5,
+     356.5
+    ],
+    [
+     87.0,
+     364.0
+    ]
+   ],
+   "centroid": [
+    128.1,
+    365.2
+   ],
+   "bbox": [
+    84.5,
+    331.0,
+    167.0,
+    390.5
+   ],
+   "colour": "303743",
+   "height": 4,
+   "share": 0.0756,
+   "members": [
+    "front-black-08",
+    "front-black-09",
+    "front-charcoal-15",
+    "front-charcoal-09",
+    "front-charcoal-05",
+    "front-black-17",
+    "front-black-20",
+    "front-black-18",
+    "front-black-21",
+    "front-charcoal-13",
+    "front-charcoal-18"
+   ],
+   "elongation": 1.39,
+   "accent": null,
+   "spine": null,
+   "id": "front:mane core L 2",
+   "view": "front",
+   "other": null,
+   "role": "mane core",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 11,
+   "mirror": {
+    "side": "L",
+    "partner": "front:mane core R 1"
+   },
+   "solid": "core mass",
+   "layer": "core",
+   "detail": "plain",
+   "name": "mane core L 2",
+   "n": 11
+  },
+  {
+   "polygon": [
+    [
+     127.0,
+     135.5
+    ],
+    [
+     110.0,
+     137.5
+    ],
+    [
+     116.0,
+     144.0
+    ],
+    [
+     116.0,
+     149.0
+    ],
+    [
+     94.5,
+     164.0
+    ],
+    [
+     103.5,
+     165.0
+    ],
+    [
+     106.0,
+     168.0
+    ],
+    [
+     105.5,
+     172.0
+    ],
+    [
+     98.0,
+     176.5
+    ],
+    [
+     99.0,
+     181.5
+    ],
+    [
+     91.5,
+     190.5
+    ],
+    [
+     82.5,
+     193.0
+    ],
+    [
+     78.0,
+     201.0
+    ],
+    [
+     87.0,
+     201.5
+    ],
+    [
+     90.5,
+     205.0
+    ],
+    [
+     90.5,
+     208.0
+    ],
+    [
+     85.5,
+     213.0
+    ],
+    [
+     76.0,
+     234.0
+    ],
+    [
+     76.5,
+     238.5
+    ],
+    [
+     84.0,
+     235.5
+    ],
+    [
+     89.5,
+     239.5
+    ],
+    [
+     85.0,
+     256.5
+    ],
+    [
+     85.0,
+     269.5
+    ],
+    [
+     87.5,
+     274.0
+    ],
+    [
+     98.0,
+     260.0
+    ],
+    [
+     103.5,
+     260.0
+    ],
+    [
+     106.5,
+     257.0
+    ],
+    [
+     107.5,
+     234.5
+    ],
+    [
+     105.5,
+     228.0
+    ],
+    [
+     110.0,
+     224.0
+    ],
+    [
+     112.0,
+     219.0
+    ],
+    [
+     112.0,
+     213.5
+    ],
+    [
+     108.5,
+     210.0
+    ],
+    [
+     109.0,
+     206.0
+    ],
+    [
+     114.0,
+     203.0
+    ],
+    [
+     126.5,
+     203.0
+    ],
+    [
+     139.0,
+     200.5
+    ],
+    [
+     155.5,
+     203.0
+    ],
+    [
+     155.0,
+     186.5
+    ],
+    [
+     149.0,
+     184.5
+    ],
+    [
+     150.5,
+     187.0
+    ],
+    [
+     149.5,
+     193.0
+    ],
+    [
+     142.5,
+     197.5
+    ],
+    [
+     139.0,
+     196.5
+    ],
+    [
+     134.0,
+     189.5
+    ],
+    [
+     135.0,
+     182.5
+    ],
+    [
+     131.0,
+     177.5
+    ],
+    [
+     131.5,
+     167.5
+    ],
+    [
+     137.0,
+     164.5
+    ],
+    [
+     143.0,
+     168.0
+    ],
+    [
+     147.0,
+     165.0
+    ],
+    [
+     136.5,
+     140.5
+    ]
+   ],
+   "centroid": [
+    110.5,
+    197.5
+   ],
+   "bbox": [
+    76.0,
+    135.5,
+    155.5,
+    274.0
+   ],
+   "colour": "8494ad",
+   "height": 3,
+   "share": 0.0863,
+   "members": [
+    "front-other-09",
+    "front-grey-33",
+    "front-other-04",
+    "front-other-23",
+    "front-grey-10",
+    "front-other-19",
+    "front-grey-24",
+    "front-other-21"
+   ],
+   "elongation": 1.93,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      107.1,
+      175.4
+     ],
+     [
+      102.8,
+      178.4
+     ],
+     [
+      101.0,
+      183.9
+     ],
+     [
+      97.8,
+      188.0
+     ],
+     [
+      94.7,
+      192.2
+     ],
+     [
+      90.1,
+      194.9
+     ],
+     [
+      85.6,
+      197.7
+     ],
+     [
+      80.9,
+      200.4
+     ]
+    ],
+    "width": [
+     7.9,
+     9.7,
+     6.7,
+     7.2,
+     8.8,
+     11.1,
+     11.7,
+     6.5
+    ]
+   },
+   "id": "front:ruff 3",
+   "view": "front",
+   "other": "side:ruff (side) 1",
+   "role": "ruff",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 8,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff 3",
+   "n": 23
+  },
+  {
+   "polygon": [
+    [
+     155.5,
+     267.5
+    ],
+    [
+     148.0,
+     273.0
+    ],
+    [
+     148.0,
+     282.5
+    ],
+    [
+     150.5,
+     289.5
+    ],
+    [
+     154.5,
+     290.5
+    ],
+    [
+     156.5,
+     293.5
+    ],
+    [
+     156.0,
+     296.5
+    ],
+    [
+     160.0,
+     299.0
+    ],
+    [
+     160.0,
+     297.0
+    ],
+    [
+     162.5,
+     296.0
+    ],
+    [
+     161.0,
+     291.5
+    ],
+    [
+     164.0,
+     289.0
+    ],
+    [
+     164.0,
+     285.0
+    ],
+    [
+     168.0,
+     283.0
+    ],
+    [
+     170.0,
+     278.5
+    ],
+    [
+     163.5,
+     277.0
+    ],
+    [
+     167.0,
+     275.0
+    ],
+    [
+     167.0,
+     273.0
+    ],
+    [
+     162.0,
+     267.5
+    ]
+   ],
+   "centroid": [
+    157.9,
+    280.7
+   ],
+   "bbox": [
+    148.0,
+    267.5,
+    170.0,
+    299.0
+   ],
+   "colour": "a2b1c5",
+   "height": 3,
+   "share": 0.0112,
+   "members": [
+    "front-grey-14"
+   ],
+   "elongation": 1.2,
+   "accent": null,
+   "spine": null,
+   "id": "front:teeth 1",
+   "view": "front",
+   "other": null,
+   "role": "teeth",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "teeth 1",
+   "n": 28
+  },
+  {
+   "polygon": [
+    [
+     286.5,
+     164.5
+    ],
+    [
+     284.0,
+     163.0
+    ],
+    [
+     283.0,
+     164.5
+    ],
+    [
+     270.0,
+     164.5
+    ],
+    [
+     268.0,
+     168.0
+    ],
+    [
+     260.5,
+     169.0
+    ],
+    [
+     260.0,
+     166.5
+    ],
+    [
+     256.5,
+     166.0
+    ],
+    [
+     258.0,
+     168.5
+    ],
+    [
+     250.5,
+     173.5
+    ],
+    [
+     255.0,
+     171.5
+    ],
+    [
+     274.0,
+     169.5
+    ],
+    [
+     286.5,
+     166.0
+    ]
+   ],
+   "centroid": [
+    269.2,
+    168.0
+   ],
+   "bbox": [
+    250.5,
+    163.0,
+    286.5,
+    173.5
+   ],
+   "colour": "2c364e",
+   "height": 5,
+   "share": 0.0035,
+   "members": [
+    "front-other-13"
+   ],
+   "elongation": 5.79,
+   "accent": null,
+   "spine": null,
+   "id": "front:ruff R 1",
+   "view": "front",
+   "other": null,
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "R",
+    "partner": "front:ruff L 2"
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff R 1",
+   "n": 27
+  },
+  {
+   "polygon": [
+    [
+     77.0,
+     201.5
+    ],
+    [
+     95.5,
+     202.0
+    ],
+    [
+     102.5,
+     187.5
+    ],
+    [
+     111.5,
+     178.0
+    ],
+    [
+     120.0,
+     173.5
+    ],
+    [
+     128.5,
+     173.5
+    ],
+    [
+     119.0,
+     170.5
+    ],
+    [
+     118.5,
+     168.0
+    ],
+    [
+     132.5,
+     165.5
+    ],
+    [
+     112.0,
+     167.0
+    ],
+    [
+     109.5,
+     165.0
+    ],
+    [
+     92.0,
+     165.0
+    ],
+    [
+     92.0,
+     166.5
+    ],
+    [
+     104.0,
+     169.0
+    ],
+    [
+     110.5,
+     177.0
+    ],
+    [
+     102.0,
+     186.0
+    ],
+    [
+     96.0,
+     197.0
+    ],
+    [
+     90.0,
+     199.0
+    ],
+    [
+     89.5,
+     201.5
+    ],
+    [
+     78.0,
+     201.5
+    ],
+    [
+     77.0,
+     199.5
+    ]
+   ],
+   "centroid": [
+    107.9,
+    176.1
+   ],
+   "bbox": [
+    77.0,
+    165.0,
+    132.5,
+    202.0
+   ],
+   "colour": "2b374b",
+   "height": 5,
+   "share": 0.009,
+   "members": [
+    "front-other-14"
+   ],
+   "elongation": 2.16,
+   "accent": null,
+   "spine": null,
+   "id": "front:ruff L 2",
+   "view": "front",
+   "other": null,
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "L",
+    "partner": "front:ruff R 1"
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff L 2",
+   "n": 26
+  },
+  {
+   "polygon": [
+    [
+     222.0,
+     94.5
+    ],
+    [
+     222.0,
+     99.0
+    ],
+    [
+     226.0,
+     98.0
+    ],
+    [
+     226.5,
+     105.5
+    ],
+    [
+     229.5,
+     105.0
+    ],
+    [
+     231.0,
+     107.5
+    ],
+    [
+     229.0,
+     110.0
+    ],
+    [
+     219.0,
+     110.0
+    ],
+    [
+     219.0,
+     118.0
+    ],
+    [
+     222.5,
+     117.5
+    ],
+    [
+     226.5,
+     120.0
+    ],
+    [
+     228.5,
+     118.0
+    ],
+    [
+     226.5,
+     115.0
+    ],
+    [
+     227.5,
+     114.0
+    ],
+    [
+     231.5,
+     121.5
+    ],
+    [
+     241.0,
+     120.5
+    ],
+    [
+     244.5,
+     114.5
+    ],
+    [
+     243.5,
+     113.0
+    ],
+    [
+     239.5,
+     116.5
+    ],
+    [
+     236.5,
+     114.5
+    ],
+    [
+     240.5,
+     111.0
+    ],
+    [
+     238.0,
+     108.5
+    ],
+    [
+     240.0,
+     106.0
+    ],
+    [
+     235.0,
+     103.5
+    ],
+    [
+     236.0,
+     100.5
+    ],
+    [
+     233.0,
+     98.5
+    ],
+    [
+     232.5,
+     94.0
+    ],
+    [
+     231.0,
+     93.5
+    ],
+    [
+     228.5,
+     97.0
+    ],
+    [
+     226.5,
+     94.5
+    ]
+   ],
+   "centroid": [
+    230.9,
+    109.7
+   ],
+   "bbox": [
+    219.0,
+    93.5,
+    244.5,
+    121.5
+   ],
+   "colour": "b1b6c5",
+   "height": 1,
+   "share": 0.0112,
+   "members": [
+    "front-grey-18"
+   ],
+   "elongation": 1.06,
+   "accent": null,
+   "spine": null,
+   "id": "front:cheek tuft 1",
+   "view": "front",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft 1",
+   "n": 3
+  },
+  {
+   "polygon": [
+    [
+     136.5,
+     123.5
+    ],
+    [
+     139.5,
+     133.0
+    ],
+    [
+     144.5,
+     139.0
+    ],
+    [
+     147.0,
+     146.0
+    ],
+    [
+     159.5,
+     147.0
+    ],
+    [
+     177.5,
+     163.0
+    ],
+    [
+     177.0,
+     173.5
+    ],
+    [
+     203.5,
+     173.5
+    ],
+    [
+     207.5,
+     177.5
+    ],
+    [
+     207.5,
+     183.5
+    ],
+    [
+     217.0,
+     181.5
+    ],
+    [
+     212.0,
+     174.5
+    ],
+    [
+     201.5,
+     168.0
+    ],
+    [
+     201.5,
+     163.0
+    ],
+    [
+     219.0,
+     146.5
+    ],
+    [
+     235.5,
+     139.0
+    ],
+    [
+     242.0,
+     124.0
+    ],
+    [
+     237.0,
+     123.5
+    ],
+    [
+     232.5,
+     125.5
+    ],
+    [
+     227.5,
+     122.5
+    ],
+    [
+     223.0,
+     126.5
+    ],
+    [
+     218.0,
+     126.0
+    ],
+    [
+     215.5,
+     123.0
+    ],
+    [
+     216.0,
+     119.0
+    ],
+    [
+     212.0,
+     115.5
+    ],
+    [
+     211.0,
+     107.0
+    ],
+    [
+     207.5,
+     110.0
+    ],
+    [
+     202.5,
+     109.5
+    ],
+    [
+     192.0,
+     96.0
+    ],
+    [
+     182.5,
+     100.0
+    ],
+    [
+     179.0,
+     104.0
+    ],
+    [
+     178.5,
+     115.5
+    ],
+    [
+     176.0,
+     118.5
+    ],
+    [
+     171.0,
+     119.0
+    ],
+    [
+     165.5,
+     114.5
+    ],
+    [
+     162.5,
+     120.0
+    ],
+    [
+     157.5,
+     122.0
+    ],
+    [
+     156.5,
+     127.5
+    ],
+    [
+     153.0,
+     130.5
+    ],
+    [
+     145.5,
+     129.5
+    ],
+    [
+     140.5,
+     126.0
+    ],
+    [
+     140.0,
+     123.0
+    ]
+   ],
+   "centroid": [
+    191.5,
+    136.6
+   ],
+   "bbox": [
+    136.5,
+    96.0,
+    242.0,
+    183.5
+   ],
+   "colour": "8897ae",
+   "height": 5,
+   "share": 0.0692,
+   "members": [
+    "front-grey-19",
+    "front-grey-21",
+    "front-grey-20",
+    "front-grey-22",
+    "front-grey-25",
+    "front-grey-26",
+    "front-other-17",
+    "front-grey-23"
+   ],
+   "elongation": 1.32,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      178.6,
+      156.3
+     ],
+     [
+      171.2,
+      154.4
+     ],
+     [
+      165.7,
+      149.9
+     ],
+     [
+      159.5,
+      146.3
+     ],
+     [
+      152.8,
+      143.5
+     ],
+     [
+      147.4,
+      138.8
+     ],
+     [
+      143.1,
+      132.6
+     ],
+     [
+      138.9,
+      126.4
+     ]
+    ],
+    "width": [
+     12.5,
+     5.2,
+     4.6,
+     3.7,
+     10.9,
+     11.5,
+     9.7,
+     7.4
+    ]
+   },
+   "id": "front:muzzle 2",
+   "view": "front",
+   "other": null,
+   "role": "muzzle",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 8,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "muzzle 2",
+   "n": 20
+  },
+  {
+   "polygon": [
+    [
+     242.0,
+     138.5
+    ],
+    [
+     238.0,
+     150.5
+    ],
+    [
+     242.0,
+     157.5
+    ],
+    [
+     242.0,
+     164.5
+    ],
+    [
+     239.5,
+     167.5
+    ],
+    [
+     245.5,
+     170.5
+    ],
+    [
+     248.0,
+     180.0
+    ],
+    [
+     243.0,
+     184.0
+    ],
+    [
+     242.0,
+     189.0
+    ],
+    [
+     237.5,
+     193.0
+    ],
+    [
+     233.5,
+     193.0
+    ],
+    [
+     230.0,
+     189.0
+    ],
+    [
+     223.0,
+     187.5
+    ],
+    [
+     223.0,
+     203.0
+    ],
+    [
+     232.5,
+     200.5
+    ],
+    [
+     254.0,
+     203.0
+    ],
+    [
+     280.5,
+     203.0
+    ],
+    [
+     287.5,
+     197.5
+    ],
+    [
+     299.5,
+     198.5
+    ],
+    [
+     294.0,
+     188.0
+    ],
+    [
+     274.5,
+     171.5
+    ],
+    [
+     275.0,
+     167.5
+    ],
+    [
+     278.0,
+     165.0
+    ],
+    [
+     282.5,
+     164.5
+    ],
+    [
+     282.0,
+     162.0
+    ],
+    [
+     277.0,
+     158.5
+    ],
+    [
+     269.0,
+     161.0
+    ],
+    [
+     262.0,
+     160.0
+    ],
+    [
+     256.0,
+     163.0
+    ],
+    [
+     250.0,
+     160.0
+    ],
+    [
+     249.5,
+     156.0
+    ],
+    [
+     253.5,
+     151.5
+    ],
+    [
+     261.5,
+     151.5
+    ],
+    [
+     261.0,
+     146.0
+    ],
+    [
+     268.5,
+     137.5
+    ],
+    [
+     254.5,
+     132.0
+    ],
+    [
+     250.5,
+     135.5
+    ]
+   ],
+   "centroid": [
+    258.8,
+    175.6
+   ],
+   "bbox": [
+    223.0,
+    132.0,
+    299.5,
+    203.0
+   ],
+   "colour": "8f9eb6",
+   "height": 3,
+   "share": 0.052,
+   "members": [
+    "front-other-18",
+    "front-other-20",
+    "front-grey-28",
+    "front-grey-29"
+   ],
+   "elongation": 1.08,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      279.8,
+      161.4
+     ],
+     [
+      273.4,
+      162.4
+     ],
+     [
+      267.3,
+      164.3
+     ],
+     [
+      260.9,
+      165.2
+     ],
+     [
+      254.9,
+      168.1
+     ],
+     [
+      248.6,
+      169.5
+     ],
+     [
+      241.8,
+      168.5
+     ],
+     [
+      235.7,
+      171.0
+     ]
+    ],
+    "width": [
+     7.7,
+     5.7,
+     7.8,
+     8.4,
+     11.0,
+     12.0,
+     13.9,
+     4.1
+    ]
+   },
+   "id": "front:cheek tuft 3",
+   "view": "front",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 4,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft 3",
+   "n": 5
+  },
+  {
+   "polygon": [
+    [
+     157.0,
+     187.5
+    ],
+    [
+     157.0,
+     198.0
+    ],
+    [
+     162.5,
+     207.0
+    ],
+    [
+     174.5,
+     209.0
+    ],
+    [
+     177.0,
+     212.0
+    ],
+    [
+     177.5,
+     217.0
+    ],
+    [
+     181.5,
+     219.5
+    ],
+    [
+     197.5,
+     219.5
+    ],
+    [
+     201.5,
+     217.0
+    ],
+    [
+     201.5,
+     212.5
+    ],
+    [
+     204.0,
+     209.5
+    ],
+    [
+     214.5,
+     208.0
+    ],
+    [
+     220.5,
+     200.5
+    ],
+    [
+     219.0,
+     196.5
+    ],
+    [
+     215.5,
+     196.0
+    ],
+    [
+     216.5,
+     200.5
+    ],
+    [
+     213.5,
+     204.0
+    ],
+    [
+     209.5,
+     205.5
+    ],
+    [
+     201.5,
+     204.0
+    ],
+    [
+     198.5,
+     201.5
+    ],
+    [
+     198.0,
+     197.5
+    ],
+    [
+     203.0,
+     190.0
+    ],
+    [
+     189.5,
+     197.5
+    ],
+    [
+     183.5,
+     195.5
+    ],
+    [
+     174.0,
+     188.5
+    ],
+    [
+     170.0,
+     192.0
+    ],
+    [
+     177.5,
+     197.0
+    ],
+    [
+     178.0,
+     201.0
+    ],
+    [
+     174.5,
+     204.5
+    ],
+    [
+     168.0,
+     205.0
+    ],
+    [
+     162.0,
+     201.0
+    ],
+    [
+     161.5,
+     196.5
+    ],
+    [
+     163.5,
+     193.0
+    ]
+   ],
+   "centroid": [
+    187.4,
+    205.1
+   ],
+   "bbox": [
+    157.0,
+    187.5,
+    220.5,
+    219.5
+   ],
+   "colour": "a0abbe",
+   "height": 7,
+   "share": 0.0201,
+   "members": [
+    "front-grey-30",
+    "front-grey-31",
+    "front-grey-34"
+   ],
+   "elongation": 2.09,
+   "accent": null,
+   "spine": null,
+   "id": "front:muzzle 3",
+   "view": "front",
+   "other": "side:muzzle (side) 1",
+   "role": "muzzle",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 3,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "muzzle 3",
+   "n": 21
+  },
+  {
+   "polygon": [
+    [
+     109.0,
+     245.0
+    ],
+    [
+     111.0,
+     246.0
+    ],
+    [
+     138.5,
+     232.0
+    ],
+    [
+     144.0,
+     227.0
+    ],
+    [
+     150.5,
+     225.5
+    ],
+    [
+     150.5,
+     222.5
+    ],
+    [
+     155.0,
+     219.5
+    ],
+    [
+     156.5,
+     223.0
+    ],
+    [
+     163.0,
+     225.0
+    ],
+    [
+     162.0,
+     231.0
+    ],
+    [
+     165.0,
+     231.0
+    ],
+    [
+     166.5,
+     233.5
+    ],
+    [
+     156.5,
+     240.5
+    ],
+    [
+     156.0,
+     244.5
+    ],
+    [
+     146.5,
+     255.5
+    ],
+    [
+     146.0,
+     259.0
+    ],
+    [
+     142.5,
+     261.0
+    ],
+    [
+     144.5,
+     265.0
+    ],
+    [
+     161.0,
+     249.5
+    ],
+    [
+     164.5,
+     249.0
+    ],
+    [
+     166.0,
+     245.0
+    ],
+    [
+     171.0,
+     244.0
+    ],
+    [
+     171.0,
+     234.5
+    ],
+    [
+     173.0,
+     232.5
+    ],
+    [
+     176.5,
+     233.5
+    ],
+    [
+     176.5,
+     236.5
+    ],
+    [
+     180.0,
+     235.0
+    ],
+    [
+     190.5,
+     240.0
+    ],
+    [
+     197.0,
+     235.5
+    ],
+    [
+     200.5,
+     237.0
+    ],
+    [
+     205.0,
+     234.0
+    ],
+    [
+     206.5,
+     239.0
+    ],
+    [
+     210.5,
+     240.5
+    ],
+    [
+     214.5,
+     253.0
+    ],
+    [
+     214.5,
+     247.5
+    ],
+    [
+     216.0,
+     246.5
+    ],
+    [
+     222.0,
+     254.5
+    ],
+    [
+     225.0,
+     255.0
+    ],
+    [
+     234.5,
+     264.5
+    ],
+    [
+     240.5,
+     252.0
+    ],
+    [
+     239.0,
+     235.5
+    ],
+    [
+     235.0,
+     239.0
+    ],
+    [
+     239.5,
+     242.5
+    ],
+    [
+     240.0,
+     249.0
+    ],
+    [
+     235.5,
+     251.0
+    ],
+    [
+     233.5,
+     255.0
+    ],
+    [
+     235.5,
+     259.5
+    ],
+    [
+     233.5,
+     260.5
+    ],
+    [
+     229.5,
+     251.0
+    ],
+    [
+     225.5,
+     250.5
+    ],
+    [
+     223.5,
+     247.5
+    ],
+    [
+     224.5,
+     244.5
+    ],
+    [
+     217.5,
+     242.5
+    ],
+    [
+     214.5,
+     235.0
+    ],
+    [
+     216.0,
+     230.5
+    ],
+    [
+     222.5,
+     231.0
+    ],
+    [
+     224.5,
+     229.5
+    ],
+    [
+     219.5,
+     227.5
+    ],
+    [
+     222.5,
+     221.5
+    ],
+    [
+     228.0,
+     222.0
+    ],
+    [
+     228.0,
+     225.5
+    ],
+    [
+     235.0,
+     232.0
+    ],
+    [
+     242.5,
+     232.0
+    ],
+    [
+     268.0,
+     246.0
+    ],
+    [
+     269.5,
+     242.5
+    ],
+    [
+     264.0,
+     239.5
+    ],
+    [
+     260.5,
+     232.0
+    ],
+    [
+     253.0,
+     232.0
+    ],
+    [
+     248.0,
+     228.0
+    ],
+    [
+     246.5,
+     220.5
+    ],
+    [
+     239.5,
+     218.5
+    ],
+    [
+     235.5,
+     219.5
+    ],
+    [
+     232.0,
+     217.0
+    ],
+    [
+     233.0,
+     212.0
+    ],
+    [
+     238.5,
+     211.0
+    ],
+    [
+     254.0,
+     211.5
+    ],
+    [
+     258.0,
+     216.0
+    ],
+    [
+     261.0,
+     216.0
+    ],
+    [
+     250.5,
+     206.0
+    ],
+    [
+     237.0,
+     204.0
+    ],
+    [
+     223.0,
+     206.5
+    ],
+    [
+     219.0,
+     211.5
+    ],
+    [
+     215.0,
+     212.0
+    ],
+    [
+     213.5,
+     218.5
+    ],
+    [
+     208.5,
+     226.5
+    ],
+    [
+     205.5,
+     226.5
+    ],
+    [
+     201.5,
+     221.5
+    ],
+    [
+     185.0,
+     222.5
+    ],
+    [
+     178.0,
+     221.0
+    ],
+    [
+     172.5,
+     227.5
+    ],
+    [
+     169.0,
+     225.5
+    ],
+    [
+     164.0,
+     212.0
+    ],
+    [
+     152.0,
+     206.0
+    ],
+    [
+     141.5,
+     204.0
+    ],
+    [
+     128.0,
+     206.0
+    ],
+    [
+     124.0,
+     208.5
+    ],
+    [
+     123.5,
+     211.0
+    ],
+    [
+     134.5,
+     207.0
+    ],
+    [
+     141.5,
+     207.5
+    ],
+    [
+     145.0,
+     213.0
+    ],
+    [
+     145.0,
+     218.5
+    ],
+    [
+     136.0,
+     225.5
+    ],
+    [
+     129.5,
+     226.5
+    ],
+    [
+     111.0,
+     242.0
+    ],
+    [
+     111.0,
+     229.5
+    ]
+   ],
+   "centroid": [
+    192.5,
+    228.9
+   ],
+   "bbox": [
+    109.0,
+    204.0,
+    269.5,
+    265.0
+   ],
+   "colour": "a2adc0",
+   "height": 5,
+   "share": 0.0836,
+   "members": [
+    "front-grey-32"
+   ],
+   "elongation": 2.63,
+   "accent": null,
+   "spine": null,
+   "id": "front:fang 1",
+   "view": "front",
+   "other": "side:fang (side) 2",
+   "role": "fang",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "fang 1",
+   "n": 9
+  },
+  {
+   "polygon": [
+    [
+     284.0,
+     205.0
+    ],
+    [
+     277.5,
+     207.0
+    ],
+    [
+     273.5,
+     211.0
+    ],
+    [
+     265.5,
+     213.0
+    ],
+    [
+     269.0,
+     222.5
+    ],
+    [
+     274.0,
+     227.5
+    ],
+    [
+     274.0,
+     231.0
+    ],
+    [
+     271.5,
+     234.0
+    ],
+    [
+     272.0,
+     248.5
+    ],
+    [
+     268.5,
+     253.0
+    ],
+    [
+     273.0,
+     256.5
+    ],
+    [
+     279.0,
+     257.5
+    ],
+    [
+     282.5,
+     263.5
+    ],
+    [
+     287.5,
+     266.5
+    ],
+    [
+     291.5,
+     274.0
+    ],
+    [
+     294.0,
+     269.5
+    ],
+    [
+     293.5,
+     252.5
+    ],
+    [
+     287.0,
+     236.0
+    ],
+    [
+     289.5,
+     233.0
+    ],
+    [
+     294.5,
+     232.0
+    ],
+    [
+     303.5,
+     237.5
+    ],
+    [
+     294.0,
+     213.5
+    ]
+   ],
+   "centroid": [
+    283.6,
+    234.7
+   ],
+   "bbox": [
+    265.5,
+    205.0,
+    303.5,
+    274.0
+   ],
+   "colour": "6d7f9f",
+   "height": 2,
+   "share": 0.0339,
+   "members": [
+    "front-other-22",
+    "front-other-10",
+    "front-other-24"
+   ],
+   "elongation": 1.92,
+   "accent": null,
+   "spine": null,
+   "id": "front:ruff 4",
+   "view": "front",
+   "other": "side:ruff (side) 2",
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 3,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff 4",
+   "n": 24
+  },
+  {
+   "polygon": [
+    [
+     133.0,
+     241.5
+    ],
+    [
+     128.0,
+     242.5
+    ],
+    [
+     122.0,
+     250.5
+    ],
+    [
+     125.0,
+     248.0
+    ],
+    [
+     131.5,
+     249.5
+    ],
+    [
+     136.0,
+     257.5
+    ],
+    [
+     135.0,
+     263.5
+    ],
+    [
+     131.5,
+     267.5
+    ],
+    [
+     128.0,
+     265.0
+    ],
+    [
+     119.0,
+     266.5
+    ],
+    [
+     121.5,
+     276.5
+    ],
+    [
+     127.0,
+     285.0
+    ],
+    [
+     137.5,
+     275.0
+    ],
+    [
+     140.5,
+     266.5
+    ],
+    [
+     135.0,
+     248.0
+    ],
+    [
+     132.0,
+     246.0
+    ],
+    [
+     134.5,
+     244.0
+    ]
+   ],
+   "centroid": [
+    130.3,
+    266.1
+   ],
+   "bbox": [
+    119.0,
+    241.5,
+    140.5,
+    285.0
+   ],
+   "colour": "5d7093",
+   "height": 5,
+   "share": 0.0117,
+   "members": [
+    "front-other-25"
+   ],
+   "elongation": 1.95,
+   "accent": null,
+   "spine": null,
+   "id": "front:ruff 5",
+   "view": "front",
+   "other": "side:ruff (side) 5",
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "single",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff 5",
+   "n": 25
+  },
+  {
+   "polygon": [
+    [
+     169.5,
+     163.5
+    ],
+    [
+     165.5,
+     166.5
+    ],
+    [
+     165.5,
+     169.0
+    ],
+    [
+     168.5,
+     168.0
+    ]
+   ],
+   "centroid": [
+    167.6,
+    166.8
+   ],
+   "bbox": [
+    165.5,
+    163.5,
+    169.5,
+    169.0
+   ],
+   "colour": "42c1d4",
+   "height": 2,
+   "share": 0.0003,
+   "members": [
+    "front-cyan-01"
+   ],
+   "elongation": 2.17,
+   "accent": "eye",
+   "spine": null,
+   "id": "front:eye L 2",
+   "view": "front",
+   "other": null,
+   "role": "eye",
+   "confidence": "high",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "L",
+    "partner": "front:eye R 1"
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "eye L 2",
+   "n": 7
+  },
+  {
+   "polygon": [
+    [
+     210.0,
+     163.5
+    ],
+    [
+     208.5,
+     167.0
+    ],
+    [
+     212.5,
+     169.0
+    ]
+   ],
+   "centroid": [
+    210.4,
+    166.6
+   ],
+   "bbox": [
+    208.5,
+    163.5,
+    212.5,
+    169.0
+   ],
+   "colour": "36b4d8",
+   "height": 2,
+   "share": 0.0005,
+   "members": [
+    "front-cyan-02"
+   ],
+   "elongation": 2.15,
+   "accent": "eye",
+   "spine": null,
+   "id": "front:eye R 1",
+   "view": "front",
+   "other": null,
+   "role": "eye",
+   "confidence": "high",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "R",
+    "partner": "front:eye L 2"
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "eye R 1",
+   "n": 8
+  },
+  {
+   "polygon": [
+    [
+     513.0,
+     233.5
+    ],
+    [
+     502.5,
+     235.5
+    ],
+    [
+     500.5,
+     246.0
+    ],
+    [
+     495.5,
+     250.5
+    ],
+    [
+     486.0,
+     253.5
+    ],
+    [
+     486.5,
+     259.5
+    ],
+    [
+     484.0,
+     262.5
+    ],
+    [
+     486.0,
+     274.5
+    ],
+    [
+     493.0,
+     270.5
+    ],
+    [
+     497.5,
+     270.5
+    ],
+    [
+     509.5,
+     282.5
+    ],
+    [
+     513.5,
+     270.5
+    ],
+    [
+     511.5,
+     256.0
+    ],
+    [
+     517.5,
+     253.0
+    ],
+    [
+     528.5,
+     255.5
+    ],
+    [
+     532.5,
+     258.5
+    ],
+    [
+     530.5,
+     246.0
+    ],
+    [
+     526.5,
+     243.5
+    ],
+    [
+     525.0,
+     238.0
+    ],
+    [
+     517.5,
+     236.5
+    ]
+   ],
+   "centroid": [
+    506.7,
+    255.5
+   ],
+   "bbox": [
+    484.0,
+    233.5,
+    532.5,
+    282.5
+   ],
+   "colour": "798aa9",
+   "height": 3,
+   "share": 0.0153,
+   "members": [
+    "side-other-01",
+    "side-other-22",
+    "side-grey-04"
+   ],
+   "elongation": 1.42,
+   "accent": null,
+   "spine": null,
+   "id": "side:ruff (side) 5",
+   "view": "side",
+   "other": "front:ruff 5",
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 3,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff (side) 5",
+   "n": 33
+  },
+  {
+   "polygon": [
+    [
+     695.5,
+     233.5
+    ],
+    [
+     692.0,
+     239.0
+    ],
+    [
+     683.5,
+     240.0
+    ],
+    [
+     695.0,
+     250.5
+    ],
+    [
+     704.0,
+     266.5
+    ],
+    [
+     703.0,
+     271.5
+    ],
+    [
+     700.0,
+     274.0
+    ],
+    [
+     695.0,
+     273.5
+    ],
+    [
+     676.0,
+     254.5
+    ],
+    [
+     671.0,
+     256.0
+    ],
+    [
+     671.5,
+     269.5
+    ],
+    [
+     668.0,
+     273.0
+    ],
+    [
+     677.0,
+     275.0
+    ],
+    [
+     681.5,
+     279.0
+    ],
+    [
+     679.5,
+     287.5
+    ],
+    [
+     681.0,
+     294.5
+    ],
+    [
+     679.5,
+     296.5
+    ],
+    [
+     691.5,
+     296.5
+    ],
+    [
+     696.5,
+     299.5
+    ],
+    [
+     697.0,
+     304.5
+    ],
+    [
+     694.0,
+     312.5
+    ],
+    [
+     689.0,
+     315.5
+    ],
+    [
+     676.5,
+     312.0
+    ],
+    [
+     673.0,
+     314.5
+    ],
+    [
+     669.0,
+     314.5
+    ],
+    [
+     663.5,
+     310.0
+    ],
+    [
+     662.0,
+     302.0
+    ],
+    [
+     656.0,
+     296.5
+    ],
+    [
+     656.0,
+     291.5
+    ],
+    [
+     649.5,
+     291.0
+    ],
+    [
+     651.5,
+     299.5
+    ],
+    [
+     657.5,
+     311.0
+    ],
+    [
+     668.5,
+     322.0
+    ],
+    [
+     682.5,
+     330.0
+    ],
+    [
+     683.5,
+     336.5
+    ],
+    [
+     693.0,
+     348.5
+    ],
+    [
+     699.5,
+     348.0
+    ],
+    [
+     704.5,
+     352.0
+    ],
+    [
+     704.0,
+     356.5
+    ],
+    [
+     699.5,
+     359.0
+    ],
+    [
+     695.5,
+     365.0
+    ],
+    [
+     688.0,
+     365.0
+    ],
+    [
+     684.0,
+     359.5
+    ],
+    [
+     677.5,
+     360.5
+    ],
+    [
+     671.0,
+     367.5
+    ],
+    [
+     671.0,
+     374.5
+    ],
+    [
+     666.0,
+     380.0
+    ],
+    [
+     666.0,
+     385.5
+    ],
+    [
+     670.0,
+     388.0
+    ],
+    [
+     677.5,
+     387.0
+    ],
+    [
+     680.5,
+     390.0
+    ],
+    [
+     690.5,
+     389.0
+    ],
+    [
+     696.0,
+     385.5
+    ],
+    [
+     702.0,
+     389.0
+    ],
+    [
+     729.5,
+     389.0
+    ],
+    [
+     737.0,
+     383.0
+    ],
+    [
+     746.0,
+     380.5
+    ],
+    [
+     745.5,
+     350.0
+    ],
+    [
+     742.0,
+     344.0
+    ],
+    [
+     736.5,
+     345.0
+    ],
+    [
+     731.5,
+     339.0
+    ],
+    [
+     732.0,
+     327.5
+    ],
+    [
+     723.5,
+     278.0
+    ],
+    [
+     721.0,
+     275.0
+    ],
+    [
+     713.0,
+     273.0
+    ],
+    [
+     710.0,
+     267.0
+    ],
+    [
+     705.0,
+     263.5
+    ],
+    [
+     700.5,
+     254.5
+    ],
+    [
+     701.5,
+     244.5
+    ],
+    [
+     707.0,
+     241.0
+    ],
+    [
+     705.5,
+     238.0
+    ]
+   ],
+   "centroid": [
+    703.7,
+    330.0
+   ],
+   "bbox": [
+    649.5,
+    233.5,
+    746.0,
+    390.0
+   ],
+   "colour": "2e3540",
+   "height": 5,
+   "share": 0.0788,
+   "members": [
+    "side-black-04",
+    "side-black-06",
+    "side-charcoal-08",
+    "side-black-15",
+    "side-black-29",
+    "side-black-30",
+    "side-black-24",
+    "side-black-25",
+    "side-black-27"
+   ],
+   "elongation": 1.88,
+   "accent": null,
+   "spine": null,
+   "id": "side:mane core (side) 2",
+   "view": "side",
+   "other": "front:mane core R 1",
+   "role": "mane core",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 9,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "core mass",
+   "layer": "core",
+   "detail": "plain",
+   "name": "mane core (side) 2",
+   "n": 21
+  },
+  {
+   "polygon": [
+    [
+     648.0,
+     122.0
+    ],
+    [
+     633.0,
+     123.0
+    ],
+    [
+     607.0,
+     131.5
+    ],
+    [
+     600.5,
+     132.0
+    ],
+    [
+     577.5,
+     145.0
+    ],
+    [
+     577.0,
+     146.5
+    ],
+    [
+     597.0,
+     147.5
+    ],
+    [
+     602.0,
+     150.5
+    ],
+    [
+     602.5,
+     154.5
+    ],
+    [
+     598.5,
+     161.0
+    ],
+    [
+     603.5,
+     162.0
+    ],
+    [
+     606.0,
+     168.0
+    ],
+    [
+     597.5,
+     179.0
+    ],
+    [
+     617.0,
+     168.5
+    ],
+    [
+     636.5,
+     153.5
+    ],
+    [
+     626.5,
+     152.0
+    ],
+    [
+     624.0,
+     146.0
+    ]
+   ],
+   "centroid": [
+    614.0,
+    145.5
+   ],
+   "bbox": [
+    577.0,
+    122.0,
+    648.0,
+    179.0
+   ],
+   "colour": "f6e573",
+   "height": 0,
+   "share": 0.0225,
+   "members": [
+    "side-gold-01",
+    "side-gold-06"
+   ],
+   "elongation": 1.85,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      644.9,
+      123.4
+     ],
+     [
+      635.8,
+      126.5
+     ],
+     [
+      626.1,
+      127.8
+     ],
+     [
+      617.0,
+      130.8
+     ],
+     [
+      608.1,
+      134.6
+     ],
+     [
+      598.8,
+      136.9
+     ],
+     [
+      590.2,
+      141.4
+     ],
+     [
+      581.5,
+      145.8
+     ]
+    ],
+    "width": [
+     3.6,
+     8.1,
+     5.9,
+     7.0,
+     8.7,
+     7.9,
+     5.8,
+     5.9
+    ]
+   },
+   "id": "side:crown (side) 1",
+   "view": "side",
+   "other": null,
+   "role": "crown",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "crown (side) 1",
+   "n": 6
+  },
+  {
+   "polygon": [
+    [
+     702.5,
+     153.5
+    ],
+    [
+     691.0,
+     154.0
+    ],
+    [
+     684.5,
+     157.5
+    ],
+    [
+     669.0,
+     160.5
+    ],
+    [
+     643.5,
+     173.0
+    ],
+    [
+     660.5,
+     173.0
+    ],
+    [
+     665.5,
+     176.0
+    ],
+    [
+     664.5,
+     182.0
+    ],
+    [
+     667.5,
+     185.0
+    ],
+    [
+     667.5,
+     188.5
+    ],
+    [
+     658.5,
+     200.0
+    ],
+    [
+     689.0,
+     181.5
+    ],
+    [
+     683.5,
+     178.0
+    ],
+    [
+     683.0,
+     173.5
+    ]
+   ],
+   "centroid": [
+    674.7,
+    171.9
+   ],
+   "bbox": [
+    643.5,
+    153.5,
+    702.5,
+    200.0
+   ],
+   "colour": "f6e577",
+   "height": 0,
+   "share": 0.0135,
+   "members": [
+    "side-gold-02",
+    "side-gold-08"
+   ],
+   "elongation": 1.98,
+   "accent": null,
+   "spine": null,
+   "id": "side:crown (side) 2",
+   "view": "side",
+   "other": null,
+   "role": "crown",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "crown (side) 2",
+   "n": 7
+  },
+  {
+   "polygon": [
+    [
+     898.5,
+     152.0
+    ],
+    [
+     884.0,
+     159.5
+    ],
+    [
+     879.0,
+     159.5
+    ],
+    [
+     873.0,
+     156.5
+    ],
+    [
+     865.5,
+     160.5
+    ],
+    [
+     852.0,
+     161.5
+    ],
+    [
+     841.5,
+     167.0
+    ],
+    [
+     835.0,
+     162.5
+    ],
+    [
+     825.0,
+     169.5
+    ],
+    [
+     814.0,
+     183.0
+    ],
+    [
+     830.5,
+     186.0
+    ],
+    [
+     835.0,
+     190.0
+    ],
+    [
+     835.0,
+     193.0
+    ],
+    [
+     830.5,
+     200.0
+    ],
+    [
+     836.5,
+     201.5
+    ],
+    [
+     839.0,
+     204.5
+    ],
+    [
+     839.0,
+     208.5
+    ],
+    [
+     828.5,
+     225.0
+    ],
+    [
+     885.5,
+     189.5
+    ],
+    [
+     872.5,
+     188.0
+    ],
+    [
+     869.5,
+     185.5
+    ],
+    [
+     869.0,
+     181.5
+    ]
+   ],
+   "centroid": [
+    852.4,
+    183.3
+   ],
+   "bbox": [
+    814.0,
+    152.0,
+    898.5,
+    225.0
+   ],
+   "colour": "f6e36d",
+   "height": 1,
+   "share": 0.0357,
+   "members": [
+    "side-gold-03",
+    "side-gold-07"
+   ],
+   "elongation": 1.98,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      873.3,
+      159.3
+     ],
+     [
+      865.1,
+      161.6
+     ],
+     [
+      856.9,
+      164.2
+     ],
+     [
+      848.9,
+      167.1
+     ],
+     [
+      839.9,
+      167.4
+     ],
+     [
+      831.6,
+      169.5
+     ],
+     [
+      824.5,
+      174.9
+     ],
+     [
+      817.4,
+      180.6
+     ]
+    ],
+    "width": [
+     5.9,
+     3.4,
+     7.6,
+     7.7,
+     12.0,
+     10.4,
+     11.1,
+     5.6
+    ]
+   },
+   "id": "side:crown (side) 3",
+   "view": "side",
+   "other": null,
+   "role": "crown",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "crown (side) 3",
+   "n": 8
+  },
+  {
+   "polygon": [
+    [
+     555.0,
+     233.5
+    ],
+    [
+     546.0,
+     233.0
+    ],
+    [
+     531.0,
+     235.5
+    ],
+    [
+     531.5,
+     241.5
+    ],
+    [
+     539.0,
+     250.0
+    ],
+    [
+     535.5,
+     256.0
+    ],
+    [
+     537.5,
+     263.0
+    ],
+    [
+     538.0,
+     258.5
+    ],
+    [
+     543.0,
+     257.0
+    ],
+    [
+     545.5,
+     246.5
+    ],
+    [
+     547.5,
+     246.5
+    ],
+    [
+     550.0,
+     251.0
+    ],
+    [
+     558.0,
+     254.0
+    ],
+    [
+     558.5,
+     252.0
+    ],
+    [
+     548.5,
+     243.5
+    ],
+    [
+     550.0,
+     240.5
+    ],
+    [
+     548.5,
+     237.0
+    ],
+    [
+     554.5,
+     235.5
+    ]
+   ],
+   "centroid": [
+    542.9,
+    244.0
+   ],
+   "bbox": [
+    531.0,
+    233.0,
+    558.5,
+    263.0
+   ],
+   "colour": "394867",
+   "height": 3,
+   "share": 0.0056,
+   "members": [
+    "side-other-03"
+   ],
+   "elongation": 1.15,
+   "accent": null,
+   "spine": null,
+   "id": "side:ruff (side) 4",
+   "view": "side",
+   "other": null,
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff (side) 4",
+   "n": 32
+  },
+  {
+   "polygon": [
+    [
+     797.5,
+     245.5
+    ],
+    [
+     807.0,
+     249.5
+    ],
+    [
+     810.0,
+     245.0
+    ],
+    [
+     818.5,
+     243.0
+    ],
+    [
+     820.0,
+     240.0
+    ],
+    [
+     816.0,
+     236.5
+    ],
+    [
+     806.0,
+     235.5
+    ],
+    [
+     798.0,
+     243.0
+    ]
+   ],
+   "centroid": [
+    808.5,
+    241.8
+   ],
+   "bbox": [
+    797.5,
+    235.5,
+    820.0,
+    249.5
+   ],
+   "colour": "394867",
+   "height": 4,
+   "share": 0.0029,
+   "members": [
+    "side-other-04"
+   ],
+   "elongation": 1.76,
+   "accent": null,
+   "spine": null,
+   "id": "side:ruff (side) 3",
+   "view": "side",
+   "other": null,
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff (side) 3",
+   "n": 31
+  },
+  {
+   "polygon": [
+    [
+     735.5,
+     241.5
+    ],
+    [
+     736.0,
+     245.0
+    ],
+    [
+     739.5,
+     246.5
+    ],
+    [
+     746.5,
+     255.0
+    ],
+    [
+     755.0,
+     255.5
+    ],
+    [
+     758.5,
+     258.5
+    ],
+    [
+     766.0,
+     260.5
+    ],
+    [
+     771.0,
+     259.5
+    ],
+    [
+     769.5,
+     255.0
+    ],
+    [
+     759.0,
+     253.0
+    ],
+    [
+     755.5,
+     247.0
+    ],
+    [
+     743.0,
+     245.0
+    ],
+    [
+     740.0,
+     241.5
+    ]
+   ],
+   "centroid": [
+    753.2,
+    251.7
+   ],
+   "bbox": [
+    735.5,
+    241.5,
+    771.0,
+    260.5
+   ],
+   "colour": "394867",
+   "height": 4,
+   "share": 0.004,
+   "members": [
+    "side-other-05"
+   ],
+   "elongation": 3.74,
+   "accent": null,
+   "spine": null,
+   "id": "side:head (side) 3",
+   "view": "side",
+   "other": null,
+   "role": "head",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "head (side) 3",
+   "n": 17
+  },
+  {
+   "polygon": [
+    [
+     797.5,
+     187.5
+    ],
+    [
+     785.5,
+     197.0
+    ],
+    [
+     775.0,
+     209.0
+    ],
+    [
+     767.5,
+     209.5
+    ],
+    [
+     756.5,
+     216.5
+    ],
+    [
+     749.5,
+     215.5
+    ],
+    [
+     743.0,
+     223.5
+    ],
+    [
+     737.5,
+     223.5
+    ],
+    [
+     731.5,
+     219.5
+    ],
+    [
+     721.5,
+     218.5
+    ],
+    [
+     728.5,
+     227.5
+    ],
+    [
+     733.5,
+     229.0
+    ],
+    [
+     739.5,
+     234.5
+    ],
+    [
+     753.0,
+     237.5
+    ],
+    [
+     759.5,
+     234.5
+    ],
+    [
+     770.0,
+     235.0
+    ],
+    [
+     772.0,
+     233.5
+    ],
+    [
+     770.5,
+     231.5
+    ],
+    [
+     771.0,
+     225.0
+    ],
+    [
+     774.0,
+     221.5
+    ],
+    [
+     780.0,
+     221.0
+    ],
+    [
+     783.0,
+     224.0
+    ],
+    [
+     788.5,
+     224.0
+    ],
+    [
+     793.0,
+     221.5
+    ],
+    [
+     791.0,
+     215.0
+    ],
+    [
+     795.0,
+     211.0
+    ],
+    [
+     796.0,
+     203.5
+    ],
+    [
+     799.0,
+     200.0
+    ]
+   ],
+   "centroid": [
+    766.4,
+    218.3
+   ],
+   "bbox": [
+    721.5,
+    187.5,
+    799.0,
+    237.5
+   ],
+   "colour": "a2b3c5",
+   "height": 2,
+   "share": 0.0178,
+   "members": [
+    "side-cream-03",
+    "side-cream-09",
+    "side-grey-13"
+   ],
+   "elongation": 2.44,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      769.7,
+      230.6
+     ],
+     [
+      762.9,
+      230.4
+     ],
+     [
+      755.7,
+      231.8
+     ],
+     [
+      749.0,
+      231.0
+     ],
+     [
+      742.5,
+      229.5
+     ],
+     [
+      736.1,
+      227.2
+     ],
+     [
+      729.9,
+      224.1
+     ],
+     [
+      723.6,
+      221.0
+     ]
+    ],
+    "width": [
+     9.1,
+     9.7,
+     12.6,
+     11.0,
+     11.2,
+     12.8,
+     9.0,
+     5.0
+    ]
+   },
+   "id": "side:cheek tuft (side) 3",
+   "view": "side",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 3,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft (side) 3",
+   "n": 4
+  },
+  {
+   "polygon": [
+    [
+     641.5,
+     218.0
+    ],
+    [
+     643.0,
+     220.5
+    ],
+    [
+     649.5,
+     221.0
+    ],
+    [
+     663.5,
+     219.0
+    ],
+    [
+     666.5,
+     215.5
+    ],
+    [
+     675.5,
+     213.0
+    ],
+    [
+     682.0,
+     213.5
+    ],
+    [
+     691.5,
+     220.0
+    ],
+    [
+     692.0,
+     224.0
+    ],
+    [
+     688.5,
+     228.0
+    ],
+    [
+     674.0,
+     231.5
+    ],
+    [
+     674.0,
+     233.5
+    ],
+    [
+     689.5,
+     235.5
+    ],
+    [
+     696.0,
+     231.0
+    ],
+    [
+     712.5,
+     238.0
+    ],
+    [
+     716.5,
+     242.0
+    ],
+    [
+     726.5,
+     240.5
+    ],
+    [
+     726.5,
+     238.0
+    ],
+    [
+     722.5,
+     235.0
+    ],
+    [
+     715.5,
+     233.5
+    ],
+    [
+     712.5,
+     231.0
+    ],
+    [
+     711.5,
+     225.0
+    ],
+    [
+     714.5,
+     221.0
+    ],
+    [
+     700.5,
+     211.5
+    ],
+    [
+     651.0,
+     212.0
+    ],
+    [
+     647.5,
+     216.0
+    ]
+   ],
+   "centroid": [
+    690.6,
+    223.7
+   ],
+   "bbox": [
+    641.5,
+    211.5,
+    726.5,
+    242.0
+   ],
+   "colour": "aab9c9",
+   "height": 2,
+   "share": 0.0137,
+   "members": [
+    "side-cream-07",
+    "side-cream-08"
+   ],
+   "elongation": 3.28,
+   "accent": null,
+   "spine": null,
+   "id": "side:fang (side) 1",
+   "view": "side",
+   "other": null,
+   "role": "fang",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "fang (side) 1",
+   "n": 13
+  },
+  {
+   "polygon": [
+    [
+     639.0,
+     226.0
+    ],
+    [
+     627.5,
+     221.5
+    ],
+    [
+     621.0,
+     225.5
+    ],
+    [
+     607.0,
+     225.0
+    ],
+    [
+     603.0,
+     227.0
+    ],
+    [
+     598.0,
+     244.5
+    ],
+    [
+     591.5,
+     250.5
+    ],
+    [
+     586.0,
+     251.5
+    ],
+    [
+     586.0,
+     253.5
+    ],
+    [
+     606.0,
+     254.0
+    ],
+    [
+     617.5,
+     248.0
+    ],
+    [
+     617.5,
+     239.0
+    ],
+    [
+     620.5,
+     236.0
+    ],
+    [
+     626.0,
+     234.5
+    ],
+    [
+     631.0,
+     229.0
+    ]
+   ],
+   "centroid": [
+    611.4,
+    237.8
+   ],
+   "bbox": [
+    586.0,
+    221.5,
+    639.0,
+    254.0
+   ],
+   "colour": "99a9bf",
+   "height": 2,
+   "share": 0.0103,
+   "members": [
+    "side-cream-10",
+    "side-grey-02"
+   ],
+   "elongation": 2.26,
+   "accent": null,
+   "spine": null,
+   "id": "side:teeth (side) 1",
+   "view": "side",
+   "other": null,
+   "role": "teeth",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "teeth (side) 1",
+   "n": 35
+  },
+  {
+   "polygon": [
+    [
+     864.5,
+     204.5
+    ],
+    [
+     860.0,
+     205.5
+    ],
+    [
+     837.0,
+     222.0
+    ],
+    [
+     828.5,
+     226.0
+    ],
+    [
+     826.0,
+     229.5
+    ],
+    [
+     832.0,
+     229.5
+    ],
+    [
+     840.0,
+     223.5
+    ],
+    [
+     848.5,
+     220.5
+    ],
+    [
+     853.5,
+     214.0
+    ],
+    [
+     862.0,
+     211.5
+    ]
+   ],
+   "centroid": [
+    846.9,
+    217.3
+   ],
+   "bbox": [
+    826.0,
+    204.5,
+    864.5,
+    229.5
+   ],
+   "colour": "c3962e",
+   "height": 3,
+   "share": 0.0032,
+   "members": [
+    "side-gold-05"
+   ],
+   "elongation": 7.29,
+   "accent": null,
+   "spine": null,
+   "id": "side:crown (side) 4",
+   "view": "side",
+   "other": null,
+   "role": "crown",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "crown (side) 4",
+   "n": 9
+  },
+  {
+   "polygon": [
+    [
+     560.5,
+     274.0
+    ],
+    [
+     558.5,
+     271.5
+    ],
+    [
+     543.0,
+     271.0
+    ],
+    [
+     539.0,
+     275.0
+    ],
+    [
+     535.0,
+     272.5
+    ],
+    [
+     524.0,
+     272.5
+    ],
+    [
+     522.5,
+     277.5
+    ],
+    [
+     514.5,
+     282.5
+    ],
+    [
+     515.0,
+     290.0
+    ],
+    [
+     504.0,
+     302.5
+    ],
+    [
+     502.0,
+     309.0
+    ],
+    [
+     505.5,
+     308.0
+    ],
+    [
+     510.5,
+     300.0
+    ],
+    [
+     542.5,
+     282.5
+    ],
+    [
+     544.5,
+     284.5
+    ],
+    [
+     543.5,
+     292.0
+    ],
+    [
+     538.5,
+     297.5
+    ],
+    [
+     534.0,
+     310.0
+    ],
+    [
+     536.0,
+     312.0
+    ],
+    [
+     543.0,
+     311.0
+    ],
+    [
+     546.5,
+     305.0
+    ],
+    [
+     551.5,
+     303.5
+    ],
+    [
+     551.0,
+     296.0
+    ],
+    [
+     556.0,
+     291.0
+    ]
+   ],
+   "centroid": [
+    536.6,
+    287.7
+   ],
+   "bbox": [
+    502.0,
+    271.0,
+    560.5,
+    312.0
+   ],
+   "colour": "4f596c",
+   "height": 7,
+   "share": 0.0161,
+   "members": [
+    "side-charcoal-04"
+   ],
+   "elongation": 1.3,
+   "accent": null,
+   "spine": null,
+   "id": "side:mane layer (side) 5",
+   "view": "side",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer (side) 5",
+   "n": 26
+  },
+  {
+   "polygon": [
+    [
+     619.0,
+     244.5
+    ],
+    [
+     617.5,
+     251.0
+    ],
+    [
+     611.5,
+     257.0
+    ],
+    [
+     617.5,
+     260.5
+    ],
+    [
+     620.5,
+     260.0
+    ],
+    [
+     625.0,
+     253.5
+    ],
+    [
+     634.0,
+     250.0
+    ],
+    [
+     638.0,
+     246.0
+    ],
+    [
+     647.5,
+     245.5
+    ],
+    [
+     650.5,
+     248.0
+    ],
+    [
+     651.0,
+     252.0
+    ],
+    [
+     648.0,
+     261.0
+    ],
+    [
+     647.5,
+     278.5
+    ],
+    [
+     637.5,
+     283.0
+    ],
+    [
+     633.5,
+     287.0
+    ],
+    [
+     619.5,
+     288.0
+    ],
+    [
+     616.0,
+     291.5
+    ],
+    [
+     616.0,
+     294.0
+    ],
+    [
+     624.5,
+     294.5
+    ],
+    [
+     651.5,
+     290.0
+    ],
+    [
+     656.0,
+     293.0
+    ],
+    [
+     656.5,
+     297.5
+    ],
+    [
+     662.5,
+     302.5
+    ],
+    [
+     664.5,
+     311.0
+    ],
+    [
+     672.5,
+     315.0
+    ],
+    [
+     676.5,
+     313.0
+    ],
+    [
+     694.0,
+     314.0
+    ],
+    [
+     695.5,
+     303.0
+    ],
+    [
+     698.5,
+     297.5
+    ],
+    [
+     698.0,
+     293.5
+    ],
+    [
+     701.5,
+     287.5
+    ],
+    [
+     690.5,
+     282.5
+    ],
+    [
+     687.5,
+     273.5
+    ],
+    [
+     676.0,
+     260.0
+    ],
+    [
+     672.5,
+     244.5
+    ],
+    [
+     668.0,
+     239.5
+    ],
+    [
+     662.0,
+     238.5
+    ],
+    [
+     659.0,
+     236.0
+    ],
+    [
+     658.5,
+     232.0
+    ],
+    [
+     661.0,
+     227.5
+    ],
+    [
+     656.5,
+     227.0
+    ],
+    [
+     649.5,
+     231.5
+    ],
+    [
+     644.0,
+     230.0
+    ],
+    [
+     639.0,
+     233.5
+    ],
+    [
+     636.0,
+     238.5
+    ],
+    [
+     630.0,
+     238.5
+    ]
+   ],
+   "centroid": [
+    661.0,
+    273.4
+   ],
+   "bbox": [
+    611.5,
+    227.0,
+    701.5,
+    315.0
+   ],
+   "colour": "566278",
+   "height": 5,
+   "share": 0.0412,
+   "members": [
+    "side-charcoal-05",
+    "side-other-08",
+    "side-charcoal-01",
+    "side-charcoal-03",
+    "side-charcoal-02",
+    "side-other-07",
+    "side-grey-17"
+   ],
+   "elongation": 1.34,
+   "accent": null,
+   "spine": null,
+   "id": "side:head (side) 4",
+   "view": "side",
+   "other": "front:head 1",
+   "role": "head",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 7,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "head (side) 4",
+   "n": 18
+  },
+  {
+   "polygon": [
+    [
+     539.5,
+     286.5
+    ],
+    [
+     509.5,
+     304.0
+    ],
+    [
+     501.0,
+     320.0
+    ],
+    [
+     497.0,
+     323.5
+    ],
+    [
+     496.0,
+     329.5
+    ],
+    [
+     508.5,
+     323.5
+    ],
+    [
+     512.5,
+     324.5
+    ],
+    [
+     515.0,
+     327.5
+    ],
+    [
+     514.0,
+     337.0
+    ],
+    [
+     507.5,
+     346.5
+    ],
+    [
+     537.5,
+     318.0
+    ],
+    [
+     528.5,
+     316.5
+    ],
+    [
+     526.0,
+     310.5
+    ]
+   ],
+   "centroid": [
+    519.0,
+    315.0
+   ],
+   "bbox": [
+    496.0,
+    286.5,
+    539.5,
+    346.5
+   ],
+   "colour": "f2de6d",
+   "height": 4,
+   "share": 0.0138,
+   "members": [
+    "side-gold-10",
+    "side-gold-13"
+   ],
+   "elongation": 2.19,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      534.4,
+      290.2
+     ],
+     [
+      528.5,
+      294.7
+     ],
+     [
+      521.8,
+      298.4
+     ],
+     [
+      515.4,
+      302.5
+     ],
+     [
+      510.3,
+      307.8
+     ],
+     [
+      506.4,
+      314.1
+     ],
+     [
+      503.2,
+      321.2
+     ],
+     [
+      498.6,
+      327.0
+     ]
+    ],
+    "width": [
+     2.8,
+     5.7,
+     3.6,
+     5.3,
+     5.9,
+     5.8,
+     7.8,
+     6.3
+    ]
+   },
+   "id": "side:crown (side) 5",
+   "view": "side",
+   "other": null,
+   "role": "crown",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "crown (side) 5",
+   "n": 10
+  },
+  {
+   "polygon": [
+    [
+     704.0,
+     292.0
+    ],
+    [
+     698.5,
+     308.5
+    ],
+    [
+     696.0,
+     328.0
+    ],
+    [
+     698.0,
+     329.0
+    ],
+    [
+     705.5,
+     325.5
+    ],
+    [
+     712.0,
+     325.0
+    ],
+    [
+     716.5,
+     342.0
+    ],
+    [
+     718.5,
+     345.5
+    ],
+    [
+     721.0,
+     346.0
+    ],
+    [
+     727.0,
+     329.5
+    ],
+    [
+     725.0,
+     312.5
+    ],
+    [
+     721.5,
+     312.0
+    ],
+    [
+     716.0,
+     316.5
+    ],
+    [
+     711.0,
+     317.5
+    ],
+    [
+     708.5,
+     314.5
+    ],
+    [
+     708.5,
+     307.5
+    ]
+   ],
+   "centroid": [
+    712.0,
+    321.4
+   ],
+   "bbox": [
+    696.0,
+    292.0,
+    727.0,
+    346.0
+   ],
+   "colour": "f8e263",
+   "height": 3,
+   "share": 0.0105,
+   "members": [
+    "side-gold-11"
+   ],
+   "elongation": 1.4,
+   "accent": null,
+   "spine": null,
+   "id": "side:armour (side) 1",
+   "view": "side",
+   "other": "front:armour R 2",
+   "role": "armour",
+   "confidence": "medium",
+   "zone": "armour",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "skip",
+   "name": "armour (side) 1",
+   "n": 1
+  },
+  {
+   "polygon": [
+    [
+     628.0,
+     220.0
+    ],
+    [
+     634.5,
+     223.5
+    ],
+    [
+     639.5,
+     231.0
+    ],
+    [
+     648.0,
+     226.0
+    ],
+    [
+     660.0,
+     225.5
+    ],
+    [
+     662.5,
+     231.5
+    ],
+    [
+     658.5,
+     237.0
+    ],
+    [
+     666.5,
+     239.0
+    ],
+    [
+     678.0,
+     256.5
+    ],
+    [
+     699.5,
+     277.0
+    ],
+    [
+     702.5,
+     269.0
+    ],
+    [
+     707.5,
+     266.0
+    ],
+    [
+     724.0,
+     272.0
+    ],
+    [
+     730.0,
+     277.0
+    ],
+    [
+     733.0,
+     270.0
+    ],
+    [
+     732.0,
+     263.0
+    ],
+    [
+     729.5,
+     262.0
+    ],
+    [
+     721.5,
+     264.5
+    ],
+    [
+     716.5,
+     263.0
+    ],
+    [
+     708.5,
+     255.0
+    ],
+    [
+     711.0,
+     249.0
+    ],
+    [
+     720.5,
+     246.5
+    ],
+    [
+     730.0,
+     248.5
+    ],
+    [
+     730.5,
+     244.0
+    ],
+    [
+     736.0,
+     240.5
+    ],
+    [
+     742.5,
+     241.0
+    ],
+    [
+     753.5,
+     245.5
+    ],
+    [
+     757.0,
+     242.0
+    ],
+    [
+     766.5,
+     241.0
+    ],
+    [
+     768.0,
+     237.0
+    ],
+    [
+     767.0,
+     235.5
+    ],
+    [
+     761.0,
+     235.5
+    ],
+    [
+     755.0,
+     239.0
+    ],
+    [
+     749.0,
+     236.5
+    ],
+    [
+     743.5,
+     237.0
+    ],
+    [
+     728.5,
+     228.0
+    ],
+    [
+     720.0,
+     218.5
+    ],
+    [
+     716.5,
+     218.5
+    ],
+    [
+     712.5,
+     224.0
+    ],
+    [
+     711.5,
+     232.5
+    ],
+    [
+     708.5,
+     235.0
+    ],
+    [
+     704.5,
+     235.0
+    ],
+    [
+     691.0,
+     228.0
+    ],
+    [
+     691.5,
+     218.0
+    ],
+    [
+     680.5,
+     213.5
+    ],
+    [
+     667.5,
+     214.5
+    ],
+    [
+     660.0,
+     220.0
+    ],
+    [
+     644.5,
+     221.0
+    ],
+    [
+     635.0,
+     217.0
+    ],
+    [
+     630.0,
+     217.0
+    ]
+   ],
+   "centroid": [
+    696.9,
+    240.9
+   ],
+   "bbox": [
+    628.0,
+    213.5,
+    768.0,
+    277.0
+   ],
+   "colour": "7d90ac",
+   "height": 4,
+   "share": 0.0373,
+   "members": [
+    "side-grey-01",
+    "side-grey-05",
+    "side-other-02",
+    "side-other-15",
+    "side-other-16",
+    "side-other-19",
+    "side-other-21"
+   ],
+   "elongation": 2.22,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      688.1,
+      217.5
+     ],
+     [
+      680.0,
+      217.4
+     ],
+     [
+      672.0,
+      217.4
+     ],
+     [
+      664.2,
+      219.4
+     ],
+     [
+      656.6,
+      222.6
+     ],
+     [
+      648.8,
+      224.3
+     ],
+     [
+      640.7,
+      224.0
+     ],
+     [
+      632.3,
+      221.0
+     ]
+    ],
+    "width": [
+     7.1,
+     7.9,
+     6.9,
+     9.0,
+     5.9,
+     7.9,
+     14.2,
+     7.6
+    ]
+   },
+   "id": "side:head (side) 1",
+   "view": "side",
+   "other": null,
+   "role": "head",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 7,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "head (side) 1",
+   "n": 15
+  },
+  {
+   "polygon": [
+    [
+     832.5,
+     190.0
+    ],
+    [
+     820.0,
+     189.5
+    ],
+    [
+     797.5,
+     201.0
+    ],
+    [
+     796.0,
+     209.0
+    ],
+    [
+     790.0,
+     215.0
+    ],
+    [
+     791.0,
+     220.0
+    ],
+    [
+     788.5,
+     223.0
+    ],
+    [
+     780.5,
+     223.5
+    ],
+    [
+     772.5,
+     227.5
+    ],
+    [
+     773.0,
+     233.0
+    ],
+    [
+     765.5,
+     240.5
+    ],
+    [
+     755.5,
+     242.0
+    ],
+    [
+     758.5,
+     245.5
+    ],
+    [
+     763.5,
+     246.5
+    ],
+    [
+     768.0,
+     250.5
+    ],
+    [
+     771.0,
+     249.5
+    ],
+    [
+     774.5,
+     244.5
+    ],
+    [
+     786.0,
+     244.5
+    ],
+    [
+     786.5,
+     240.5
+    ],
+    [
+     790.5,
+     237.5
+    ],
+    [
+     798.5,
+     236.5
+    ],
+    [
+     803.5,
+     239.0
+    ],
+    [
+     808.0,
+     235.0
+    ],
+    [
+     814.5,
+     234.0
+    ],
+    [
+     819.5,
+     230.0
+    ],
+    [
+     822.0,
+     223.5
+    ],
+    [
+     835.0,
+     207.5
+    ],
+    [
+     834.5,
+     205.0
+    ],
+    [
+     828.5,
+     201.0
+    ],
+    [
+     828.5,
+     197.0
+    ]
+   ],
+   "centroid": [
+    802.5,
+    219.5
+   ],
+   "bbox": [
+    755.5,
+    189.5,
+    835.0,
+    250.5
+   ],
+   "colour": "8293ad",
+   "height": 4,
+   "share": 0.028,
+   "members": [
+    "side-grey-03",
+    "side-other-12"
+   ],
+   "elongation": 2.54,
+   "accent": null,
+   "spine": null,
+   "id": "side:ruff (side) 2",
+   "view": "side",
+   "other": "front:ruff 4",
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 2,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff (side) 2",
+   "n": 30
+  },
+  {
+   "polygon": [
+    [
+     466.5,
+     91.0
+    ],
+    [
+     463.0,
+     101.0
+    ],
+    [
+     453.5,
+     104.5
+    ],
+    [
+     440.0,
+     114.5
+    ],
+    [
+     426.5,
+     136.5
+    ],
+    [
+     422.0,
+     136.5
+    ],
+    [
+     417.0,
+     142.5
+    ],
+    [
+     415.5,
+     157.5
+    ],
+    [
+     420.0,
+     166.0
+    ],
+    [
+     431.5,
+     166.5
+    ],
+    [
+     435.0,
+     171.5
+    ],
+    [
+     434.5,
+     161.5
+    ],
+    [
+     441.5,
+     159.0
+    ],
+    [
+     441.5,
+     155.5
+    ],
+    [
+     448.5,
+     151.5
+    ],
+    [
+     452.0,
+     155.0
+    ],
+    [
+     449.5,
+     165.0
+    ],
+    [
+     454.5,
+     160.0
+    ],
+    [
+     458.5,
+     149.0
+    ],
+    [
+     445.0,
+     151.0
+    ],
+    [
+     423.0,
+     165.0
+    ],
+    [
+     416.5,
+     155.5
+    ],
+    [
+     416.5,
+     149.5
+    ],
+    [
+     421.0,
+     141.5
+    ],
+    [
+     430.0,
+     137.0
+    ],
+    [
+     430.5,
+     130.0
+    ],
+    [
+     437.0,
+     119.5
+    ],
+    [
+     454.5,
+     106.5
+    ],
+    [
+     472.5,
+     102.0
+    ],
+    [
+     473.0,
+     98.5
+    ],
+    [
+     464.5,
+     100.0
+    ]
+   ],
+   "centroid": [
+    441.1,
+    140.1
+   ],
+   "bbox": [
+    415.5,
+    91.0,
+    473.0,
+    171.5
+   ],
+   "colour": "020c0e",
+   "height": 6,
+   "share": 0.0072,
+   "members": [
+    "side-black-07"
+   ],
+   "elongation": 2.18,
+   "accent": null,
+   "spine": null,
+   "id": "side:mane layer (side) 2",
+   "view": "side",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer (side) 2",
+   "n": 23
+  },
+  {
+   "polygon": [
+    [
+     728.5,
+     206.0
+    ],
+    [
+     724.5,
+     205.5
+    ],
+    [
+     719.0,
+     208.0
+    ],
+    [
+     715.5,
+     207.0
+    ],
+    [
+     713.0,
+     204.0
+    ],
+    [
+     715.0,
+     198.0
+    ],
+    [
+     713.0,
+     195.5
+    ],
+    [
+     690.5,
+     198.0
+    ],
+    [
+     685.5,
+     195.0
+    ],
+    [
+     685.5,
+     190.5
+    ],
+    [
+     680.0,
+     190.0
+    ],
+    [
+     674.5,
+     193.0
+    ],
+    [
+     671.0,
+     192.0
+    ],
+    [
+     668.5,
+     186.5
+    ],
+    [
+     663.5,
+     182.5
+    ],
+    [
+     666.0,
+     174.5
+    ],
+    [
+     641.0,
+     174.5
+    ],
+    [
+     650.5,
+     175.5
+    ],
+    [
+     654.0,
+     178.5
+    ],
+    [
+     653.0,
+     184.5
+    ],
+    [
+     659.5,
+     188.0
+    ],
+    [
+     659.5,
+     194.0
+    ],
+    [
+     632.5,
+     213.5
+    ],
+    [
+     606.5,
+     216.0
+    ],
+    [
+     603.0,
+     212.5
+    ],
+    [
+     603.0,
+     206.5
+    ],
+    [
+     609.5,
+     202.0
+    ],
+    [
+     606.5,
+     196.5
+    ],
+    [
+     607.0,
+     192.0
+    ],
+    [
+     638.5,
+     158.0
+    ],
+    [
+     628.0,
+     161.5
+    ],
+    [
+     623.0,
+     167.5
+    ],
+    [
+     608.0,
+     178.0
+    ],
+    [
+     602.5,
+     174.0
+    ],
+    [
+     602.5,
+     171.0
+    ],
+    [
+     607.0,
+     164.0
+    ],
+    [
+     601.5,
+     162.5
+    ],
+    [
+     599.0,
+     159.5
+    ],
+    [
+     603.0,
+     149.0
+    ],
+    [
+     573.0,
+     148.0
+    ],
+    [
+     582.0,
+     156.5
+    ],
+    [
+     582.0,
+     160.5
+    ],
+    [
+     577.5,
+     165.5
+    ],
+    [
+     538.0,
+     167.0
+    ],
+    [
+     535.5,
+     161.0
+    ],
+    [
+     538.0,
+     158.0
+    ],
+    [
+     538.5,
+     153.0
+    ],
+    [
+     541.5,
+     150.5
+    ],
+    [
+     552.5,
+     149.5
+    ],
+    [
+     566.0,
+     143.5
+    ],
+    [
+     559.5,
+     142.0
+    ],
+    [
+     533.0,
+     149.0
+    ],
+    [
+     529.5,
+     154.5
+    ],
+    [
+     520.5,
+     156.5
+    ],
+    [
+     504.5,
+     167.5
+    ],
+    [
+     495.5,
+     169.0
+    ],
+    [
+     490.5,
+     166.0
+    ],
+    [
+     487.5,
+     170.5
+    ],
+    [
+     480.0,
+     172.0
+    ],
+    [
+     489.5,
+     173.0
+    ],
+    [
+     502.0,
+     183.0
+    ],
+    [
+     508.0,
+     189.5
+    ],
+    [
+     510.0,
+     194.5
+    ],
+    [
+     509.5,
+     199.5
+    ],
+    [
+     504.5,
+     202.5
+    ],
+    [
+     485.0,
+     203.0
+    ],
+    [
+     472.0,
+     192.5
+    ],
+    [
+     473.5,
+     198.5
+    ],
+    [
+     471.0,
+     201.5
+    ],
+    [
+     459.0,
+     202.0
+    ],
+    [
+     450.0,
+     211.5
+    ],
+    [
+     433.5,
+     213.0
+    ],
+    [
+     424.0,
+     217.0
+    ],
+    [
+     415.5,
+     215.5
+    ],
+    [
+     412.5,
+     228.5
+    ],
+    [
+     420.0,
+     218.0
+    ],
+    [
+     427.0,
+     217.0
+    ],
+    [
+     432.5,
+     221.0
+    ],
+    [
+     423.0,
+     244.0
+    ],
+    [
+     430.0,
+     230.5
+    ],
+    [
+     444.0,
+     214.5
+    ],
+    [
+     454.0,
+     214.5
+    ],
+    [
+     455.0,
+     209.5
+    ],
+    [
+     459.0,
+     205.5
+    ],
+    [
+     478.0,
+     205.5
+    ],
+    [
+     489.5,
+     216.5
+    ],
+    [
+     495.5,
+     231.5
+    ],
+    [
+     496.0,
+     238.0
+    ],
+    [
+     492.5,
+     241.5
+    ],
+    [
+     488.0,
+     241.5
+    ],
+    [
+     474.0,
+     235.0
+    ],
+    [
+     465.5,
+     226.5
+    ],
+    [
+     468.0,
+     233.0
+    ],
+    [
+     478.0,
+     241.0
+    ],
+    [
+     475.5,
+     280.5
+    ],
+    [
+     481.0,
+     281.5
+    ],
+    [
+     498.0,
+     300.0
+    ],
+    [
+     498.5,
+     310.5
+    ],
+    [
+     514.5,
+     291.0
+    ],
+    [
+     514.5,
+     282.5
+    ],
+    [
+     522.0,
+     278.0
+    ],
+    [
+     525.0,
+     273.5
+    ],
+    [
+     528.0,
+     272.5
+    ],
+    [
+     539.5,
+     274.5
+    ],
+    [
+     543.5,
+     271.0
+    ],
+    [
+     553.0,
+     271.0
+    ],
+    [
+     558.0,
+     274.0
+    ],
+    [
+     557.0,
+     291.5
+    ],
+    [
+     552.5,
+     298.0
+    ],
+    [
+     554.5,
+     304.5
+    ],
+    [
+     553.0,
+     318.5
+    ],
+    [
+     549.5,
+     321.5
+    ],
+    [
+     544.0,
+     321.0
+    ],
+    [
+     541.5,
+     318.0
+    ],
+    [
+     542.5,
+     312.0
+    ],
+    [
+     536.0,
+     309.0
+    ],
+    [
+     537.5,
+     298.5
+    ],
+    [
+     543.0,
+     293.0
+    ],
+    [
+     544.0,
+     283.5
+    ],
+    [
+     535.5,
+     285.5
+    ],
+    [
+     538.5,
+     288.0
+    ],
+    [
+     539.0,
+     292.0
+    ],
+    [
+     525.0,
+     314.0
+    ],
+    [
+     533.0,
+     315.5
+    ],
+    [
+     535.5,
+     318.5
+    ],
+    [
+     535.0,
+     322.5
+    ],
+    [
+     523.0,
+     334.5
+    ],
+    [
+     517.5,
+     337.5
+    ],
+    [
+     512.0,
+     333.5
+    ],
+    [
+     515.0,
+     324.5
+    ],
+    [
+     504.0,
+     325.5
+    ],
+    [
+     498.0,
+     329.0
+    ],
+    [
+     495.5,
+     334.0
+    ],
+    [
+     497.5,
+     340.0
+    ],
+    [
+     493.5,
+     343.5
+    ],
+    [
+     491.5,
+     354.5
+    ],
+    [
+     488.0,
+     357.5
+    ],
+    [
+     482.5,
+     357.5
+    ],
+    [
+     478.0,
+     360.5
+    ],
+    [
+     472.0,
+     361.5
+    ],
+    [
+     466.0,
+     367.5
+    ],
+    [
+     465.0,
+     373.5
+    ],
+    [
+     459.5,
+     380.0
+    ],
+    [
+     459.5,
+     385.0
+    ],
+    [
+     472.5,
+     386.0
+    ],
+    [
+     478.0,
+     389.5
+    ],
+    [
+     489.5,
+     386.5
+    ],
+    [
+     495.5,
+     389.0
+    ],
+    [
+     511.0,
+     387.5
+    ],
+    [
+     528.5,
+     389.0
+    ],
+    [
+     535.5,
+     387.0
+    ],
+    [
+     539.5,
+     383.0
+    ],
+    [
+     548.0,
+     382.5
+    ],
+    [
+     548.0,
+     352.0
+    ],
+    [
+     556.5,
+     344.5
+    ],
+    [
+     559.5,
+     339.0
+    ],
+    [
+     551.0,
+     341.5
+    ],
+    [
+     547.5,
+     338.0
+    ],
+    [
+     547.5,
+     333.5
+    ],
+    [
+     553.0,
+     327.0
+    ],
+    [
+     553.0,
+     320.0
+    ],
+    [
+     558.0,
+     315.0
+    ],
+    [
+     558.5,
+     304.0
+    ],
+    [
+     564.0,
+     300.0
+    ],
+    [
+     567.0,
+     293.5
+    ],
+    [
+     567.0,
+     285.5
+    ],
+    [
+     569.5,
+     282.5
+    ],
+    [
+     601.5,
+     281.5
+    ],
+    [
+     606.5,
+     276.5
+    ],
+    [
+     615.5,
+     276.0
+    ],
+    [
+     619.5,
+     271.0
+    ],
+    [
+     627.0,
+     270.5
+    ],
+    [
+     642.5,
+     273.5
+    ],
+    [
+     645.5,
+     277.0
+    ],
+    [
+     645.5,
+     283.5
+    ],
+    [
+     647.0,
+     286.0
+    ],
+    [
+     648.0,
+     285.0
+    ],
+    [
+     647.5,
+     261.0
+    ],
+    [
+     649.5,
+     253.0
+    ],
+    [
+     659.5,
+     234.0
+    ],
+    [
+     665.0,
+     227.5
+    ],
+    [
+     655.0,
+     234.0
+    ],
+    [
+     653.0,
+     238.5
+    ],
+    [
+     642.0,
+     248.0
+    ],
+    [
+     636.5,
+     249.0
+    ],
+    [
+     631.5,
+     253.5
+    ],
+    [
+     622.0,
+     254.5
+    ],
+    [
+     622.0,
+     258.0
+    ],
+    [
+     619.5,
+     261.0
+    ],
+    [
+     607.0,
+     264.0
+    ],
+    [
+     604.5,
+     267.0
+    ],
+    [
+     598.0,
+     269.0
+    ],
+    [
+     585.0,
+     265.0
+    ],
+    [
+     579.0,
+     259.5
+    ],
+    [
+     578.5,
+     249.0
+    ],
+    [
+     584.0,
+     242.5
+    ],
+    [
+     593.0,
+     237.5
+    ],
+    [
+     594.5,
+     229.5
+    ],
+    [
+     597.0,
+     226.5
+    ],
+    [
+     620.0,
+     221.0
+    ],
+    [
+     628.5,
+     216.5
+    ],
+    [
+     641.0,
+     216.0
+    ],
+    [
+     644.5,
+     211.5
+    ],
+    [
+     660.0,
+     210.0
+    ],
+    [
+     660.5,
+     206.5
+    ],
+    [
+     666.5,
+     203.0
+    ],
+    [
+     680.5,
+     202.5
+    ],
+    [
+     683.5,
+     205.5
+    ],
+    [
+     693.0,
+     207.0
+    ],
+    [
+     697.0,
+     210.5
+    ],
+    [
+     701.5,
+     211.0
+    ],
+    [
+     711.0,
+     216.5
+    ],
+    [
+     719.5,
+     214.5
+    ]
+   ],
+   "centroid": [
+    554.8,
+    243.6
+   ],
+   "bbox": [
+    412.5,
+    142.0,
+    728.5,
+    389.5
+   ],
+   "colour": "252c3a",
+   "height": 6,
+   "share": 0.1914,
+   "members": [
+    "side-black-11",
+    "side-black-09",
+    "side-black-05",
+    "side-black-14",
+    "side-black-03",
+    "side-black-01",
+    "side-black-02",
+    "side-black-12",
+    "side-black-13",
+    "side-black-18",
+    "side-black-26",
+    "side-black-28",
+    "side-black-22",
+    "side-black-10",
+    "side-black-20"
+   ],
+   "elongation": 1.5,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      649.4,
+      247.1
+     ],
+     [
+      642.3,
+      256.5
+     ],
+     [
+      634.0,
+      262.5
+     ],
+     [
+      624.1,
+      263.9
+     ],
+     [
+      615.6,
+      269.3
+     ],
+     [
+      605.7,
+      270.9
+     ],
+     [
+      595.3,
+      270.9
+     ],
+     [
+      584.9,
+      270.8
+     ]
+    ],
+    "width": [
+     11.9,
+     17.8,
+     20.2,
+     19.3,
+     13.8,
+     13.5,
+     14.7,
+     14.8
+    ]
+   },
+   "id": "side:mane core (side) 1",
+   "view": "side",
+   "other": null,
+   "role": "mane core",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 15,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "core mass",
+   "layer": "core",
+   "detail": "plain",
+   "name": "mane core (side) 1",
+   "n": 20
+  },
+  {
+   "polygon": [
+    [
+     529.0,
+     335.5
+    ],
+    [
+     520.5,
+     345.5
+    ],
+    [
+     525.5,
+     347.5
+    ],
+    [
+     522.5,
+     352.5
+    ],
+    [
+     519.5,
+     351.0
+    ],
+    [
+     519.5,
+     346.0
+    ],
+    [
+     517.5,
+     346.0
+    ],
+    [
+     505.0,
+     355.0
+    ],
+    [
+     510.5,
+     359.5
+    ],
+    [
+     509.0,
+     362.0
+    ],
+    [
+     502.0,
+     360.5
+    ],
+    [
+     494.0,
+     364.5
+    ],
+    [
+     491.0,
+     370.0
+    ],
+    [
+     487.0,
+     369.5
+    ],
+    [
+     491.5,
+     374.0
+    ],
+    [
+     494.0,
+     380.0
+    ],
+    [
+     504.5,
+     382.0
+    ],
+    [
+     514.0,
+     374.5
+    ],
+    [
+     532.0,
+     375.5
+    ],
+    [
+     535.0,
+     373.5
+    ],
+    [
+     533.0,
+     368.0
+    ],
+    [
+     535.0,
+     363.5
+    ],
+    [
+     533.5,
+     359.0
+    ],
+    [
+     538.0,
+     350.5
+    ],
+    [
+     537.5,
+     347.5
+    ],
+    [
+     533.0,
+     344.5
+    ]
+   ],
+   "centroid": [
+    516.4,
+    362.7
+   ],
+   "bbox": [
+    487.0,
+    335.5,
+    538.0,
+    382.0
+   ],
+   "colour": "3d4551",
+   "height": 6,
+   "share": 0.0174,
+   "members": [
+    "side-charcoal-09"
+   ],
+   "elongation": 1.66,
+   "accent": null,
+   "spine": null,
+   "id": "side:mane layer (side) 6",
+   "view": "side",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer (side) 6",
+   "n": 27
+  },
+  {
+   "polygon": [
+    [
+     424.5,
+     197.5
+    ],
+    [
+     426.5,
+     201.0
+    ],
+    [
+     441.5,
+     186.5
+    ],
+    [
+     452.5,
+     190.5
+    ],
+    [
+     457.5,
+     197.0
+    ],
+    [
+     467.5,
+     197.0
+    ],
+    [
+     468.0,
+     191.5
+    ],
+    [
+     461.5,
+     190.0
+    ],
+    [
+     462.5,
+     186.0
+    ],
+    [
+     467.5,
+     181.0
+    ],
+    [
+     459.5,
+     179.5
+    ],
+    [
+     440.0,
+     179.5
+    ],
+    [
+     436.0,
+     181.0
+    ],
+    [
+     430.5,
+     179.5
+    ],
+    [
+     430.0,
+     189.0
+    ]
+   ],
+   "centroid": [
+    447.5,
+    187.5
+   ],
+   "bbox": [
+    424.5,
+    179.5,
+    468.0,
+    201.0
+   ],
+   "colour": "c8d1db",
+   "height": 3,
+   "share": 0.0082,
+   "members": [
+    "side-cream-13"
+   ],
+   "elongation": 2.05,
+   "accent": null,
+   "spine": null,
+   "id": "side:cheek tuft (side) 2",
+   "view": "side",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft (side) 2",
+   "n": 3
+  },
+  {
+   "polygon": [
+    [
+     493.0,
+     59.5
+    ],
+    [
+     486.0,
+     63.0
+    ],
+    [
+     474.5,
+     64.5
+    ],
+    [
+     465.0,
+     88.0
+    ],
+    [
+     468.0,
+     93.0
+    ],
+    [
+     465.5,
+     99.5
+    ],
+    [
+     469.0,
+     103.5
+    ],
+    [
+     468.5,
+     116.0
+    ],
+    [
+     458.5,
+     123.0
+    ],
+    [
+     465.5,
+     121.0
+    ],
+    [
+     470.5,
+     124.0
+    ],
+    [
+     471.0,
+     128.5
+    ],
+    [
+     468.5,
+     135.5
+    ],
+    [
+     463.5,
+     138.5
+    ],
+    [
+     458.0,
+     136.5
+    ],
+    [
+     443.0,
+     143.5
+    ],
+    [
+     439.5,
+     148.5
+    ],
+    [
+     432.0,
+     150.5
+    ],
+    [
+     426.5,
+     158.0
+    ],
+    [
+     423.5,
+     159.0
+    ],
+    [
+     419.5,
+     157.5
+    ],
+    [
+     423.5,
+     168.5
+    ],
+    [
+     416.0,
+     173.5
+    ],
+    [
+     412.5,
+     180.5
+    ],
+    [
+     426.0,
+     180.5
+    ],
+    [
+     430.0,
+     178.5
+    ],
+    [
+     438.0,
+     179.5
+    ],
+    [
+     442.5,
+     175.0
+    ],
+    [
+     452.0,
+     175.0
+    ],
+    [
+     454.5,
+     170.5
+    ],
+    [
+     449.0,
+     165.0
+    ],
+    [
+     441.0,
+     170.0
+    ],
+    [
+     434.5,
+     169.5
+    ],
+    [
+     430.0,
+     165.0
+    ],
+    [
+     430.0,
+     161.5
+    ],
+    [
+     433.0,
+     158.0
+    ],
+    [
+     447.0,
+     150.0
+    ],
+    [
+     454.0,
+     149.5
+    ],
+    [
+     457.5,
+     155.0
+    ],
+    [
+     476.5,
+     141.0
+    ],
+    [
+     485.5,
+     141.5
+    ],
+    [
+     521.5,
+     134.5
+    ],
+    [
+     517.0,
+     102.0
+    ]
+   ],
+   "centroid": [
+    479.2,
+    118.9
+   ],
+   "bbox": [
+    412.5,
+    59.5,
+    521.5,
+    180.5
+   ],
+   "colour": "2f3641",
+   "height": 6,
+   "share": 0.0485,
+   "members": [
+    "side-black-16",
+    "side-black-17",
+    "side-charcoal-10"
+   ],
+   "elongation": 1.55,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      485.2,
+      62.0
+     ],
+     [
+      481.2,
+      70.1
+     ],
+     [
+      477.9,
+      78.4
+     ],
+     [
+      474.4,
+      86.7
+     ],
+     [
+      471.9,
+      95.3
+     ],
+     [
+      470.7,
+      104.2
+     ],
+     [
+      472.6,
+      113.9
+     ],
+     [
+      465.3,
+      121.1
+     ]
+    ],
+    "width": [
+     17.5,
+     17.6,
+     17.6,
+     16.5,
+     15.8,
+     13.4,
+     10.3,
+     14.3
+    ]
+   },
+   "id": "side:mane layer (side) 1",
+   "view": "side",
+   "other": "front:mane layer 1",
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 3,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer (side) 1",
+   "n": 22
+  },
+  {
+   "polygon": [
+    [
+     865.5,
+     213.0
+    ],
+    [
+     852.5,
+     216.5
+    ],
+    [
+     836.5,
+     230.0
+    ],
+    [
+     824.5,
+     231.5
+    ],
+    [
+     840.5,
+     202.5
+    ],
+    [
+     829.5,
+     201.0
+    ],
+    [
+     837.5,
+     187.0
+    ],
+    [
+     819.5,
+     187.5
+    ],
+    [
+     819.0,
+     189.0
+    ],
+    [
+     832.5,
+     190.0
+    ],
+    [
+     824.5,
+     203.0
+    ],
+    [
+     835.0,
+     205.5
+    ],
+    [
+     829.5,
+     217.0
+    ],
+    [
+     814.0,
+     235.0
+    ],
+    [
+     820.0,
+     235.5
+    ],
+    [
+     820.5,
+     241.5
+    ],
+    [
+     809.5,
+     246.0
+    ],
+    [
+     806.5,
+     250.0
+    ],
+    [
+     790.5,
+     252.0
+    ],
+    [
+     781.0,
+     250.0
+    ],
+    [
+     776.0,
+     253.5
+    ],
+    [
+     782.5,
+     259.5
+    ],
+    [
+     795.5,
+     261.5
+    ],
+    [
+     797.5,
+     257.0
+    ],
+    [
+     806.5,
+     256.5
+    ],
+    [
+     813.0,
+     252.5
+    ],
+    [
+     816.5,
+     246.0
+    ],
+    [
+     821.0,
+     245.0
+    ],
+    [
+     840.5,
+     226.5
+    ],
+    [
+     851.0,
+     223.0
+    ],
+    [
+     855.5,
+     218.0
+    ],
+    [
+     860.0,
+     219.0
+    ]
+   ],
+   "centroid": [
+    818.2,
+    232.0
+   ],
+   "bbox": [
+    776.0,
+    187.0,
+    865.5,
+    261.5
+   ],
+   "colour": "302f39",
+   "height": 5,
+   "share": 0.0122,
+   "members": [
+    "side-black-19"
+   ],
+   "elongation": 1.77,
+   "accent": null,
+   "spine": null,
+   "id": "side:mane layer (side) 3",
+   "view": "side",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer (side) 3",
+   "n": 24
+  },
+  {
+   "polygon": [
+    [
+     712.0,
+     244.5
+    ],
+    [
+     721.0,
+     249.0
+    ],
+    [
+     729.0,
+     261.0
+    ],
+    [
+     732.5,
+     263.0
+    ],
+    [
+     733.0,
+     268.5
+    ],
+    [
+     735.5,
+     268.0
+    ],
+    [
+     734.5,
+     253.0
+    ],
+    [
+     741.5,
+     254.5
+    ],
+    [
+     744.5,
+     257.5
+    ],
+    [
+     750.0,
+     257.0
+    ],
+    [
+     756.0,
+     262.0
+    ],
+    [
+     783.5,
+     262.0
+    ],
+    [
+     783.0,
+     260.5
+    ],
+    [
+     761.5,
+     260.0
+    ],
+    [
+     755.0,
+     256.0
+    ],
+    [
+     746.0,
+     255.5
+    ],
+    [
+     741.0,
+     248.0
+    ],
+    [
+     735.0,
+     244.5
+    ],
+    [
+     734.5,
+     241.5
+    ],
+    [
+     729.0,
+     239.5
+    ],
+    [
+     728.5,
+     233.0
+    ],
+    [
+     724.5,
+     229.0
+    ],
+    [
+     723.5,
+     234.0
+    ],
+    [
+     727.5,
+     237.5
+    ],
+    [
+     730.0,
+     247.0
+    ]
+   ],
+   "centroid": [
+    738.5,
+    252.4
+   ],
+   "bbox": [
+    712.0,
+    229.0,
+    783.5,
+    268.5
+   ],
+   "colour": "1d293e",
+   "height": 5,
+   "share": 0.0067,
+   "members": [
+    "side-black-23"
+   ],
+   "elongation": 2.32,
+   "accent": null,
+   "spine": null,
+   "id": "side:mane layer (side) 4",
+   "view": "side",
+   "other": null,
+   "role": "mane layer",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "mane layer (side) 4",
+   "n": 25
+  },
+  {
+   "polygon": [
+    [
+     437.0,
+     173.5
+    ],
+    [
+     449.0,
+     173.5
+    ],
+    [
+     469.0,
+     163.5
+    ],
+    [
+     502.5,
+     167.5
+    ],
+    [
+     505.0,
+     170.5
+    ],
+    [
+     502.5,
+     179.5
+    ],
+    [
+     514.0,
+     196.5
+    ],
+    [
+     515.0,
+     201.5
+    ],
+    [
+     511.5,
+     205.0
+    ],
+    [
+     493.0,
+     208.0
+    ],
+    [
+     490.0,
+     212.5
+    ],
+    [
+     497.0,
+     224.0
+    ],
+    [
+     520.5,
+     229.0
+    ],
+    [
+     536.5,
+     228.0
+    ],
+    [
+     537.0,
+     225.0
+    ],
+    [
+     514.5,
+     223.0
+    ],
+    [
+     512.0,
+     220.0
+    ],
+    [
+     511.0,
+     211.5
+    ],
+    [
+     515.5,
+     205.5
+    ],
+    [
+     521.0,
+     204.5
+    ],
+    [
+     524.5,
+     201.5
+    ],
+    [
+     530.5,
+     201.0
+    ],
+    [
+     536.5,
+     204.5
+    ],
+    [
+     537.0,
+     212.5
+    ],
+    [
+     542.5,
+     217.5
+    ],
+    [
+     543.0,
+     221.0
+    ],
+    [
+     555.0,
+     225.5
+    ],
+    [
+     573.0,
+     226.5
+    ],
+    [
+     582.5,
+     230.0
+    ],
+    [
+     588.5,
+     229.5
+    ],
+    [
+     586.0,
+     224.5
+    ],
+    [
+     578.0,
+     220.5
+    ],
+    [
+     573.0,
+     223.0
+    ],
+    [
+     568.5,
+     221.5
+    ],
+    [
+     566.0,
+     218.5
+    ],
+    [
+     566.0,
+     215.0
+    ],
+    [
+     570.5,
+     208.5
+    ],
+    [
+     567.0,
+     204.5
+    ],
+    [
+     566.5,
+     201.0
+    ],
+    [
+     561.5,
+     204.5
+    ],
+    [
+     554.0,
+     204.0
+    ],
+    [
+     550.5,
+     200.5
+    ],
+    [
+     550.5,
+     195.5
+    ],
+    [
+     553.0,
+     192.5
+    ],
+    [
+     560.5,
+     190.5
+    ],
+    [
+     566.0,
+     194.0
+    ],
+    [
+     567.0,
+     200.0
+    ],
+    [
+     572.0,
+     196.5
+    ],
+    [
+     591.0,
+     197.5
+    ],
+    [
+     599.5,
+     196.0
+    ],
+    [
+     590.0,
+     183.0
+    ],
+    [
+     582.0,
+     176.5
+    ],
+    [
+     584.5,
+     170.5
+    ],
+    [
+     590.5,
+     170.0
+    ],
+    [
+     584.0,
+     164.0
+    ],
+    [
+     580.0,
+     164.5
+    ],
+    [
+     575.0,
+     162.0
+    ],
+    [
+     550.5,
+     162.5
+    ],
+    [
+     545.5,
+     159.5
+    ],
+    [
+     547.0,
+     147.5
+    ],
+    [
+     549.5,
+     144.5
+    ],
+    [
+     565.0,
+     140.5
+    ],
+    [
+     552.5,
+     137.0
+    ],
+    [
+     549.0,
+     133.5
+    ],
+    [
+     549.0,
+     130.5
+    ],
+    [
+     552.0,
+     127.0
+    ],
+    [
+     559.5,
+     125.5
+    ],
+    [
+     541.5,
+     118.5
+    ],
+    [
+     524.0,
+     117.0
+    ],
+    [
+     521.5,
+     131.5
+    ],
+    [
+     517.0,
+     136.0
+    ],
+    [
+     474.0,
+     142.0
+    ],
+    [
+     468.0,
+     149.5
+    ],
+    [
+     459.0,
+     151.5
+    ],
+    [
+     456.5,
+     160.0
+    ],
+    [
+     447.0,
+     170.5
+    ]
+   ],
+   "centroid": [
+    530.5,
+    173.0
+   ],
+   "bbox": [
+    437.0,
+    117.0,
+    599.5,
+    230.0
+   ],
+   "colour": "7a8da9",
+   "height": 4,
+   "share": 0.0888,
+   "members": [
+    "side-grey-08",
+    "side-other-09",
+    "side-other-10",
+    "side-other-11",
+    "side-other-13"
+   ],
+   "elongation": 1.31,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      552.6,
+      130.5
+     ],
+     [
+      536.3,
+      133.6
+     ],
+     [
+      521.1,
+      139.9
+     ],
+     [
+      507.5,
+      150.4
+     ],
+     [
+      491.3,
+      154.1
+     ],
+     [
+      474.5,
+      155.9
+     ],
+     [
+      458.8,
+      160.6
+     ],
+     [
+      445.3,
+      171.6
+     ]
+    ],
+    "width": [
+     29.8,
+     38.9,
+     38.0,
+     29.5,
+     34.0,
+     26.3,
+     16.3,
+     6.5
+    ]
+   },
+   "id": "side:ruff (side) 1",
+   "view": "side",
+   "other": "front:ruff 3",
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 5,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff (side) 1",
+   "n": 29
+  },
+  {
+   "polygon": [
+    [
+     480.0,
+     119.0
+    ],
+    [
+     475.5,
+     119.0
+    ],
+    [
+     470.5,
+     122.0
+    ],
+    [
+     464.0,
+     121.5
+    ],
+    [
+     459.5,
+     125.5
+    ],
+    [
+     454.5,
+     126.0
+    ],
+    [
+     447.5,
+     133.5
+    ],
+    [
+     443.0,
+     134.5
+    ],
+    [
+     431.5,
+     144.0
+    ],
+    [
+     424.5,
+     145.5
+    ],
+    [
+     421.5,
+     149.5
+    ],
+    [
+     421.0,
+     159.0
+    ],
+    [
+     425.0,
+     160.5
+    ],
+    [
+     426.5,
+     157.0
+    ],
+    [
+     431.0,
+     154.5
+    ],
+    [
+     433.5,
+     149.0
+    ],
+    [
+     437.5,
+     146.5
+    ],
+    [
+     441.0,
+     148.0
+    ],
+    [
+     443.5,
+     143.0
+    ],
+    [
+     458.5,
+     136.0
+    ],
+    [
+     462.0,
+     138.5
+    ],
+    [
+     468.0,
+     137.0
+    ],
+    [
+     469.5,
+     130.0
+    ]
+   ],
+   "centroid": [
+    448.9,
+    137.5
+   ],
+   "bbox": [
+    421.0,
+    119.0,
+    480.0,
+    160.5
+   ],
+   "colour": "8c9bb2",
+   "height": 7,
+   "share": 0.0095,
+   "members": [
+    "side-grey-09"
+   ],
+   "elongation": 4.4,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      476.8,
+      120.5
+     ],
+     [
+      469.5,
+      126.0
+     ],
+     [
+      462.1,
+      131.4
+     ],
+     [
+      452.8,
+      133.6
+     ],
+     [
+      445.3,
+      138.6
+     ],
+     [
+      438.0,
+      144.3
+     ],
+     [
+      430.0,
+      148.6
+     ],
+     [
+      423.3,
+      155.0
+     ]
+    ],
+    "width": [
+     4.4,
+     13.4,
+     17.4,
+     12.1,
+     8.8,
+     10.5,
+     11.4,
+     13.0
+    ]
+   },
+   "id": "side:cheek tuft (side) 1",
+   "view": "side",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft (side) 1",
+   "n": 2
+  },
+  {
+   "polygon": [
+    [
+     661.0,
+     177.0
+    ],
+    [
+     630.0,
+     176.5
+    ],
+    [
+     626.0,
+     182.0
+    ],
+    [
+     627.5,
+     185.0
+    ],
+    [
+     626.0,
+     193.5
+    ],
+    [
+     629.0,
+     194.0
+    ],
+    [
+     632.0,
+     199.0
+    ],
+    [
+     640.5,
+     199.5
+    ],
+    [
+     642.0,
+     201.5
+    ],
+    [
+     631.0,
+     208.0
+    ],
+    [
+     625.0,
+     206.5
+    ],
+    [
+     620.5,
+     209.5
+    ],
+    [
+     610.5,
+     207.0
+    ],
+    [
+     610.0,
+     202.5
+    ],
+    [
+     605.0,
+     203.5
+    ],
+    [
+     597.5,
+     214.5
+    ],
+    [
+     618.0,
+     216.0
+    ],
+    [
+     640.5,
+     209.0
+    ],
+    [
+     647.5,
+     200.5
+    ],
+    [
+     654.0,
+     198.5
+    ],
+    [
+     661.5,
+     190.5
+    ],
+    [
+     661.0,
+     187.5
+    ],
+    [
+     655.0,
+     185.0
+    ],
+    [
+     661.0,
+     180.5
+    ]
+   ],
+   "centroid": [
+    635.1,
+    195.2
+   ],
+   "bbox": [
+    597.5,
+    176.5,
+    661.5,
+    216.0
+   ],
+   "colour": "7a879d",
+   "height": 3,
+   "share": 0.0173,
+   "members": [
+    "side-grey-11"
+   ],
+   "elongation": 2.17,
+   "accent": null,
+   "spine": null,
+   "id": "side:muzzle (side) 1",
+   "view": "side",
+   "other": "front:muzzle 3",
+   "role": "muzzle",
+   "confidence": "low",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "muzzle (side) 1",
+   "n": 28
+  },
+  {
+   "polygon": [
+    [
+     477.5,
+     178.0
+    ],
+    [
+     473.0,
+     182.0
+    ],
+    [
+     463.0,
+     184.5
+    ],
+    [
+     463.0,
+     187.0
+    ],
+    [
+     467.5,
+     189.5
+    ],
+    [
+     468.0,
+     193.5
+    ],
+    [
+     462.5,
+     197.5
+    ],
+    [
+     457.5,
+     196.0
+    ],
+    [
+     453.5,
+     191.5
+    ],
+    [
+     440.5,
+     187.0
+    ],
+    [
+     429.0,
+     198.5
+    ],
+    [
+     429.0,
+     204.0
+    ],
+    [
+     417.0,
+     211.0
+    ],
+    [
+     416.5,
+     214.0
+    ],
+    [
+     424.0,
+     215.5
+    ],
+    [
+     436.0,
+     211.5
+    ],
+    [
+     441.5,
+     215.5
+    ],
+    [
+     441.0,
+     219.5
+    ],
+    [
+     432.0,
+     229.0
+    ],
+    [
+     431.5,
+     235.0
+    ],
+    [
+     425.5,
+     243.0
+    ],
+    [
+     424.5,
+     252.5
+    ],
+    [
+     430.5,
+     248.5
+    ],
+    [
+     432.0,
+     241.5
+    ],
+    [
+     439.0,
+     236.0
+    ],
+    [
+     443.0,
+     236.0
+    ],
+    [
+     446.5,
+     239.5
+    ],
+    [
+     444.0,
+     256.0
+    ],
+    [
+     433.5,
+     270.0
+    ],
+    [
+     436.5,
+     279.5
+    ],
+    [
+     443.0,
+     271.5
+    ],
+    [
+     454.0,
+     273.0
+    ],
+    [
+     458.5,
+     283.5
+    ],
+    [
+     458.0,
+     291.5
+    ],
+    [
+     461.5,
+     295.5
+    ],
+    [
+     464.0,
+     305.0
+    ],
+    [
+     467.5,
+     299.0
+    ],
+    [
+     472.5,
+     298.5
+    ],
+    [
+     489.0,
+     312.0
+    ],
+    [
+     491.0,
+     309.5
+    ],
+    [
+     494.5,
+     309.0
+    ],
+    [
+     496.0,
+     302.5
+    ],
+    [
+     489.5,
+     296.5
+    ],
+    [
+     487.5,
+     288.5
+    ],
+    [
+     475.5,
+     278.5
+    ],
+    [
+     478.0,
+     241.0
+    ],
+    [
+     466.0,
+     228.0
+    ],
+    [
+     466.5,
+     218.5
+    ],
+    [
+     477.5,
+     211.5
+    ],
+    [
+     484.0,
+     210.5
+    ],
+    [
+     483.5,
+     206.5
+    ],
+    [
+     487.0,
+     203.0
+    ],
+    [
+     511.5,
+     202.5
+    ],
+    [
+     511.5,
+     200.5
+    ],
+    [
+     485.0,
+     192.5
+    ],
+    [
+     482.5,
+     189.5
+    ],
+    [
+     484.0,
+     181.0
+    ]
+   ],
+   "centroid": [
+    460.8,
+    238.0
+   ],
+   "bbox": [
+    416.5,
+    178.0,
+    511.5,
+    312.0
+   ],
+   "colour": "8d9ab4",
+   "height": 4,
+   "share": 0.0564,
+   "members": [
+    "side-grey-12",
+    "side-other-14",
+    "side-grey-15"
+   ],
+   "elongation": 1.42,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      505.3,
+      200.5
+     ],
+     [
+      491.5,
+      191.8
+     ],
+     [
+      479.2,
+      191.0
+     ],
+     [
+      467.4,
+      193.0
+     ],
+     [
+      456.3,
+      198.7
+     ],
+     [
+      444.2,
+      198.8
+     ],
+     [
+      433.0,
+      203.7
+     ],
+     [
+      422.4,
+      211.6
+     ]
+    ],
+    "width": [
+     6.7,
+     24.2,
+     26.0,
+     21.9,
+     18.0,
+     24.6,
+     19.8,
+     9.0
+    ]
+   },
+   "id": "side:cheek tuft (side) 4",
+   "view": "side",
+   "other": null,
+   "role": "cheek tuft",
+   "confidence": "low",
+   "zone": "mane",
+   "merged": 3,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "cheek tuft (side) 4",
+   "n": 5
+  },
+  {
+   "polygon": [
+    [
+     876.5,
+     212.5
+    ],
+    [
+     872.0,
+     210.5
+    ],
+    [
+     861.5,
+     218.0
+    ],
+    [
+     863.5,
+     219.0
+    ],
+    [
+     869.0,
+     215.0
+    ],
+    [
+     871.0,
+     216.5
+    ],
+    [
+     859.0,
+     234.0
+    ],
+    [
+     846.5,
+     239.5
+    ],
+    [
+     833.5,
+     249.5
+    ],
+    [
+     825.5,
+     251.0
+    ],
+    [
+     821.0,
+     254.5
+    ],
+    [
+     816.0,
+     250.0
+    ],
+    [
+     807.5,
+     257.0
+    ],
+    [
+     817.5,
+     258.0
+    ],
+    [
+     830.0,
+     256.0
+    ],
+    [
+     834.0,
+     252.5
+    ],
+    [
+     845.0,
+     253.0
+    ],
+    [
+     858.0,
+     246.5
+    ],
+    [
+     869.0,
+     231.5
+    ]
+   ],
+   "centroid": [
+    849.1,
+    240.2
+   ],
+   "bbox": [
+    807.5,
+    210.5,
+    876.5,
+    258.0
+   ],
+   "colour": "a3afc1",
+   "height": 5,
+   "share": 0.0099,
+   "members": [
+    "side-grey-14"
+   ],
+   "elongation": 3.84,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      873.4,
+      216.0
+     ],
+     [
+      866.6,
+      224.5
+     ],
+     [
+      861.7,
+      235.8
+     ],
+     [
+      853.5,
+      242.3
+     ],
+     [
+      844.8,
+      248.2
+     ],
+     [
+      835.0,
+      252.3
+     ],
+     [
+      823.0,
+      253.3
+     ],
+     [
+      812.7,
+      256.8
+     ]
+    ],
+    "width": [
+     12.1,
+     17.4,
+     12.0,
+     12.7,
+     10.5,
+     9.4,
+     13.3,
+     8.1
+    ]
+   },
+   "id": "side:fang (side) 2",
+   "view": "side",
+   "other": "front:fang 1",
+   "role": "fang",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "fang (side) 2",
+   "n": 14
+  },
+  {
+   "polygon": [
+    [
+     605.0,
+     223.5
+    ],
+    [
+     595.0,
+     227.0
+    ],
+    [
+     593.5,
+     237.0
+    ],
+    [
+     585.5,
+     241.0
+    ],
+    [
+     583.0,
+     245.5
+    ],
+    [
+     579.0,
+     247.5
+    ],
+    [
+     578.0,
+     255.0
+    ],
+    [
+     580.0,
+     261.0
+    ],
+    [
+     601.0,
+     266.5
+    ],
+    [
+     604.0,
+     265.0
+    ],
+    [
+     602.5,
+     254.5
+    ],
+    [
+     594.5,
+     253.5
+    ],
+    [
+     589.5,
+     255.0
+    ],
+    [
+     586.5,
+     252.0
+    ],
+    [
+     591.0,
+     251.0
+    ],
+    [
+     597.5,
+     245.5
+    ],
+    [
+     600.5,
+     233.5
+    ],
+    [
+     605.5,
+     230.0
+    ],
+    [
+     604.0,
+     227.5
+    ]
+   ],
+   "centroid": [
+    592.3,
+    248.7
+   ],
+   "bbox": [
+    578.0,
+    223.5,
+    605.5,
+    266.5
+   ],
+   "colour": "65789b",
+   "height": 4,
+   "share": 0.0088,
+   "members": [
+    "side-other-17"
+   ],
+   "elongation": 1.63,
+   "accent": null,
+   "spine": null,
+   "id": "side:head (side) 2",
+   "view": "side",
+   "other": null,
+   "role": "head",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "head (side) 2",
+   "n": 16
+  },
+  {
+   "polygon": [
+    [
+     863.0,
+     251.0
+    ],
+    [
+     840.5,
+     261.5
+    ],
+    [
+     805.5,
+     261.5
+    ],
+    [
+     807.0,
+     265.5
+    ],
+    [
+     800.0,
+     267.0
+    ],
+    [
+     799.5,
+     271.5
+    ],
+    [
+     792.0,
+     272.5
+    ],
+    [
+     789.5,
+     278.0
+    ],
+    [
+     773.0,
+     275.5
+    ],
+    [
+     759.0,
+     262.5
+    ],
+    [
+     737.0,
+     253.5
+    ],
+    [
+     734.0,
+     257.5
+    ],
+    [
+     738.0,
+     273.0
+    ],
+    [
+     746.0,
+     281.5
+    ],
+    [
+     748.0,
+     275.5
+    ],
+    [
+     754.0,
+     283.0
+    ],
+    [
+     761.5,
+     282.0
+    ],
+    [
+     767.0,
+     286.5
+    ],
+    [
+     772.5,
+     284.5
+    ],
+    [
+     789.0,
+     291.5
+    ],
+    [
+     800.5,
+     291.5
+    ],
+    [
+     799.5,
+     283.5
+    ],
+    [
+     818.0,
+     285.0
+    ],
+    [
+     832.5,
+     280.0
+    ],
+    [
+     834.5,
+     277.5
+    ],
+    [
+     829.0,
+     275.0
+    ],
+    [
+     831.0,
+     271.5
+    ],
+    [
+     848.0,
+     267.0
+    ]
+   ],
+   "centroid": [
+    791.4,
+    272.9
+   ],
+   "bbox": [
+    734.0,
+    251.0,
+    863.0,
+    291.5
+   ],
+   "colour": "8997b3",
+   "height": 5,
+   "share": 0.0308,
+   "members": [
+    "side-grey-16"
+   ],
+   "elongation": 3.29,
+   "accent": null,
+   "spine": {
+    "points": [
+     [
+      856.0,
+      258.9
+     ],
+     [
+      839.9,
+      269.2
+     ],
+     [
+      823.7,
+      272.0
+     ],
+     [
+      807.5,
+      275.8
+     ],
+     [
+      791.3,
+      279.4
+     ],
+     [
+      775.0,
+      278.8
+     ],
+     [
+      758.6,
+      272.1
+     ],
+     [
+      742.2,
+      268.2
+     ]
+    ],
+    "width": [
+     15.9,
+     21.8,
+     26.1,
+     31.1,
+     24.5,
+     19.9,
+     28.3,
+     29.2
+    ]
+   },
+   "id": "side:ruff (side) 6",
+   "view": "side",
+   "other": null,
+   "role": "ruff",
+   "confidence": "medium",
+   "zone": "mane",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "blade layer",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "ruff (side) 6",
+   "n": 34
+  },
+  {
+   "polygon": [
+    [
+     645.5,
+     274.5
+    ],
+    [
+     624.5,
+     273.0
+    ],
+    [
+     620.0,
+     277.5
+    ],
+    [
+     606.0,
+     278.5
+    ],
+    [
+     603.0,
+     282.5
+    ],
+    [
+     589.5,
+     282.5
+    ],
+    [
+     586.5,
+     286.5
+    ],
+    [
+     584.0,
+     284.0
+    ],
+    [
+     570.5,
+     282.5
+    ],
+    [
+     566.0,
+     298.5
+    ],
+    [
+     568.5,
+     304.5
+    ],
+    [
+     567.0,
+     310.0
+    ],
+    [
+     583.0,
+     311.5
+    ],
+    [
+     581.0,
+     307.5
+    ],
+    [
+     582.5,
+     305.0
+    ],
+    [
+     601.5,
+     305.5
+    ],
+    [
+     600.0,
+     301.5
+    ],
+    [
+     602.0,
+     299.5
+    ],
+    [
+     621.5,
+     298.0
+    ],
+    [
+     621.5,
+     295.5
+    ],
+    [
+     617.5,
+     295.5
+    ],
+    [
+     616.0,
+     293.5
+    ],
+    [
+     617.5,
+     289.5
+    ],
+    [
+     620.0,
+     287.5
+    ],
+    [
+     634.5,
+     287.0
+    ],
+    [
+     637.0,
+     282.5
+    ],
+    [
+     645.0,
+     279.0
+    ]
+   ],
+   "centroid": [
+    599.4,
+    290.9
+   ],
+   "bbox": [
+    566.0,
+    273.0,
+    645.5,
+    311.5
+   ],
+   "colour": "808fac",
+   "height": 5,
+   "share": 0.0235,
+   "members": [
+    "side-other-23"
+   ],
+   "elongation": 2.72,
+   "accent": null,
+   "spine": null,
+   "id": "side:head (side) 5",
+   "view": "side",
+   "other": null,
+   "role": "head",
+   "confidence": "medium",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "covering",
+   "detail": "plain",
+   "name": "head (side) 5",
+   "n": 19
+  },
+  {
+   "polygon": [
+    [
+     449.5,
+     153.5
+    ],
+    [
+     443.5,
+     157.5
+    ],
+    [
+     450.0,
+     156.0
+    ]
+   ],
+   "centroid": [
+    447.4,
+    155.8
+   ],
+   "bbox": [
+    443.5,
+    153.5,
+    450.0,
+    157.5
+   ],
+   "colour": "40b7cf",
+   "height": 2,
+   "share": 0.0003,
+   "members": [
+    "side-cyan-01"
+   ],
+   "elongation": 3.06,
+   "accent": "eye",
+   "spine": null,
+   "id": "side:crown gem (side) 1",
+   "view": "side",
+   "other": null,
+   "role": "crown gem",
+   "confidence": "high",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "crown gem (side) 1",
+   "n": 11
+  },
+  {
+   "polygon": [
+    [
+     435.5,
+     163.0
+    ],
+    [
+     438.0,
+     168.5
+    ],
+    [
+     439.0,
+     166.0
+    ]
+   ],
+   "centroid": [
+    437.2,
+    166.0
+   ],
+   "bbox": [
+    435.5,
+    163.0,
+    439.0,
+    168.5
+   ],
+   "colour": "4fc9df",
+   "height": 2,
+   "share": 0.0003,
+   "members": [
+    "side-cyan-02"
+   ],
+   "elongation": 3.11,
+   "accent": "eye",
+   "spine": null,
+   "id": "side:crown gem (side) 2",
+   "view": "side",
+   "other": null,
+   "role": "crown gem",
+   "confidence": "high",
+   "zone": "head",
+   "merged": 1,
+   "mirror": {
+    "side": "centre",
+    "partner": null
+   },
+   "solid": "hull",
+   "layer": "accent",
+   "detail": "focal",
+   "name": "crown gem (side) 2",
+   "n": 12
+  }
+ ]
+}

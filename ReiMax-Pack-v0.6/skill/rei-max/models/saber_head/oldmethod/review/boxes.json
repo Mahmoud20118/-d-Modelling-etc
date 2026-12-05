@@ -1,0 +1,11 @@
+{
+  "_note": "Crop boxes are ESTIMATES read by eye from reference.webp (972x703), TOP ROW only: front view right (x272-620), side view left (x0-268). The sheet crops the creature at the bottom of the row (and the side view at its right edge): those edges are marked 'cut', so tops are aligned and the model is clipped there. The model is a head only while the reference row also shows shoulder armour, so the lower part of every comparison is expected to disagree. Front is matched by width; the side view reuses the front's scale (same sheet scale).",
+  "name": "Saber-tooth lion head (Forma)",
+  "reference": "../../reference.webp",
+  "glb": "model.glb",
+  "front": "+z",
+  "views": {
+    "front": {"box": [272, 6, 622, 355], "cut": ["bottom"], "match": "width"},
+    "side":  {"box": [0, 6, 270, 355], "cam": "side", "cut": ["bottom", "right"], "scale_like": "front"}
+  }
+}

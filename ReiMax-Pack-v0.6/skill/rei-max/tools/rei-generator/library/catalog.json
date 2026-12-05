@@ -1,0 +1,1755 @@
+{
+  "version": 1,
+  "heroes": {
+    "jungle_spirit": {
+      "name": "jungle_spirit",
+      "source_path": "%USERPROFILE%\\Documents\\Codex\\2026-11-26\\use-the-rei-skill-tracing-only\\work\\jungle_spirit_layered\\model.py",
+      "harvested_at": "2026-11-27 21:05",
+      "files": [
+        "model.py",
+        "build_spirit.py"
+      ],
+      "parts": [
+        "torso",
+        "neck",
+        "head",
+        "jaw",
+        "legs",
+        "paws",
+        "antlers",
+        "leaf_mane",
+        "leaf_plume",
+        "armour"
+      ],
+      "notes": "Latest traced layered + full color Jungle Spirit",
+      "immutable": true
+    },
+    "crowned_gorilla": {
+      "name": "crowned_gorilla",
+      "source_path": "%USERPROFILE%\\Documents\\Codex\\2026-11-26\\you-ll\\work\\gorilla.py",
+      "harvested_at": "2026-11-27 21:05",
+      "files": [
+        "gorilla.py"
+      ],
+      "parts": [
+        "torso",
+        "arms",
+        "legs",
+        "head",
+        "crown",
+        "fur",
+        "stud_relief"
+      ],
+      "notes": "Latest manifold-checked Crowned Gorilla",
+      "immutable": true
+    },
+    "saber_tiger": {
+      "name": "saber_tiger",
+      "source_path": "%USERPROFILE%\\Documents\\Codex\\2026-11-25\\d-skills-x20\\work\\full_tiger\\build_full.py",
+      "harvested_at": "2026-11-27 21:05",
+      "files": [
+        "build_full.py",
+        "body.py",
+        "head.py",
+        "legs.py",
+        "mane.py",
+        "armour.py"
+      ],
+      "parts": [
+        "torso",
+        "neck",
+        "legs",
+        "paws",
+        "head",
+        "jaw",
+        "fangs",
+        "mane",
+        "armour",
+        "tail"
+      ],
+      "notes": "Latest Saber Tiger full build + faceted-creature-kit modules",
+      "immutable": true
+    },
+    "antler_king": {
+      "name": "antler_king",
+      "source_path": "%USERPROFILE%\\.gemini\\antigravity\\brain\\170cb8a9-3839-43de-8554-c1c9a794c01b\\.user_uploaded\\media_1795813678463_0c80359f.glb",
+      "harvested_at": "2026-11-27 21:09",
+      "files": [
+        "AntlerKing_rig.glb",
+        "manifest.json"
+      ],
+      "parts": [
+        "rigged_body",
+        "antlers",
+        "armature"
+      ],
+      "triangles": 4060,
+      "immutable": true
+    },
+    "storm_griffin": {
+      "name": "storm_griffin",
+      "source_path": "%USERPROFILE%\\.gemini\\antigravity\\brain\\170cb8a9-3839-43de-8554-c1c9a794c01b\\scratch\\storm_griffin\\model.py",
+      "harvested_at": "2026-11-27 23:27",
+      "files": [
+        "model.py"
+      ],
+      "parts": [
+        "torso",
+        "neck",
+        "eagle_head",
+        "hooked_beak",
+        "layered_wings",
+        "eagle_talons",
+        "lion_paws",
+        "lightning_tail"
+      ],
+      "notes": "Storm Griffin built via Silhouette-First + Detail-Script Library",
+      "immutable": true
+    }
+  },
+  "pets": {
+    "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw": {
+      "name": "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw",
+      "display_name": "Abducted + Enchanted + Spectral + Dark Matter Abyssjaw",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw.glb",
+      "parts": [
+        "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw.obj",
+        "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw.obj_1",
+        "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw.obj_2",
+        "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw.obj_3",
+        "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw.obj_4",
+        "03_Abducted_Enchanted_Spectral_Dark_Matter_Abyssjaw.obj_5"
+      ],
+      "vertices": 19222,
+      "triangles": 9259,
+      "dimensions": [
+        34.99,
+        25.534,
+        30.991
+      ],
+      "immutable": true
+    },
+    "04_Abducted_Nitro_Tideler": {
+      "name": "04_Abducted_Nitro_Tideler",
+      "display_name": "Abducted + Nitro Tideler",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/04_Abducted_Nitro_Tideler.glb",
+      "parts": [
+        "04_Abducted_Nitro_Tideler.obj",
+        "04_Abducted_Nitro_Tideler.obj_1",
+        "04_Abducted_Nitro_Tideler.obj_2",
+        "04_Abducted_Nitro_Tideler.obj_3",
+        "04_Abducted_Nitro_Tideler.obj_4",
+        "04_Abducted_Nitro_Tideler.obj_5",
+        "04_Abducted_Nitro_Tideler.obj_6",
+        "04_Abducted_Nitro_Tideler.obj_7",
+        "04_Abducted_Nitro_Tideler.obj_8",
+        "04_Abducted_Nitro_Tideler.obj_9"
+      ],
+      "vertices": 12947,
+      "triangles": 8362,
+      "dimensions": [
+        107.65,
+        53.665,
+        54.995
+      ],
+      "immutable": true
+    },
+    "05_Abducted_Thunderous_Enchanted_Tideler": {
+      "name": "05_Abducted_Thunderous_Enchanted_Tideler",
+      "display_name": "Abducted + Thunderous + Enchanted Tideler",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/05_Abducted_Thunderous_Enchanted_Tideler.glb",
+      "parts": [
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_1",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_2",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_3",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_4",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_5",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_6",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_7",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_8",
+        "05_Abducted_Thunderous_Enchanted_Tideler.obj_9"
+      ],
+      "vertices": 12946,
+      "triangles": 8362,
+      "dimensions": [
+        165.15,
+        140.856,
+        258.413
+      ],
+      "immutable": true
+    },
+    "06_Abducted_Thunderous_Tideler": {
+      "name": "06_Abducted_Thunderous_Tideler",
+      "display_name": "Abducted + Thunderous Tideler",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/06_Abducted_Thunderous_Tideler.glb",
+      "parts": [
+        "06_Abducted_Thunderous_Tideler.obj",
+        "06_Abducted_Thunderous_Tideler.obj_1",
+        "06_Abducted_Thunderous_Tideler.obj_2",
+        "06_Abducted_Thunderous_Tideler.obj_3",
+        "06_Abducted_Thunderous_Tideler.obj_4",
+        "06_Abducted_Thunderous_Tideler.obj_5",
+        "06_Abducted_Thunderous_Tideler.obj_6",
+        "06_Abducted_Thunderous_Tideler.obj_7",
+        "06_Abducted_Thunderous_Tideler.obj_8",
+        "06_Abducted_Thunderous_Tideler.obj_9"
+      ],
+      "vertices": 12937,
+      "triangles": 8362,
+      "dimensions": [
+        107.13,
+        55.43,
+        60.052
+      ],
+      "immutable": true
+    },
+    "08_Ankylosaurus": {
+      "name": "08_Ankylosaurus",
+      "display_name": "Ankylosaurus",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/08_Ankylosaurus.glb",
+      "parts": [
+        "08_Ankylosaurus.obj",
+        "08_Ankylosaurus.obj_1",
+        "08_Ankylosaurus.obj_2",
+        "08_Ankylosaurus.obj_3",
+        "08_Ankylosaurus.obj_4",
+        "08_Ankylosaurus.obj_5",
+        "08_Ankylosaurus.obj_6",
+        "08_Ankylosaurus.obj_7",
+        "08_Ankylosaurus.obj_8",
+        "08_Ankylosaurus.obj_9",
+        "08_Ankylosaurus.obj_10",
+        "08_Ankylosaurus.obj_11",
+        "08_Ankylosaurus.obj_12",
+        "08_Ankylosaurus.obj_13",
+        "08_Ankylosaurus.obj_14",
+        "08_Ankylosaurus.obj_15",
+        "08_Ankylosaurus.obj_16",
+        "08_Ankylosaurus.obj_17",
+        "08_Ankylosaurus.obj_18",
+        "08_Ankylosaurus.obj_19"
+      ],
+      "vertices": 7929,
+      "triangles": 5661,
+      "dimensions": [
+        16.37,
+        8.84,
+        17.684
+      ],
+      "immutable": true
+    },
+    "09_Beluga_Whale": {
+      "name": "09_Beluga_Whale",
+      "display_name": "Beluga Whale",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/09_Beluga_Whale.glb",
+      "parts": [
+        "09_Beluga_Whale.obj",
+        "09_Beluga_Whale.obj_1",
+        "09_Beluga_Whale.obj_2",
+        "09_Beluga_Whale.obj_3",
+        "09_Beluga_Whale.obj_4"
+      ],
+      "vertices": 786,
+      "triangles": 488,
+      "dimensions": [
+        36.669,
+        10.327,
+        12.639
+      ],
+      "immutable": true
+    },
+    "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale": {
+      "name": "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale",
+      "display_name": "Blacklisted + Dark Matter + Abducted + Thunderous Royal Skywhale",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.glb",
+      "parts": [
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_1",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_2",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_3",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_4",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_5",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_6",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_7",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_8",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_9",
+        "10_Blacklisted_Dark_Matter_Abducted_Thunderous_Royal_Skywhale.obj_10"
+      ],
+      "vertices": 16755,
+      "triangles": 11213,
+      "dimensions": [
+        65.959,
+        34.099,
+        36.403
+      ],
+      "immutable": true
+    },
+    "11_Bronto": {
+      "name": "11_Bronto",
+      "display_name": "Bronto",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/11_Bronto.glb",
+      "parts": [
+        "11_Bronto.obj",
+        "11_Bronto.obj_1",
+        "11_Bronto.obj_2",
+        "11_Bronto.obj_3",
+        "11_Bronto.obj_4",
+        "11_Bronto.obj_5",
+        "11_Bronto.obj_6",
+        "11_Bronto.obj_7",
+        "11_Bronto.obj_8"
+      ],
+      "vertices": 1361,
+      "triangles": 1170,
+      "dimensions": [
+        48.901,
+        33.195,
+        16.037
+      ],
+      "immutable": true
+    },
+    "12_Cerberus": {
+      "name": "12_Cerberus",
+      "display_name": "Cerberus",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/12_Cerberus.glb",
+      "parts": [
+        "12_Cerberus.obj",
+        "12_Cerberus.obj_1",
+        "12_Cerberus.obj_2",
+        "12_Cerberus.obj_3",
+        "12_Cerberus.obj_4",
+        "12_Cerberus.obj_5",
+        "12_Cerberus.obj_6",
+        "12_Cerberus.obj_7",
+        "12_Cerberus.obj_8",
+        "12_Cerberus.obj_9",
+        "12_Cerberus.obj_10",
+        "12_Cerberus.obj_11",
+        "12_Cerberus.obj_12",
+        "12_Cerberus.obj_13",
+        "12_Cerberus.obj_14",
+        "12_Cerberus.obj_15",
+        "12_Cerberus.obj_16",
+        "12_Cerberus.obj_17",
+        "12_Cerberus.obj_18",
+        "12_Cerberus.obj_19",
+        "12_Cerberus.obj_20",
+        "12_Cerberus.obj_21",
+        "12_Cerberus.obj_22",
+        "12_Cerberus.obj_23",
+        "12_Cerberus.obj_24"
+      ],
+      "vertices": 29897,
+      "triangles": 15512,
+      "dimensions": [
+        31.32,
+        18.796,
+        22.932
+      ],
+      "immutable": true
+    },
+    "13_Cosmic_Dragon": {
+      "name": "13_Cosmic_Dragon",
+      "display_name": "Cosmic Dragon",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/13_Cosmic_Dragon.glb",
+      "parts": [
+        "13_Cosmic_Dragon.obj",
+        "13_Cosmic_Dragon.obj_1",
+        "13_Cosmic_Dragon.obj_2",
+        "13_Cosmic_Dragon.obj_3",
+        "13_Cosmic_Dragon.obj_4",
+        "13_Cosmic_Dragon.obj_5",
+        "13_Cosmic_Dragon.obj_6",
+        "13_Cosmic_Dragon.obj_7",
+        "13_Cosmic_Dragon.obj_8",
+        "13_Cosmic_Dragon.obj_9",
+        "13_Cosmic_Dragon.obj_10",
+        "13_Cosmic_Dragon.obj_11",
+        "13_Cosmic_Dragon.obj_12",
+        "13_Cosmic_Dragon.obj_13",
+        "13_Cosmic_Dragon.obj_14",
+        "13_Cosmic_Dragon.obj_15",
+        "13_Cosmic_Dragon.obj_16",
+        "13_Cosmic_Dragon.obj_17",
+        "13_Cosmic_Dragon.obj_18"
+      ],
+      "vertices": 5544,
+      "triangles": 3092,
+      "dimensions": [
+        29.73,
+        23.051,
+        39.634
+      ],
+      "immutable": true
+    },
+    "14_Cosmic_Gorilla": {
+      "name": "14_Cosmic_Gorilla",
+      "display_name": "Cosmic Gorilla",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/14_Cosmic_Gorilla.glb",
+      "parts": [
+        "14_Cosmic_Gorilla.obj",
+        "14_Cosmic_Gorilla.obj_1",
+        "14_Cosmic_Gorilla.obj_2",
+        "14_Cosmic_Gorilla.obj_3",
+        "14_Cosmic_Gorilla.obj_4",
+        "14_Cosmic_Gorilla.obj_5"
+      ],
+      "vertices": 6310,
+      "triangles": 3630,
+      "dimensions": [
+        7.59,
+        6.754,
+        7.398
+      ],
+      "immutable": true
+    },
+    "15_Cosmic_Skeleton_Boss": {
+      "name": "15_Cosmic_Skeleton_Boss",
+      "display_name": "Cosmic Skeleton Boss",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/15_Cosmic_Skeleton_Boss.glb",
+      "parts": [
+        "15_Cosmic_Skeleton_Boss.obj",
+        "15_Cosmic_Skeleton_Boss.obj_1",
+        "15_Cosmic_Skeleton_Boss.obj_2",
+        "15_Cosmic_Skeleton_Boss.obj_3",
+        "15_Cosmic_Skeleton_Boss.obj_4",
+        "15_Cosmic_Skeleton_Boss.obj_5",
+        "15_Cosmic_Skeleton_Boss.obj_6",
+        "15_Cosmic_Skeleton_Boss.obj_7",
+        "15_Cosmic_Skeleton_Boss.obj_8"
+      ],
+      "vertices": 7210,
+      "triangles": 4344,
+      "dimensions": [
+        16.83,
+        16.437,
+        9.878
+      ],
+      "immutable": true
+    },
+    "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B": {
+      "name": "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B",
+      "display_name": "Dark Matter + Abducted + Enchanted + Thunderous + Fractured + Spirit Bloom + Blacklisted ArchAngel",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.glb",
+      "parts": [
+        "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.obj",
+        "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.obj_1",
+        "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.obj_2",
+        "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.obj_3",
+        "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.obj_4",
+        "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.obj_5",
+        "16_Dark_Matter_Abducted_Enchanted_Thunderous_Fractured_Spirit_B.obj_6"
+      ],
+      "vertices": 15112,
+      "triangles": 9906,
+      "dimensions": [
+        146.8,
+        109.715,
+        113.362
+      ],
+      "immutable": true
+    },
+    "17_Enchanted_Spectral_Voidseer_Pumpkin": {
+      "name": "17_Enchanted_Spectral_Voidseer_Pumpkin",
+      "display_name": "Enchanted + Spectral Voidseer Pumpkin",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/17_Enchanted_Spectral_Voidseer_Pumpkin.glb",
+      "parts": [
+        "17_Enchanted_Spectral_Voidseer_Pumpkin.obj",
+        "17_Enchanted_Spectral_Voidseer_Pumpkin.obj_1",
+        "17_Enchanted_Spectral_Voidseer_Pumpkin.obj_2",
+        "17_Enchanted_Spectral_Voidseer_Pumpkin.obj_3",
+        "17_Enchanted_Spectral_Voidseer_Pumpkin.obj_4",
+        "17_Enchanted_Spectral_Voidseer_Pumpkin.obj_5"
+      ],
+      "vertices": 9108,
+      "triangles": 6144,
+      "dimensions": [
+        25.817,
+        23.393,
+        18.37
+      ],
+      "immutable": true
+    },
+    "18_Enchanted_Bluejay": {
+      "name": "18_Enchanted_Bluejay",
+      "display_name": "Enchanted Bluejay",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/18_Enchanted_Bluejay.glb",
+      "parts": [
+        "18_Enchanted_Bluejay.obj",
+        "18_Enchanted_Bluejay.obj_1",
+        "18_Enchanted_Bluejay.obj_2",
+        "18_Enchanted_Bluejay.obj_3",
+        "18_Enchanted_Bluejay.obj_4",
+        "18_Enchanted_Bluejay.obj_5",
+        "18_Enchanted_Bluejay.obj_6",
+        "18_Enchanted_Bluejay.obj_7",
+        "18_Enchanted_Bluejay.obj_8",
+        "18_Enchanted_Bluejay.obj_9",
+        "18_Enchanted_Bluejay.obj_10"
+      ],
+      "vertices": 5768,
+      "triangles": 3602,
+      "dimensions": [
+        7.342,
+        5.801,
+        3.585
+      ],
+      "immutable": true
+    },
+    "19_Flaming_Bull": {
+      "name": "19_Flaming_Bull",
+      "display_name": "Flaming Bull",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/19_Flaming_Bull.glb",
+      "parts": [
+        "19_Flaming_Bull.obj",
+        "19_Flaming_Bull.obj_1",
+        "19_Flaming_Bull.obj_2",
+        "19_Flaming_Bull.obj_3",
+        "19_Flaming_Bull.obj_4",
+        "19_Flaming_Bull.obj_5",
+        "19_Flaming_Bull.obj_6",
+        "19_Flaming_Bull.obj_7",
+        "19_Flaming_Bull.obj_8",
+        "19_Flaming_Bull.obj_9",
+        "19_Flaming_Bull.obj_10",
+        "19_Flaming_Bull.obj_11",
+        "19_Flaming_Bull.obj_12",
+        "19_Flaming_Bull.obj_13",
+        "19_Flaming_Bull.obj_14",
+        "19_Flaming_Bull.obj_15",
+        "19_Flaming_Bull.obj_16",
+        "19_Flaming_Bull.obj_17"
+      ],
+      "vertices": 4444,
+      "triangles": 2412,
+      "dimensions": [
+        6.541,
+        5.164,
+        4.623
+      ],
+      "immutable": true
+    },
+    "21_Gargoyle": {
+      "name": "21_Gargoyle",
+      "display_name": "Gargoyle",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/21_Gargoyle.glb",
+      "parts": [
+        "21_Gargoyle.obj",
+        "21_Gargoyle.obj_1",
+        "21_Gargoyle.obj_2",
+        "21_Gargoyle.obj_3",
+        "21_Gargoyle.obj_4",
+        "21_Gargoyle.obj_5"
+      ],
+      "vertices": 9283,
+      "triangles": 6856,
+      "dimensions": [
+        12.94,
+        13.948,
+        10.779
+      ],
+      "immutable": true
+    },
+    "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis": {
+      "name": "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis",
+      "display_name": "Golden + Abducted + Dark Matter + Spirit Bloom + Thunderous + Blacklisted + Enchanted + Nitro Nightflame",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.glb",
+      "parts": [
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_1",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_2",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_3",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_4",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_5",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_6",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_7",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_8",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_9",
+        "22_Golden_Abducted_Dark_Matter_Spirit_Bloom_Thunderous_Blacklis.obj_10"
+      ],
+      "vertices": 12860,
+      "triangles": 8594,
+      "dimensions": [
+        98.73,
+        79.697,
+        75.103
+      ],
+      "immutable": true
+    },
+    "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion": {
+      "name": "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion",
+      "display_name": "Golden + Abducted + Thunderous + Enchanted + Nitro Celestial Sunlion",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.glb",
+      "parts": [
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_1",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_2",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_3",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_4",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_5",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_6",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_7",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_8",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_9",
+        "23_Golden_Abducted_Thunderous_Enchanted_Nitro_Celestial_Sunlion.obj_10"
+      ],
+      "vertices": 12784,
+      "triangles": 7858,
+      "dimensions": [
+        63.14,
+        42.212,
+        44.999
+      ],
+      "immutable": true
+    },
+    "24_Golden_Ice_Dragon": {
+      "name": "24_Golden_Ice_Dragon",
+      "display_name": "Golden Ice Dragon",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/24_Golden_Ice_Dragon.glb",
+      "parts": [
+        "24_Golden_Ice_Dragon.obj",
+        "24_Golden_Ice_Dragon.obj_1",
+        "24_Golden_Ice_Dragon.obj_2",
+        "24_Golden_Ice_Dragon.obj_3",
+        "24_Golden_Ice_Dragon.obj_4",
+        "24_Golden_Ice_Dragon.obj_5",
+        "24_Golden_Ice_Dragon.obj_6",
+        "24_Golden_Ice_Dragon.obj_7",
+        "24_Golden_Ice_Dragon.obj_8",
+        "24_Golden_Ice_Dragon.obj_9",
+        "24_Golden_Ice_Dragon.obj_10"
+      ],
+      "vertices": 8489,
+      "triangles": 5832,
+      "dimensions": [
+        32.96,
+        17.06,
+        31.345
+      ],
+      "immutable": true
+    },
+    "25_Golden_Kraken": {
+      "name": "25_Golden_Kraken",
+      "display_name": "Golden Kraken",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/25_Golden_Kraken.glb",
+      "parts": [
+        "25_Golden_Kraken.obj",
+        "25_Golden_Kraken.obj_1",
+        "25_Golden_Kraken.obj_2",
+        "25_Golden_Kraken.obj_3",
+        "25_Golden_Kraken.obj_4",
+        "25_Golden_Kraken.obj_5",
+        "25_Golden_Kraken.obj_6",
+        "25_Golden_Kraken.obj_7",
+        "25_Golden_Kraken.obj_8",
+        "25_Golden_Kraken.obj_9",
+        "25_Golden_Kraken.obj_10",
+        "25_Golden_Kraken.obj_11",
+        "25_Golden_Kraken.obj_12",
+        "25_Golden_Kraken.obj_13",
+        "25_Golden_Kraken.obj_14",
+        "25_Golden_Kraken.obj_15",
+        "25_Golden_Kraken.obj_16",
+        "25_Golden_Kraken.obj_17",
+        "25_Golden_Kraken.obj_18",
+        "25_Golden_Kraken.obj_19",
+        "25_Golden_Kraken.obj_20",
+        "25_Golden_Kraken.obj_21",
+        "25_Golden_Kraken.obj_22",
+        "25_Golden_Kraken.obj_23",
+        "25_Golden_Kraken.obj_24",
+        "25_Golden_Kraken.obj_25",
+        "25_Golden_Kraken.obj_26",
+        "25_Golden_Kraken.obj_27",
+        "25_Golden_Kraken.obj_28",
+        "25_Golden_Kraken.obj_29",
+        "25_Golden_Kraken.obj_30",
+        "25_Golden_Kraken.obj_31",
+        "25_Golden_Kraken.obj_32"
+      ],
+      "vertices": 5259,
+      "triangles": 3548,
+      "dimensions": [
+        38.873,
+        24.294,
+        37.748
+      ],
+      "immutable": true
+    },
+    "26_Golden_Mammoth": {
+      "name": "26_Golden_Mammoth",
+      "display_name": "Golden Mammoth",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/26_Golden_Mammoth.glb",
+      "parts": [
+        "26_Golden_Mammoth.obj",
+        "26_Golden_Mammoth.obj_1",
+        "26_Golden_Mammoth.obj_2",
+        "26_Golden_Mammoth.obj_3",
+        "26_Golden_Mammoth.obj_4",
+        "26_Golden_Mammoth.obj_5",
+        "26_Golden_Mammoth.obj_6",
+        "26_Golden_Mammoth.obj_7"
+      ],
+      "vertices": 16437,
+      "triangles": 10054,
+      "dimensions": [
+        14.339,
+        9.916,
+        15.986
+      ],
+      "immutable": true
+    },
+    "27_Golden_Tralaledon": {
+      "name": "27_Golden_Tralaledon",
+      "display_name": "Golden Tralaledon",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/27_Golden_Tralaledon.glb",
+      "parts": [
+        "27_Golden_Tralaledon.obj",
+        "27_Golden_Tralaledon.obj_1",
+        "27_Golden_Tralaledon.obj_2",
+        "27_Golden_Tralaledon.obj_3",
+        "27_Golden_Tralaledon.obj_4",
+        "27_Golden_Tralaledon.obj_5"
+      ],
+      "vertices": 3435,
+      "triangles": 2108,
+      "dimensions": [
+        11.635,
+        7.243,
+        15.357
+      ],
+      "immutable": true
+    },
+    "28_Holy_Peacock": {
+      "name": "28_Holy_Peacock",
+      "display_name": "Holy Peacock",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/28_Holy_Peacock.glb",
+      "parts": [
+        "28_Holy_Peacock.obj",
+        "28_Holy_Peacock.obj_1",
+        "28_Holy_Peacock.obj_2",
+        "28_Holy_Peacock.obj_3"
+      ],
+      "vertices": 12200,
+      "triangles": 8660,
+      "dimensions": [
+        12.42,
+        11.536,
+        8.711
+      ],
+      "immutable": true
+    },
+    "29_King_Mammoth": {
+      "name": "29_King_Mammoth",
+      "display_name": "King Mammoth",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/29_King_Mammoth.glb",
+      "parts": [
+        "29_King_Mammoth.obj",
+        "29_King_Mammoth.obj_1",
+        "29_King_Mammoth.obj_2",
+        "29_King_Mammoth.obj_3",
+        "29_King_Mammoth.obj_4",
+        "29_King_Mammoth.obj_5",
+        "29_King_Mammoth.obj_6",
+        "29_King_Mammoth.obj_7",
+        "29_King_Mammoth.obj_8",
+        "29_King_Mammoth.obj_9",
+        "29_King_Mammoth.obj_10",
+        "29_King_Mammoth.obj_11",
+        "29_King_Mammoth.obj_12",
+        "29_King_Mammoth.obj_13"
+      ],
+      "vertices": 23041,
+      "triangles": 13746,
+      "dimensions": [
+        138.28,
+        98.282,
+        150.745
+      ],
+      "immutable": true
+    },
+    "30_Kraken": {
+      "name": "30_Kraken",
+      "display_name": "Kraken",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/30_Kraken.glb",
+      "parts": [
+        "30_Kraken.obj",
+        "30_Kraken.obj_1",
+        "30_Kraken.obj_2",
+        "30_Kraken.obj_3",
+        "30_Kraken.obj_4",
+        "30_Kraken.obj_5",
+        "30_Kraken.obj_6",
+        "30_Kraken.obj_7",
+        "30_Kraken.obj_8",
+        "30_Kraken.obj_9",
+        "30_Kraken.obj_10",
+        "30_Kraken.obj_11",
+        "30_Kraken.obj_12",
+        "30_Kraken.obj_13",
+        "30_Kraken.obj_14",
+        "30_Kraken.obj_15",
+        "30_Kraken.obj_16",
+        "30_Kraken.obj_17",
+        "30_Kraken.obj_18",
+        "30_Kraken.obj_19",
+        "30_Kraken.obj_20",
+        "30_Kraken.obj_21",
+        "30_Kraken.obj_22",
+        "30_Kraken.obj_23",
+        "30_Kraken.obj_24",
+        "30_Kraken.obj_25",
+        "30_Kraken.obj_26"
+      ],
+      "vertices": 5259,
+      "triangles": 3548,
+      "dimensions": [
+        40.85,
+        21.376,
+        39.741
+      ],
+      "immutable": true
+    },
+    "31_La_Vacca_Saturno_Saturnita": {
+      "name": "31_La_Vacca_Saturno_Saturnita",
+      "display_name": "La Vacca Saturno Saturnita",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/31_La_Vacca_Saturno_Saturnita.glb",
+      "parts": [
+        "31_La_Vacca_Saturno_Saturnita.obj",
+        "31_La_Vacca_Saturno_Saturnita.obj_1",
+        "31_La_Vacca_Saturno_Saturnita.obj_2",
+        "31_La_Vacca_Saturno_Saturnita.obj_3",
+        "31_La_Vacca_Saturno_Saturnita.obj_4",
+        "31_La_Vacca_Saturno_Saturnita.obj_5",
+        "31_La_Vacca_Saturno_Saturnita.obj_6",
+        "31_La_Vacca_Saturno_Saturnita.obj_7",
+        "31_La_Vacca_Saturno_Saturnita.obj_8"
+      ],
+      "vertices": 4553,
+      "triangles": 2825,
+      "dimensions": [
+        27.06,
+        17.987,
+        27.059
+      ],
+      "immutable": true
+    },
+    "32_Lava_Dragon": {
+      "name": "32_Lava_Dragon",
+      "display_name": "Lava Dragon",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/32_Lava_Dragon.glb",
+      "parts": [
+        "32_Lava_Dragon.obj",
+        "32_Lava_Dragon.obj_1",
+        "32_Lava_Dragon.obj_2",
+        "32_Lava_Dragon.obj_3",
+        "32_Lava_Dragon.obj_4",
+        "32_Lava_Dragon.obj_5",
+        "32_Lava_Dragon.obj_6",
+        "32_Lava_Dragon.obj_7",
+        "32_Lava_Dragon.obj_8"
+      ],
+      "vertices": 12890,
+      "triangles": 7433,
+      "dimensions": [
+        41.28,
+        22.683,
+        52.959
+      ],
+      "immutable": true
+    },
+    "33_Lava_Iguana": {
+      "name": "33_Lava_Iguana",
+      "display_name": "Lava Iguana",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/33_Lava_Iguana.glb",
+      "parts": [
+        "33_Lava_Iguana.obj"
+      ],
+      "vertices": 7889,
+      "triangles": 3208,
+      "dimensions": [
+        38.809,
+        18.196,
+        31.24
+      ],
+      "immutable": true
+    },
+    "34_Maple_TRex": {
+      "name": "34_Maple_TRex",
+      "display_name": "Maple TRex",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/34_Maple_TRex.glb",
+      "parts": [
+        "34_Maple_TRex.obj",
+        "34_Maple_TRex.obj_1",
+        "34_Maple_TRex.obj_2",
+        "34_Maple_TRex.obj_3",
+        "34_Maple_TRex.obj_4",
+        "34_Maple_TRex.obj_5",
+        "34_Maple_TRex.obj_6",
+        "34_Maple_TRex.obj_7",
+        "34_Maple_TRex.obj_8",
+        "34_Maple_TRex.obj_9",
+        "34_Maple_TRex.obj_10",
+        "34_Maple_TRex.obj_11",
+        "34_Maple_TRex.obj_12",
+        "34_Maple_TRex.obj_13",
+        "34_Maple_TRex.obj_14",
+        "34_Maple_TRex.obj_15",
+        "34_Maple_TRex.obj_16",
+        "34_Maple_TRex.obj_17",
+        "34_Maple_TRex.obj_18",
+        "34_Maple_TRex.obj_19",
+        "34_Maple_TRex.obj_20",
+        "34_Maple_TRex.obj_21",
+        "34_Maple_TRex.obj_22",
+        "34_Maple_TRex.obj_23",
+        "34_Maple_TRex.obj_24",
+        "34_Maple_TRex.obj_25",
+        "34_Maple_TRex.obj_26",
+        "34_Maple_TRex.obj_27",
+        "34_Maple_TRex.obj_28",
+        "34_Maple_TRex.obj_29",
+        "34_Maple_TRex.obj_30",
+        "34_Maple_TRex.obj_31",
+        "34_Maple_TRex.obj_32",
+        "34_Maple_TRex.obj_33",
+        "34_Maple_TRex.obj_34",
+        "34_Maple_TRex.obj_35",
+        "34_Maple_TRex.obj_36"
+      ],
+      "vertices": 10001,
+      "triangles": 7476,
+      "dimensions": [
+        20.77,
+        12.298,
+        29.172
+      ],
+      "immutable": true
+    },
+    "35_Mosasaurus": {
+      "name": "35_Mosasaurus",
+      "display_name": "Mosasaurus",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/35_Mosasaurus.glb",
+      "parts": [
+        "35_Mosasaurus.obj",
+        "35_Mosasaurus.obj_1",
+        "35_Mosasaurus.obj_2",
+        "35_Mosasaurus.obj_3",
+        "35_Mosasaurus.obj_4",
+        "35_Mosasaurus.obj_5",
+        "35_Mosasaurus.obj_6",
+        "35_Mosasaurus.obj_7",
+        "35_Mosasaurus.obj_8",
+        "35_Mosasaurus.obj_9"
+      ],
+      "vertices": 13210,
+      "triangles": 7783,
+      "dimensions": [
+        73.966,
+        26.183,
+        96.408
+      ],
+      "immutable": true
+    },
+    "36_Oni_Tiger": {
+      "name": "36_Oni_Tiger",
+      "display_name": "Oni Tiger",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/36_Oni_Tiger.glb",
+      "parts": [
+        "36_Oni_Tiger.obj",
+        "36_Oni_Tiger.obj_1",
+        "36_Oni_Tiger.obj_2",
+        "36_Oni_Tiger.obj_3",
+        "36_Oni_Tiger.obj_4",
+        "36_Oni_Tiger.obj_5",
+        "36_Oni_Tiger.obj_6",
+        "36_Oni_Tiger.obj_7",
+        "36_Oni_Tiger.obj_8",
+        "36_Oni_Tiger.obj_9",
+        "36_Oni_Tiger.obj_10",
+        "36_Oni_Tiger.obj_11",
+        "36_Oni_Tiger.obj_12",
+        "36_Oni_Tiger.obj_13",
+        "36_Oni_Tiger.obj_14",
+        "36_Oni_Tiger.obj_15"
+      ],
+      "vertices": 11566,
+      "triangles": 7282,
+      "dimensions": [
+        20.74,
+        11.829,
+        12.749
+      ],
+      "immutable": true
+    },
+    "37_Orca": {
+      "name": "37_Orca",
+      "display_name": "Orca",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/37_Orca.glb",
+      "parts": [
+        "37_Orca.obj",
+        "37_Orca.obj_1",
+        "37_Orca.obj_2"
+      ],
+      "vertices": 5147,
+      "triangles": 2842,
+      "dimensions": [
+        18.84,
+        7.138,
+        10.667
+      ],
+      "immutable": true
+    },
+    "38_Pure_Jellyfish": {
+      "name": "38_Pure_Jellyfish",
+      "display_name": "Pure Jellyfish",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/38_Pure_Jellyfish.glb",
+      "parts": [
+        "38_Pure_Jellyfish.obj",
+        "38_Pure_Jellyfish.obj_1",
+        "38_Pure_Jellyfish.obj_2"
+      ],
+      "vertices": 17921,
+      "triangles": 12776,
+      "dimensions": [
+        15.21,
+        15.156,
+        14.273
+      ],
+      "immutable": true
+    },
+    "39_Royal_Sphinx": {
+      "name": "39_Royal_Sphinx",
+      "display_name": "Royal Sphinx",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/39_Royal_Sphinx.glb",
+      "parts": [
+        "39_Royal_Sphinx.obj",
+        "39_Royal_Sphinx.obj_1",
+        "39_Royal_Sphinx.obj_2",
+        "39_Royal_Sphinx.obj_3",
+        "39_Royal_Sphinx.obj_4",
+        "39_Royal_Sphinx.obj_5",
+        "39_Royal_Sphinx.obj_6",
+        "39_Royal_Sphinx.obj_7",
+        "39_Royal_Sphinx.obj_8"
+      ],
+      "vertices": 10868,
+      "triangles": 5793,
+      "dimensions": [
+        19.06,
+        11.556,
+        17.484
+      ],
+      "immutable": true
+    },
+    "40_Sabertooth_Tiger": {
+      "name": "40_Sabertooth_Tiger",
+      "display_name": "Sabertooth Tiger",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/40_Sabertooth_Tiger.glb",
+      "parts": [
+        "40_Sabertooth_Tiger.obj",
+        "40_Sabertooth_Tiger.obj_1",
+        "40_Sabertooth_Tiger.obj_2",
+        "40_Sabertooth_Tiger.obj_3",
+        "40_Sabertooth_Tiger.obj_4"
+      ],
+      "vertices": 2128,
+      "triangles": 1528,
+      "dimensions": [
+        8.32,
+        11.221,
+        16.479
+      ],
+      "immutable": true
+    },
+    "41_Scorpion": {
+      "name": "41_Scorpion",
+      "display_name": "Scorpion",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/41_Scorpion.glb",
+      "parts": [
+        "41_Scorpion.obj",
+        "41_Scorpion.obj_1",
+        "41_Scorpion.obj_2",
+        "41_Scorpion.obj_3",
+        "41_Scorpion.obj_4",
+        "41_Scorpion.obj_5",
+        "41_Scorpion.obj_6",
+        "41_Scorpion.obj_7",
+        "41_Scorpion.obj_8",
+        "41_Scorpion.obj_9",
+        "41_Scorpion.obj_10",
+        "41_Scorpion.obj_11",
+        "41_Scorpion.obj_12",
+        "41_Scorpion.obj_13",
+        "41_Scorpion.obj_14",
+        "41_Scorpion.obj_15",
+        "41_Scorpion.obj_16",
+        "41_Scorpion.obj_17",
+        "41_Scorpion.obj_18",
+        "41_Scorpion.obj_19",
+        "41_Scorpion.obj_20",
+        "41_Scorpion.obj_21",
+        "41_Scorpion.obj_22",
+        "41_Scorpion.obj_23",
+        "41_Scorpion.obj_24",
+        "41_Scorpion.obj_25",
+        "41_Scorpion.obj_26",
+        "41_Scorpion.obj_27",
+        "41_Scorpion.obj_28",
+        "41_Scorpion.obj_29",
+        "41_Scorpion.obj_30",
+        "41_Scorpion.obj_31",
+        "41_Scorpion.obj_32",
+        "41_Scorpion.obj_33",
+        "41_Scorpion.obj_34",
+        "41_Scorpion.obj_35",
+        "41_Scorpion.obj_36",
+        "41_Scorpion.obj_37",
+        "41_Scorpion.obj_38"
+      ],
+      "vertices": 8763,
+      "triangles": 5151,
+      "dimensions": [
+        16.733,
+        14.062,
+        22.793
+      ],
+      "immutable": true
+    },
+    "42_Shark": {
+      "name": "42_Shark",
+      "display_name": "Shark",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/42_Shark.glb",
+      "parts": [
+        "42_Shark.obj",
+        "42_Shark.obj_1",
+        "42_Shark.obj_2",
+        "42_Shark.obj_3",
+        "42_Shark.obj_4",
+        "42_Shark.obj_5",
+        "42_Shark.obj_6",
+        "42_Shark.obj_7",
+        "42_Shark.obj_8",
+        "42_Shark.obj_9"
+      ],
+      "vertices": 1752,
+      "triangles": 1110,
+      "dimensions": [
+        85.096,
+        34.08,
+        56.832
+      ],
+      "immutable": true
+    },
+    "43_Silver_Abducted_Enchanted_Gargoyle": {
+      "name": "43_Silver_Abducted_Enchanted_Gargoyle",
+      "display_name": "Silver + Abducted + Enchanted Gargoyle",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/43_Silver_Abducted_Enchanted_Gargoyle.glb",
+      "parts": [
+        "43_Silver_Abducted_Enchanted_Gargoyle.obj",
+        "43_Silver_Abducted_Enchanted_Gargoyle.obj_1",
+        "43_Silver_Abducted_Enchanted_Gargoyle.obj_2",
+        "43_Silver_Abducted_Enchanted_Gargoyle.obj_3",
+        "43_Silver_Abducted_Enchanted_Gargoyle.obj_4",
+        "43_Silver_Abducted_Enchanted_Gargoyle.obj_5"
+      ],
+      "vertices": 9283,
+      "triangles": 6856,
+      "dimensions": [
+        99.219,
+        99.663,
+        92.748
+      ],
+      "immutable": true
+    },
+    "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw": {
+      "name": "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw",
+      "display_name": "Silver + Abducted + Thunderous + Enchanted Abyssjaw",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw.glb",
+      "parts": [
+        "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw.obj",
+        "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw.obj_1",
+        "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw.obj_2",
+        "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw.obj_3",
+        "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw.obj_4",
+        "44_Silver_Abducted_Thunderous_Enchanted_Abyssjaw.obj_5"
+      ],
+      "vertices": 19222,
+      "triangles": 9259,
+      "dimensions": [
+        105.91,
+        81.857,
+        136.621
+      ],
+      "immutable": true
+    },
+    "45_Silver_Eternal_Lunar_Dragon": {
+      "name": "45_Silver_Eternal_Lunar_Dragon",
+      "display_name": "Silver Eternal Lunar Dragon",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/45_Silver_Eternal_Lunar_Dragon.glb",
+      "parts": [
+        "45_Silver_Eternal_Lunar_Dragon.obj",
+        "45_Silver_Eternal_Lunar_Dragon.obj_1",
+        "45_Silver_Eternal_Lunar_Dragon.obj_2",
+        "45_Silver_Eternal_Lunar_Dragon.obj_3",
+        "45_Silver_Eternal_Lunar_Dragon.obj_4",
+        "45_Silver_Eternal_Lunar_Dragon.obj_5",
+        "45_Silver_Eternal_Lunar_Dragon.obj_6",
+        "45_Silver_Eternal_Lunar_Dragon.obj_7",
+        "45_Silver_Eternal_Lunar_Dragon.obj_8",
+        "45_Silver_Eternal_Lunar_Dragon.obj_9",
+        "45_Silver_Eternal_Lunar_Dragon.obj_10",
+        "45_Silver_Eternal_Lunar_Dragon.obj_11",
+        "45_Silver_Eternal_Lunar_Dragon.obj_12",
+        "45_Silver_Eternal_Lunar_Dragon.obj_13",
+        "45_Silver_Eternal_Lunar_Dragon.obj_14",
+        "45_Silver_Eternal_Lunar_Dragon.obj_15",
+        "45_Silver_Eternal_Lunar_Dragon.obj_16",
+        "45_Silver_Eternal_Lunar_Dragon.obj_17",
+        "45_Silver_Eternal_Lunar_Dragon.obj_18",
+        "45_Silver_Eternal_Lunar_Dragon.obj_19",
+        "45_Silver_Eternal_Lunar_Dragon.obj_20",
+        "45_Silver_Eternal_Lunar_Dragon.obj_21"
+      ],
+      "vertices": 14658,
+      "triangles": 7970,
+      "dimensions": [
+        43.98,
+        19.417,
+        56.021
+      ],
+      "immutable": true
+    },
+    "46_Silver_Ice_Dragon": {
+      "name": "46_Silver_Ice_Dragon",
+      "display_name": "Silver Ice Dragon",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/46_Silver_Ice_Dragon.glb",
+      "parts": [
+        "46_Silver_Ice_Dragon.obj",
+        "46_Silver_Ice_Dragon.obj_1",
+        "46_Silver_Ice_Dragon.obj_2",
+        "46_Silver_Ice_Dragon.obj_3",
+        "46_Silver_Ice_Dragon.obj_4",
+        "46_Silver_Ice_Dragon.obj_5",
+        "46_Silver_Ice_Dragon.obj_6",
+        "46_Silver_Ice_Dragon.obj_7",
+        "46_Silver_Ice_Dragon.obj_8",
+        "46_Silver_Ice_Dragon.obj_9"
+      ],
+      "vertices": 8489,
+      "triangles": 5832,
+      "dimensions": [
+        35.92,
+        19.562,
+        37.763
+      ],
+      "immutable": true
+    },
+    "47_Silver_Koi": {
+      "name": "47_Silver_Koi",
+      "display_name": "Silver Koi",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/47_Silver_Koi.glb",
+      "parts": [
+        "47_Silver_Koi.obj",
+        "47_Silver_Koi.obj_1",
+        "47_Silver_Koi.obj_2",
+        "47_Silver_Koi.obj_3",
+        "47_Silver_Koi.obj_4",
+        "47_Silver_Koi.obj_5",
+        "47_Silver_Koi.obj_6",
+        "47_Silver_Koi.obj_7"
+      ],
+      "vertices": 4627,
+      "triangles": 3913,
+      "dimensions": [
+        4.62,
+        9.838,
+        14.879
+      ],
+      "immutable": true
+    },
+    "48_Silver_Orangutini_Ananassini": {
+      "name": "48_Silver_Orangutini_Ananassini",
+      "display_name": "Silver Orangutini Ananassini",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/48_Silver_Orangutini_Ananassini.glb",
+      "parts": [
+        "48_Silver_Orangutini_Ananassini.obj",
+        "48_Silver_Orangutini_Ananassini.obj_1",
+        "48_Silver_Orangutini_Ananassini.obj_2",
+        "48_Silver_Orangutini_Ananassini.obj_3",
+        "48_Silver_Orangutini_Ananassini.obj_4"
+      ],
+      "vertices": 2693,
+      "triangles": 1574,
+      "dimensions": [
+        13.08,
+        16.875,
+        14.093
+      ],
+      "immutable": true
+    },
+    "49_Silver_Stormclaw_Wolf": {
+      "name": "49_Silver_Stormclaw_Wolf",
+      "display_name": "Silver Stormclaw Wolf",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/49_Silver_Stormclaw_Wolf.glb",
+      "parts": [
+        "49_Silver_Stormclaw_Wolf.obj",
+        "49_Silver_Stormclaw_Wolf.obj_1",
+        "49_Silver_Stormclaw_Wolf.obj_2",
+        "49_Silver_Stormclaw_Wolf.obj_3",
+        "49_Silver_Stormclaw_Wolf.obj_4",
+        "49_Silver_Stormclaw_Wolf.obj_5"
+      ],
+      "vertices": 13443,
+      "triangles": 8366,
+      "dimensions": [
+        88.229,
+        58.767,
+        46.692
+      ],
+      "immutable": true
+    },
+    "50_Skeleton_Horse": {
+      "name": "50_Skeleton_Horse",
+      "display_name": "Skeleton Horse",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/50_Skeleton_Horse.glb",
+      "parts": [
+        "50_Skeleton_Horse.obj",
+        "50_Skeleton_Horse.obj_1",
+        "50_Skeleton_Horse.obj_2",
+        "50_Skeleton_Horse.obj_3",
+        "50_Skeleton_Horse.obj_4",
+        "50_Skeleton_Horse.obj_5",
+        "50_Skeleton_Horse.obj_6"
+      ],
+      "vertices": 18868,
+      "triangles": 11876,
+      "dimensions": [
+        27.338,
+        18.451,
+        14.545
+      ],
+      "immutable": true
+    },
+    "51_Snowy_Owl": {
+      "name": "51_Snowy_Owl",
+      "display_name": "Snowy Owl",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/51_Snowy_Owl.glb",
+      "parts": [
+        "51_Snowy_Owl.obj",
+        "51_Snowy_Owl.obj_1",
+        "51_Snowy_Owl.obj_2",
+        "51_Snowy_Owl.obj_3",
+        "51_Snowy_Owl.obj_4",
+        "51_Snowy_Owl.obj_5"
+      ],
+      "vertices": 1248,
+      "triangles": 718,
+      "dimensions": [
+        3.283,
+        4.201,
+        3.7
+      ],
+      "immutable": true
+    },
+    "52_Spectral_Abducted_Centaur": {
+      "name": "52_Spectral_Abducted_Centaur",
+      "display_name": "Spectral + Abducted Centaur",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/52_Spectral_Abducted_Centaur.glb",
+      "parts": [
+        "52_Spectral_Abducted_Centaur.obj",
+        "52_Spectral_Abducted_Centaur.obj_1",
+        "52_Spectral_Abducted_Centaur.obj_2",
+        "52_Spectral_Abducted_Centaur.obj_3",
+        "52_Spectral_Abducted_Centaur.obj_4"
+      ],
+      "vertices": 18327,
+      "triangles": 12734,
+      "dimensions": [
+        136.06,
+        103.436,
+        166.52
+      ],
+      "immutable": true
+    },
+    "53_Spectral_BloodBloom": {
+      "name": "53_Spectral_BloodBloom",
+      "display_name": "Spectral BloodBloom",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/53_Spectral_BloodBloom.glb",
+      "parts": [
+        "53_Spectral_BloodBloom.obj",
+        "53_Spectral_BloodBloom.obj_1",
+        "53_Spectral_BloodBloom.obj_2",
+        "53_Spectral_BloodBloom.obj_3",
+        "53_Spectral_BloodBloom.obj_4",
+        "53_Spectral_BloodBloom.obj_5",
+        "53_Spectral_BloodBloom.obj_6"
+      ],
+      "vertices": 8587,
+      "triangles": 5526,
+      "dimensions": [
+        88.62,
+        105.93,
+        47.943
+      ],
+      "immutable": true
+    },
+    "54_Spider": {
+      "name": "54_Spider",
+      "display_name": "Spider",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/54_Spider.glb",
+      "parts": [
+        "54_Spider.obj",
+        "54_Spider.obj_1",
+        "54_Spider.obj_2",
+        "54_Spider.obj_3",
+        "54_Spider.obj_4",
+        "54_Spider.obj_5",
+        "54_Spider.obj_6",
+        "54_Spider.obj_7",
+        "54_Spider.obj_8",
+        "54_Spider.obj_9",
+        "54_Spider.obj_10",
+        "54_Spider.obj_11",
+        "54_Spider.obj_12",
+        "54_Spider.obj_13",
+        "54_Spider.obj_14",
+        "54_Spider.obj_15",
+        "54_Spider.obj_16",
+        "54_Spider.obj_17",
+        "54_Spider.obj_18",
+        "54_Spider.obj_19",
+        "54_Spider.obj_20",
+        "54_Spider.obj_21"
+      ],
+      "vertices": 3046,
+      "triangles": 1748,
+      "dimensions": [
+        12.73,
+        5.025,
+        11.562
+      ],
+      "immutable": true
+    },
+    "55_Stormbreaker_Rhino": {
+      "name": "55_Stormbreaker_Rhino",
+      "display_name": "Stormbreaker Rhino",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/55_Stormbreaker_Rhino.glb",
+      "parts": [
+        "55_Stormbreaker_Rhino.obj",
+        "55_Stormbreaker_Rhino.obj_1",
+        "55_Stormbreaker_Rhino.obj_2",
+        "55_Stormbreaker_Rhino.obj_3"
+      ],
+      "vertices": 9251,
+      "triangles": 4942,
+      "dimensions": [
+        16.82,
+        8.922,
+        10.431
+      ],
+      "immutable": true
+    },
+    "56_Tempest_Bull": {
+      "name": "56_Tempest_Bull",
+      "display_name": "Tempest Bull",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/56_Tempest_Bull.glb",
+      "parts": [
+        "56_Tempest_Bull.obj",
+        "56_Tempest_Bull.obj_1",
+        "56_Tempest_Bull.obj_2",
+        "56_Tempest_Bull.obj_3"
+      ],
+      "vertices": 10015,
+      "triangles": 6749,
+      "dimensions": [
+        18.38,
+        16.101,
+        19.24
+      ],
+      "immutable": true
+    },
+    "57_Thundercoil": {
+      "name": "57_Thundercoil",
+      "display_name": "Thundercoil",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/57_Thundercoil.glb",
+      "parts": [
+        "57_Thundercoil.obj",
+        "57_Thundercoil.obj_1",
+        "57_Thundercoil.obj_2",
+        "57_Thundercoil.obj_3",
+        "57_Thundercoil.obj_4",
+        "57_Thundercoil.obj_5"
+      ],
+      "vertices": 11063,
+      "triangles": 4204,
+      "dimensions": [
+        14.763,
+        11.34,
+        30.661
+      ],
+      "immutable": true
+    },
+    "58_Thundercrab": {
+      "name": "58_Thundercrab",
+      "display_name": "Thundercrab",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/58_Thundercrab.glb",
+      "parts": [
+        "58_Thundercrab.obj",
+        "58_Thundercrab.obj_1",
+        "58_Thundercrab.obj_2",
+        "58_Thundercrab.obj_3"
+      ],
+      "vertices": 6763,
+      "triangles": 4046,
+      "dimensions": [
+        12.322,
+        7.767,
+        7.62
+      ],
+      "immutable": true
+    },
+    "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_": {
+      "name": "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_",
+      "display_name": "Thunderous + Abducted + Fractured + Nitro + Enchanted + Maple Gorilla King",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.glb",
+      "parts": [
+        "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.obj",
+        "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.obj_1",
+        "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.obj_2",
+        "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.obj_3",
+        "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.obj_4",
+        "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.obj_5",
+        "59_Thunderous_Abducted_Fractured_Nitro_Enchanted_Maple_Gorilla_.obj_6"
+      ],
+      "vertices": 11267,
+      "triangles": 7319,
+      "dimensions": [
+        140.663,
+        154.161,
+        64.324
+      ],
+      "immutable": true
+    },
+    "60_Thunderous_Fractured_Abducted_Blacklisted_Maple_Pegasus": {
+      "name": "60_Thunderous_Fractured_Abducted_Blacklisted_Maple_Pegasus",
+      "display_name": "Thunderous + Fractured + Abducted + Blacklisted + Maple Pegasus",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/60_Thunderous_Fractured_Abducted_Blacklisted_Maple_Pegasus.glb",
+      "parts": [
+        "60_Thunderous_Fractured_Abducted_Blacklisted_Maple_Pegasus.obj",
+        "60_Thunderous_Fractured_Abducted_Blacklisted_Maple_Pegasus.obj_1",
+        "60_Thunderous_Fractured_Abducted_Blacklisted_Maple_Pegasus.obj_2"
+      ],
+      "vertices": 12833,
+      "triangles": 8439,
+      "dimensions": [
+        134.73,
+        84.389,
+        96.978
+      ],
+      "immutable": true
+    },
+    "61_Thunderous_Abyssjaw": {
+      "name": "61_Thunderous_Abyssjaw",
+      "display_name": "Thunderous Abyssjaw",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/61_Thunderous_Abyssjaw.glb",
+      "parts": [
+        "61_Thunderous_Abyssjaw.obj",
+        "61_Thunderous_Abyssjaw.obj_1",
+        "61_Thunderous_Abyssjaw.obj_2",
+        "61_Thunderous_Abyssjaw.obj_3",
+        "61_Thunderous_Abyssjaw.obj_4",
+        "61_Thunderous_Abyssjaw.obj_5"
+      ],
+      "vertices": 19225,
+      "triangles": 9259,
+      "dimensions": [
+        52.0,
+        40.254,
+        67.085
+      ],
+      "immutable": true
+    },
+    "62_Tralaledon": {
+      "name": "62_Tralaledon",
+      "display_name": "Tralaledon",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/62_Tralaledon.glb",
+      "parts": [
+        "62_Tralaledon.obj",
+        "62_Tralaledon.obj_1",
+        "62_Tralaledon.obj_2",
+        "62_Tralaledon.obj_3",
+        "62_Tralaledon.obj_4",
+        "62_Tralaledon.obj_5"
+      ],
+      "vertices": 3429,
+      "triangles": 2108,
+      "dimensions": [
+        12.59,
+        7.848,
+        16.696
+      ],
+      "immutable": true
+    },
+    "63_Volt_Giraffe": {
+      "name": "63_Volt_Giraffe",
+      "display_name": "Volt Giraffe",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/63_Volt_Giraffe.glb",
+      "parts": [
+        "63_Volt_Giraffe.obj",
+        "63_Volt_Giraffe.obj_1",
+        "63_Volt_Giraffe.obj_2",
+        "63_Volt_Giraffe.obj_3",
+        "63_Volt_Giraffe.obj_4"
+      ],
+      "vertices": 9142,
+      "triangles": 5723,
+      "dimensions": [
+        11.2,
+        11.118,
+        3.703
+      ],
+      "immutable": true
+    },
+    "64_Yeti": {
+      "name": "64_Yeti",
+      "display_name": "Yeti",
+      "source": "Steal an Egg.rbxlx",
+      "harvested_at": "2026-12-04 17:58",
+      "glb": "pets/64_Yeti.glb",
+      "parts": [
+        "64_Yeti.obj",
+        "64_Yeti.obj_1",
+        "64_Yeti.obj_2",
+        "64_Yeti.obj_3"
+      ],
+      "vertices": 9027,
+      "triangles": 5197,
+      "dimensions": [
+        14.54,
+        16.601,
+        9.506
+      ],
+      "immutable": true
+    }
+  }
+}
